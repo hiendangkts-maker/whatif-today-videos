@@ -1,5 +1,6 @@
 node_modules/
 *.mp4
+!videos/*.mp4
 *.wav
 *.png
 kit/projects/*/out/
