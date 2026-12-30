@@ -1,0 +1,391 @@
+[
+ {
+  "key": "t01",
+  "voice": "Nếu như chuyến xe buýt cuối cùng trong ngày chỉ nhận đúng mười hai khách."
+ },
+ {
+  "key": "t02",
+  "voice": "Không bao giờ mười ba. Tài xế thà bỏ bến còn hơn mở cửa cho người thứ mười ba.",
+  "gap": 0.45
+ },
+ {
+  "key": "t03",
+  "voice": "Đêm đó tôi lên xe, đếm được mười hai cái đầu, kể cả tôi.",
+  "gap": 0.4
+ },
+ {
+  "key": "t04",
+  "voice": "Đến giữa cầu, tôi đếm lại. Mười ba.",
+  "gap": 0.8
+ },
+ {
+  "key": "t05",
+  "voice": "Tuyến mười ba, chuyến cuối hai ba giờ bốn mươi, chạy vòng qua cầu rồi về bến."
+ },
+ {
+  "key": "t06",
+  "voice": "Tôi đi tuyến đó hai năm, cho tới đêm một bà cụ ngồi xuống cạnh tôi và dặn ba điều.",
+  "gap": 0.5
+ },
+ {
+  "key": "t07",
+  "voice": "Luật một: xe này chỉ nhận đúng mười hai khách. Đừng hỏi vì sao.",
+  "gap": 0.5,
+  "tts": {
+   "voice": "vi-VN-HoaiMyNeural",
+   "rate": "-12%",
+   "pitch": "-12Hz"
+  }
+ },
+ {
+  "key": "t08",
+  "voice": "Luật hai: muốn đếm thì đếm bằng mắt. Đừng bao giờ đếm thành tiếng.",
+  "gap": 0.5,
+  "tts": {
+   "voice": "vi-VN-HoaiMyNeural",
+   "rate": "-12%",
+   "pitch": "-12Hz"
+  }
+ },
+ {
+  "key": "t09",
+  "voice": "Luật ba: nếu đếm ra mười ba, cứ ngồi yên. Đừng xuống ở bến của mình.",
+  "gap": 0.6,
+  "tts": {
+   "voice": "vi-VN-HoaiMyNeural",
+   "rate": "-12%",
+   "pitch": "-12Hz"
+  }
+ },
+ {
+  "key": "t10",
+  "voice": "Tôi hỏi bà xuống bến nào. Bà cười và nói: bà không xuống.",
+  "gap": 0.7
+ },
+ {
+  "key": "t11",
+  "voice": "Đêm hôm sau tôi lên xe. Ghế đó trống.",
+  "gap": 0.5
+ },
+ {
+  "key": "t12",
+  "voice": "Và tôi bắt đầu đếm.",
+  "gap": 0.7
+ },
+ {
+  "key": "t13",
+  "voice": "Đêm đầu: mười hai. Đêm thứ hai: mười hai."
+ },
+ {
+  "key": "t14",
+  "voice": "Đêm thứ ba, lúc lên xe vẫn là mười hai.",
+  "gap": 0.4
+ },
+ {
+  "key": "t15",
+  "voice": "Qua cầu, tôi đếm lại. Mười ba.",
+  "gap": 0.7
+ },
+ {
+  "key": "t16",
+  "voice": "Thí nghiệm một: đếm ngược, từ hàng ghế cuối lên. Vẫn mười ba.",
+  "gap": 0.45
+ },
+ {
+  "key": "t17",
+  "voice": "Thí nghiệm hai: đếm bóng dưới sàn, mỗi lần xe qua một cột đèn."
+ },
+ {
+  "key": "t18",
+  "voice": "Mười hai cái bóng. Thiếu đúng một.",
+  "gap": 0.7
+ },
+ {
+  "key": "t19",
+  "voice": "Thí nghiệm ba: tôi cúi xuống đếm giày.",
+  "gap": 0.4
+ },
+ {
+  "key": "t20",
+  "voice": "Mười ba đôi giày.",
+  "gap": 0.75
+ },
+ {
+  "key": "t21",
+  "voice": "Nếu một thứ có giày mà không có bóng, thì nó đang ngồi ở đâu?",
+  "gap": 0.8
+ },
+ {
+  "key": "t22",
+  "voice": "Tôi đi dọc lối giữa, nhìn từng hàng ghế một."
+ },
+ {
+  "key": "t23",
+  "voice": "Ai cũng quay mặt ra cửa sổ. Không ai nhìn tôi.",
+  "gap": 0.5
+ },
+ {
+  "key": "t24",
+  "voice": "Trừ một người. Hàng cuối, sát cửa sau.",
+  "gap": 0.6
+ },
+ {
+  "key": "t25",
+  "voice": "Người đó cũng đang đếm. Đếm tôi.",
+  "gap": 0.85
+ },
+ {
+  "key": "t26",
+  "voice": "Tôi về chỗ và không dám quay lại lần nào nữa.",
+  "gap": 0.5
+ },
+ {
+  "key": "t27",
+  "voice": "Đến bến của tôi, tôi không xuống. Luật ba.",
+  "gap": 0.5
+ },
+ {
+  "key": "t28",
+  "voice": "Xe chạy thêm một vòng. Quay lại đúng bến ấy, tôi mới bước xuống.",
+  "gap": 0.7
+ },
+ {
+  "key": "t29",
+  "voice": "Sáng hôm sau tôi ra bến tìm người lơ xe."
+ },
+ {
+  "key": "t30",
+  "voice": "Người ta nói ông ấy nghỉ ba tháng trước. Nghỉ giữa ca.",
+  "gap": 0.5
+ },
+ {
+  "key": "t31",
+  "voice": "Ông để lại một cuốn sổ trong hộc ghế sau lưng tài xế. Sổ đếm khách.",
+  "gap": 0.4
+ },
+ {
+  "key": "t32",
+  "voice": "Mỗi đêm một dòng. Một gạch cho một khách.",
+  "gap": 0.4
+ },
+ {
+  "key": "t33",
+  "voice": "Đêm thứ hai mươi: mười hai gạch.",
+  "gap": 0.4
+ },
+ {
+  "key": "t34",
+  "voice": "Đêm thứ hai mươi ba: mười hai gạch, và một gạch khác màu mực.",
+  "gap": 0.5
+ },
+ {
+  "key": "t35",
+  "voice": "Bên cạnh gạch đó có ghi: cô gái, xuống bến hẻm Hai Bà Trưng.",
+  "gap": 0.5
+ },
+ {
+  "key": "t36",
+  "voice": "Ghi chú: không bao giờ về.",
+  "gap": 0.85
+ },
+ {
+  "key": "t37",
+  "voice": "Cứ vài đêm lại có đúng một dòng như thế.",
+  "gap": 0.4
+ },
+ {
+  "key": "t38",
+  "voice": "Và lần nào cũng chung một điểm: người đó xuống ở bến của mình.",
+  "gap": 0.6
+ },
+ {
+  "key": "t39",
+  "voice": "Trang cuối, ông lơ xe viết hoa, nét bút ấn thủng cả giấy.",
+  "gap": 0.5
+ },
+ {
+  "key": "t40",
+  "voice": "Mười hai khách, một tài xế. Đếm cho kỹ.",
+  "gap": 0.9
+ },
+ {
+  "key": "t41",
+  "voice": "Tôi ngồi trong bến xe trống, đọc đi đọc lại đúng một dòng đó."
+ },
+ {
+  "key": "t42",
+  "voice": "Mười hai khách, một tài xế. Cộng lại là mười ba.",
+  "gap": 0.5
+ },
+ {
+  "key": "t43",
+  "voice": "Nghĩa là cái chỗ thứ mười ba lúc nào cũng có người ngồi.",
+  "gap": 0.7
+ },
+ {
+  "key": "t44",
+  "voice": "Và nghĩa là nó chỉ đếm những ai tự coi mình là khách.",
+  "gap": 0.6
+ },
+ {
+  "key": "t45",
+  "voice": "Ông lơ xe đã tìm ra cách. Dòng cuối cùng viết nhỏ xíu, phải nghiêng sổ mới đọc được.",
+  "gap": 0.5
+ },
+ {
+  "key": "t46",
+  "voice": "Đừng mua vé. Đừng ngồi xuống ghế. Đứng cạnh tài xế thì không ai đếm anh.",
+  "gap": 0.75
+ },
+ {
+  "key": "t47",
+  "voice": "Đêm thứ tư, tôi làm đúng như vậy.",
+  "gap": 0.4
+ },
+ {
+  "key": "t48",
+  "voice": "Không vé, không ghế. Tôi đứng vịn thanh ngang, ngay sau lưng tài xế.",
+  "gap": 0.5
+ },
+ {
+  "key": "t49",
+  "voice": "Qua cầu, tôi đếm. Mười hai. Đúng mười hai.",
+  "gap": 0.9
+ },
+ {
+  "key": "t50",
+  "voice": "Tôi đã nghĩ thế, suốt bốn cây số.",
+  "gap": 0.6
+ },
+ {
+  "key": "t51",
+  "voice": "Rồi xe chậm lại ở một cái bến tôi chưa thấy bao giờ.",
+  "gap": 0.5
+ },
+ {
+  "key": "t52",
+  "voice": "Bảng bến không có chữ. Chỉ có một con số: mười ba.",
+  "gap": 0.8
+ },
+ {
+  "key": "t53",
+  "voice": "Cửa mở. Không ai lên. Không ai xuống.",
+  "gap": 0.7
+ },
+ {
+  "key": "t54",
+  "voice": "Tài xế tắt máy, và lần đầu tiên ông ta quay sang.",
+  "gap": 0.7
+ },
+ {
+  "key": "t55",
+  "voice": "Suốt hai năm tôi chưa từng nhìn rõ mặt ông ta.",
+  "gap": 0.5
+ },
+ {
+  "key": "t56",
+  "voice": "Đó là mặt người lơ xe trong tấm ảnh dán ở bìa cuốn sổ.",
+  "gap": 0.85
+ },
+ {
+  "key": "t57",
+  "voice": "Đủ ca rồi. Xuống đi.",
+  "gap": 0.9,
+  "tts": {
+   "rate": "-18%",
+   "pitch": "-28Hz"
+  }
+ },
+ {
+  "key": "t58",
+  "voice": "Lúc đó tôi mới hiểu luật một có để làm gì.",
+  "gap": 0.6
+ },
+ {
+  "key": "t59",
+  "voice": "Xe chỉ nhận mười hai khách, vì chỗ thứ mười ba là chỗ của người cầm lái.",
+  "gap": 0.85
+ },
+ {
+  "key": "t60",
+  "voice": "Luật hai: ai đếm thành tiếng là tự nhận mình ngồi chỗ đó.",
+  "gap": 0.5
+ },
+ {
+  "key": "t61",
+  "voice": "Luật ba: ai xuống ở bến của mình là bỏ lại cái xe thiếu đúng một người.",
+  "gap": 0.6
+ },
+ {
+  "key": "t62",
+  "voice": "Còn tôi thì không mua vé, không ngồi ghế. Tôi có phải khách đâu.",
+  "gap": 0.75
+ },
+ {
+  "key": "t63",
+  "voice": "Ông lơ xe không chỉ tôi cách thoát. Ông ấy chỉ tôi cách thay ca cho ông ấy.",
+  "gap": 0.9
+ },
+ {
+  "key": "t64",
+  "voice": "Ông ta bước xuống bến mười ba và đi bộ về phía thành phố. Đi rất nhanh.",
+  "gap": 0.8
+ },
+ {
+  "key": "t65",
+  "voice": "Giờ tôi ngồi chỗ đó. Vô lăng lạnh hơn tôi tưởng nhiều."
+ },
+ {
+  "key": "t66",
+  "voice": "Hai ba giờ bốn mươi, tôi mở cửa ở bến đầu tiên.",
+  "gap": 0.4
+ },
+ {
+  "key": "t67",
+  "voice": "Tôi đếm bằng mắt. Một, hai, ba, đến mười hai thì tôi đóng cửa.",
+  "gap": 0.5
+ },
+ {
+  "key": "t68",
+  "voice": "Có người thứ mười ba đập cửa. Tôi không mở. Tôi không được phép.",
+  "gap": 0.7
+ },
+ {
+  "key": "t69",
+  "voice": "Trong gương chiếu hậu, mười hai cái đầu đều quay ra cửa sổ.",
+  "gap": 0.5
+ },
+ {
+  "key": "t70",
+  "voice": "Trừ một người. Hàng cuối, sát cửa sau. Người đó đang đếm.",
+  "gap": 0.7
+ },
+ {
+  "key": "t71",
+  "voice": "Tôi biết cậu ta đếm ra mấy. Mười ba. Lúc nào cũng mười ba.",
+  "gap": 0.95
+ },
+ {
+  "key": "t72",
+  "voice": "Nếu đêm nay bạn lên chuyến xe cuối cùng."
+ },
+ {
+  "key": "t73",
+  "voice": "Và bạn đếm được mười ba cái đầu.",
+  "gap": 0.5
+ },
+ {
+  "key": "t74",
+  "voice": "Bạn xuống ở bến của mình, hay ngồi thêm một vòng nữa?",
+  "gap": 0.8
+ },
+ {
+  "key": "t75",
+  "voice": "Nhớ giùm tôi: đếm bằng mắt thôi.",
+  "gap": 0.6
+ },
+ {
+  "key": "t76",
+  "voice": "Gõ lựa chọn xuống bình luận. Tập sau đi theo bên đông hơn."
+ }
+]

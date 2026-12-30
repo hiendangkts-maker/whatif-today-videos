@@ -1,0 +1,11 @@
+{
+ "title": "Nếu Sài Gòn cấm sạch xe máy trong 24 giờ?",
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "+8%",
+ "gap": 0.18,
+ "tail": 1.6,
+ "music_volume": 0.14,
+ "whoosh_volume": 0.18,
+ "gl": "swangle",
+ "browser": "/usr/bin/google-chrome"
+}

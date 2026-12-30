@@ -1,0 +1,309 @@
+[
+ {
+  "key": "c01",
+  "voice": "Thành phố Hồ Chí Minh đang quản lý khoảng mười một triệu ba trăm nghìn chiếc xe máy."
+ },
+ {
+  "key": "c02",
+  "voice": "Nếu như đúng không giờ đêm nay, cả mười một triệu chiếc đó không chiếc nào được lăn bánh trong hai mươi bốn tiếng.",
+  "gap": 0.4
+ },
+ {
+  "key": "c03",
+  "voice": "Không phải để phạt ai. Chỉ một ngày thôi.",
+  "gap": 0.4
+ },
+ {
+  "key": "c04",
+  "voice": "Thành phố sẽ đứng lại, hay nó sẽ tìm ra cách?",
+  "gap": 0.65
+ },
+ {
+  "key": "c05",
+  "voice": "Giả định này có đúng ba luật, để phép thử còn công bằng.",
+  "gap": 0.4
+ },
+ {
+  "key": "c06",
+  "voice": "Luật một: chỉ xe máy bị khoá. Ô tô, xe buýt, metro, xe đạp vẫn chạy bình thường.",
+  "gap": 0.45
+ },
+ {
+  "key": "c07",
+  "voice": "Luật hai: không ai được nghỉ làm. Chợ vẫn họp, hàng vẫn phải giao, ca đêm vẫn phải đổi.",
+  "gap": 0.45
+ },
+ {
+  "key": "c08",
+  "voice": "Luật ba: không báo trước. Sáng mai mở mắt ra là đã cấm rồi.",
+  "gap": 0.6
+ },
+ {
+  "key": "c09",
+  "voice": "Ba luật đó biến một khẩu hiệu thành một bài toán.",
+  "gap": 0.4
+ },
+ {
+  "key": "c10",
+  "voice": "Và bài toán này thật ra chỉ có hai con số.",
+  "gap": 0.5
+ },
+ {
+  "key": "c11",
+  "voice": "Mười một triệu ba trăm nghìn xe máy. Và hai nghìn bốn trăm ba mươi hai chiếc xe buýt.",
+  "gap": 0.7
+ },
+ {
+  "key": "c12",
+  "voice": "Năm giờ sáng. Người đầu tiên bước ra khỏi nhà là người bán hàng ở chợ đầu mối."
+ },
+ {
+  "key": "c13",
+  "voice": "Họ chở hàng bằng xe máy. Hôm nay thì không.",
+  "gap": 0.5
+ },
+ {
+  "key": "c14",
+  "voice": "Sáu giờ ba mươi. Giờ cao điểm. Đây là lúc phép chia bắt đầu đau.",
+  "gap": 0.4
+ },
+ {
+  "key": "c15",
+  "voice": "Toàn thành phố có một trăm tám mươi tuyến buýt, với hai nghìn bốn trăm ba mươi hai xe."
+ },
+ {
+  "key": "c16",
+  "voice": "Giả sử mỗi xe chở được sáu mươi người một lượt."
+ },
+ {
+  "key": "c17",
+  "voice": "Giả sử mỗi xe chạy được mười lượt trong cả ngày hôm đó. Một con số đã rất lạc quan.",
+  "gap": 0.4
+ },
+ {
+  "key": "c18",
+  "voice": "Nhân lên: khoảng một triệu bốn trăm sáu mươi nghìn lượt khách, trong hai mươi bốn tiếng.",
+  "gap": 0.5
+ },
+ {
+  "key": "c19",
+  "voice": "Cộng thêm metro số một chạy hết công suất cả ngày. Cứ cho là tròn hai triệu lượt.",
+  "gap": 0.5
+ },
+ {
+  "key": "c20",
+  "voice": "Giờ nhìn sang vế kia. Mười một triệu ba trăm nghìn chiếc xe máy.",
+  "gap": 0.4
+ },
+ {
+  "key": "c21",
+  "voice": "Cứ cho là mỗi chiếc chỉ chở một người, và chỉ đi đúng một chuyến trong ngày.",
+  "gap": 0.4
+ },
+ {
+  "key": "c22",
+  "voice": "Vẫn là mười một triệu chuyến đi cần được thay thế.",
+  "gap": 0.5
+ },
+ {
+  "key": "c23",
+  "voice": "Giao thông công cộng gánh được hai triệu.",
+  "gap": 0.5
+ },
+ {
+  "key": "c24",
+  "voice": "Chín triệu ba trăm nghìn chuyến còn lại không có gì để đi.",
+  "gap": 0.7
+ },
+ {
+  "key": "c25",
+  "voice": "Chia ra, mỗi chiếc xe buýt ở thành phố này đang gánh phần việc của bốn nghìn sáu trăm chiếc xe máy.",
+  "gap": 0.75
+ },
+ {
+  "key": "c26",
+  "voice": "Nếu bạn còn thắc mắc vì sao cấm xe máy khó đến thế, thì con số đó là câu trả lời.",
+  "gap": 0.6
+ },
+ {
+  "key": "c27",
+  "voice": "Nhưng con số không cho biết ai gãy trước. Mà ai gãy trước mới là phần đáng nói.",
+  "gap": 0.4
+ },
+ {
+  "key": "c28",
+  "voice": "Người đi làm văn phòng gãy sau cùng. Họ đi trễ một tiếng, bị trừ lương, rồi thôi."
+ },
+ {
+  "key": "c29",
+  "voice": "Người gãy đầu tiên là người kiếm sống bằng chính cái xe.",
+  "gap": 0.4
+ },
+ {
+  "key": "c30",
+  "voice": "Shipper. Xe ôm. Người giao gas, giao nước, giao thuốc.",
+  "gap": 0.4
+ },
+ {
+  "key": "c31",
+  "voice": "Với họ, cấm xe máy một ngày không phải là bất tiện. Nó là mất đúng một ngày lương.",
+  "gap": 0.6
+ },
+ {
+  "key": "c32",
+  "voice": "Kế đó là chợ. Rau từ Đà Lạt xuống bằng xe tải, nhưng từ chợ đầu mối về tới sạp thì bằng xe máy."
+ },
+ {
+  "key": "c33",
+  "voice": "Đoạn đường cuối cùng đó thường chỉ vài cây số.",
+  "gap": 0.4
+ },
+ {
+  "key": "c34",
+  "voice": "Cả nền kinh tế vỉa hè của thành phố nằm gọn trong vài cây số ấy.",
+  "gap": 0.6
+ },
+ {
+  "key": "c35",
+  "voice": "Rồi tới bệnh viện. Người nhà tiếp tế cơm cho bệnh nhân bằng xe máy."
+ },
+ {
+  "key": "c36",
+  "voice": "Rồi tới trường học. Phụ huynh đón con bằng xe máy.",
+  "gap": 0.4
+ },
+ {
+  "key": "c37",
+  "voice": "Không chuyến nào trong số đó dài quá năm cây số. Nhưng cũng không chuyến nào bỏ được.",
+  "gap": 0.7
+ },
+ {
+  "key": "c38",
+  "voice": "Đến đây thì người Sài Gòn làm cái việc người Sài Gòn luôn làm. Lách.",
+  "gap": 0.4
+ },
+ {
+  "key": "c39",
+  "voice": "Xe đạp cũ được lôi từ gác xép xuống, bơm lại bánh."
+ },
+ {
+  "key": "c40",
+  "voice": "Ô tô cá nhân thành xe ôm. Một chuyến chở bốn người lạ, chia nhau tiền xăng."
+ },
+ {
+  "key": "c41",
+  "voice": "Xe ba gác, xe đẩy, xe kéo tay quay lại mặt đường sau hai mươi năm.",
+  "gap": 0.4
+ },
+ {
+  "key": "c42",
+  "voice": "Và thứ mạnh nhất hôm đó không phải phương tiện. Là hàng xóm.",
+  "gap": 0.5
+ },
+ {
+  "key": "c43",
+  "voice": "Ai có xe đạp thì chở giùm. Ai ở gần chợ thì mua giùm.",
+  "gap": 0.4
+ },
+ {
+  "key": "c44",
+  "voice": "Cái hẻm vốn chỉ là chỗ để xe, trong một ngày, thành hệ thống giao vận.",
+  "gap": 0.6
+ },
+ {
+  "key": "c45",
+  "voice": "Đến chiều, thành phố không chết. Nó chạy chậm lại, lệch nhịp, nhưng nó chạy.",
+  "gap": 0.5
+ },
+ {
+  "key": "c46",
+  "voice": "Và đó mới là chỗ bất ngờ.",
+  "gap": 0.7
+ },
+ {
+  "key": "c47",
+  "voice": "Thứ chết trong hai mươi bốn tiếng đó không phải thành phố.",
+  "gap": 0.5
+ },
+ {
+  "key": "c48",
+  "voice": "Thứ chết là bán kính sống của từng người.",
+  "gap": 0.7
+ },
+ {
+  "key": "c49",
+  "voice": "Ngày thường, chiếc xe máy cho bạn một vòng tròn rộng mười lăm cây số quanh nhà."
+ },
+ {
+  "key": "c50",
+  "voice": "Trong vòng tròn đó có chỗ làm lương cao hơn, trường tốt hơn, bệnh viện lớn hơn, và người bạn muốn gặp.",
+  "gap": 0.4
+ },
+ {
+  "key": "c51",
+  "voice": "Khoá xe lại, vòng tròn đó co về còn hai cây số. Đúng tầm đi bộ.",
+  "gap": 0.6
+ },
+ {
+  "key": "c52",
+  "voice": "Thành phố vẫn nguyên vẹn. Nhưng phần thành phố thuộc về bạn thì bé lại bảy lần.",
+  "gap": 0.7
+ },
+ {
+  "key": "c53",
+  "voice": "Chiếc xe máy ở Việt Nam chưa bao giờ chỉ là phương tiện. Nó là bán kính.",
+  "gap": 0.75
+ },
+ {
+  "key": "c54",
+  "voice": "Nên mọi lộ trình hạn chế xe xăng, muốn thành công, đều phải trả lời đúng một câu hỏi.",
+  "gap": 0.4
+ },
+ {
+  "key": "c55",
+  "voice": "Không phải cấm bằng cách nào. Mà là trả lại cái vòng tròn mười lăm cây số ấy bằng cách nào.",
+  "gap": 0.6
+ },
+ {
+  "key": "c56",
+  "voice": "Vì nếu không trả lại được, người ta sẽ không bỏ xe. Người ta chỉ nghèo đi.",
+  "gap": 0.8
+ },
+ {
+  "key": "c57",
+  "voice": "Đây không còn là giả định nữa. Hà Nội và thành phố Hồ Chí Minh đều đã có lộ trình siết xe chạy xăng."
+ },
+ {
+  "key": "c58",
+  "voice": "Thành phố đặt mục tiêu hai mươi phần trăm người dân đi lại bằng giao thông công cộng.",
+  "gap": 0.4
+ },
+ {
+  "key": "c59",
+  "voice": "Hiện tại gần bảy mươi phần trăm xe buýt của thành phố đã chạy điện hoặc nhiên liệu sạch.",
+  "gap": 0.4
+ },
+ {
+  "key": "c60",
+  "voice": "Phần khó không nằm ở cái xe. Nó nằm ở con số hai nghìn bốn trăm ba mươi hai.",
+  "gap": 0.75
+ },
+ {
+  "key": "c61",
+  "voice": "Nếu mai thành phố khoá xe máy của bạn đúng một ngày."
+ },
+ {
+  "key": "c62",
+  "voice": "Bạn đi bộ đi làm, hay bạn xin nghỉ?",
+  "gap": 0.7
+ },
+ {
+  "key": "c63",
+  "voice": "Và nếu chỗ bạn ở có xe buýt chạy ngang mỗi mười phút, câu trả lời có đổi không?",
+  "gap": 0.5
+ },
+ {
+  "key": "c64",
+  "voice": "Gõ xuống bình luận quãng đường đi làm của bạn. Tập sau mình tính thử bằng chính con số của các bạn."
+ }
+]

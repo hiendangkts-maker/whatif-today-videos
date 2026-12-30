@@ -1,0 +1,803 @@
+[
+ {
+  "scene": "busstop",
+  "bus": true,
+  "sfx": "engine",
+  "sfxVol": 0.35,
+  "vig": true,
+  "b": "t01",
+  "w": 0
+ },
+ {
+  "scene": "busstop",
+  "bus": true,
+  "signLit": true,
+  "sfx": "creak",
+  "sfxVol": 0.5,
+  "vig": true,
+  "b": "t02",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 11,
+  "who": "tung",
+  "expr": "tired",
+  "vig": true,
+  "sfx": "engine",
+  "sfxVol": 0.3,
+  "b": "t03",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 12,
+  "back": true,
+  "big": "MƯỜI BA",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.5,
+  "vig": 0.85,
+  "b": "t04",
+  "w": 0
+ },
+ {
+  "scene": "busstop",
+  "bus": true,
+  "tag": "23:40",
+  "sfx": "engine",
+  "sfxVol": 0.3,
+  "b": "t05",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 8,
+  "who": "tung",
+  "granny": true,
+  "vig": true,
+  "b": "t06",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 8,
+  "granny": true,
+  "gexpr": "calm",
+  "who": "tung",
+  "rule": {
+   "n": 1,
+   "text": "Xe này chỉ nhận đúng mười hai khách. Đừng hỏi vì sao."
+  },
+  "b": "t07",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 8,
+  "granny": true,
+  "gexpr": "calm",
+  "who": "tung",
+  "rule": {
+   "n": 2,
+   "text": "Muốn đếm thì đếm bằng mắt. Đừng bao giờ đếm thành tiếng."
+  },
+  "b": "t08",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 8,
+  "granny": true,
+  "gexpr": "smirk",
+  "who": "tung",
+  "rule": {
+   "n": 3,
+   "text": "Đếm ra mười ba thì cứ ngồi yên. Đừng xuống ở bến của mình."
+  },
+  "b": "t09",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 8,
+  "granny": true,
+  "gexpr": "smirk",
+  "who": "tung",
+  "expr": "scared",
+  "bubble": "Bà không xuống.",
+  "sfx": "heart",
+  "sfxVol": 0.4,
+  "vig": 0.85,
+  "b": "t10",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 6,
+  "who": "tung",
+  "expr": "tired",
+  "vig": true,
+  "b": "t11",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 9,
+  "who": "tung",
+  "sfx": "engine",
+  "sfxVol": 0.3,
+  "b": "t12",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 11,
+  "who": "tung",
+  "hud": {
+   "label": "ĐẾM ĐƯỢC",
+   "value": 12,
+   "from": 0,
+   "unit": "người"
+  },
+  "hudTop": 1060,
+  "b": "t13",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 11,
+  "who": "tung",
+  "hud": {
+   "label": "LÊN XE",
+   "value": 12,
+   "from": 0,
+   "unit": "người"
+  },
+  "hudTop": 1060,
+  "b": "t14",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 12,
+  "back": true,
+  "who": "tung",
+  "expr": "scared",
+  "hud": {
+   "label": "QUA CẦU",
+   "value": 13,
+   "from": 12,
+   "unit": "người"
+  },
+  "hudTop": 1060,
+  "sfx": "boom",
+  "sfxVol": 0.4,
+  "vig": 0.85,
+  "b": "t15",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 12,
+  "back": true,
+  "who": "tung",
+  "expr": "scared",
+  "vig": 0.85,
+  "b": "t16",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "low": true,
+  "shadows": 12,
+  "heads": 11,
+  "vig": true,
+  "b": "t17",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "low": true,
+  "shadows": 11,
+  "heads": 11,
+  "big": "THIẾU MỘT BÓNG",
+  "sfx": "boom",
+  "sfxVol": 0.4,
+  "vig": 0.9,
+  "b": "t18",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "low": true,
+  "shoes": 12,
+  "heads": 11,
+  "vig": true,
+  "b": "t19",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "low": true,
+  "shoes": 13,
+  "heads": 11,
+  "big": "13 ĐÔI GIÀY",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.45,
+  "vig": 0.9,
+  "b": "t20",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "low": true,
+  "shoes": 13,
+  "shadows": 11,
+  "heads": 11,
+  "vig": 0.9,
+  "sfx": "heart",
+  "sfxVol": 0.35,
+  "b": "t21",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 11,
+  "who": "tung",
+  "pose": "walk",
+  "walk": true,
+  "vig": 0.85,
+  "b": "t22",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 12,
+  "who": "tung",
+  "pose": "walk",
+  "walk": true,
+  "vig": 0.85,
+  "b": "t23",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 12,
+  "back": true,
+  "vig": 0.9,
+  "sfx": "creak",
+  "sfxVol": 0.4,
+  "b": "t24",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 12,
+  "back": true,
+  "big": "ĐANG ĐẾM TÔI",
+  "sfx": "heart",
+  "sfxVol": 0.5,
+  "vig": 0.95,
+  "b": "t25",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 12,
+  "who": "tung",
+  "expr": "scared",
+  "vig": 0.9,
+  "b": "t26",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 12,
+  "who": "tung",
+  "expr": "scared",
+  "stopped": true,
+  "sfx": "bell",
+  "sfxVol": 0.5,
+  "vig": 0.85,
+  "b": "t27",
+  "w": 0
+ },
+ {
+  "scene": "busstop",
+  "who": "tung",
+  "expr": "tired",
+  "bus": true,
+  "sfx": "engine",
+  "sfxVol": 0.3,
+  "b": "t28",
+  "w": 0
+ },
+ {
+  "scene": "busstop",
+  "day": true,
+  "who": "tung",
+  "expr": "tired",
+  "b": "t29",
+  "w": 0
+ },
+ {
+  "scene": "busstop",
+  "day": true,
+  "tag": "NGHỈ GIỮA CA",
+  "b": "t30",
+  "w": 0
+ },
+ {
+  "scene": "diary",
+  "b": "t31",
+  "w": 0
+ },
+ {
+  "scene": "diary",
+  "b": "t32",
+  "w": 0
+ },
+ {
+  "scene": "diary",
+  "hud": {
+   "label": "ĐÊM 20",
+   "value": 12,
+   "from": 0,
+   "unit": "gạch"
+  },
+  "hudTop": 1060,
+  "b": "t33",
+  "w": 0
+ },
+ {
+  "scene": "diary",
+  "hud": {
+   "label": "ĐÊM 23",
+   "value": 13,
+   "from": 12,
+   "unit": "gạch"
+  },
+  "hudTop": 1060,
+  "sfx": "click",
+  "sfxVol": 0.45,
+  "b": "t34",
+  "w": 0,
+  "state": "last"
+ },
+ {
+  "scene": "diary",
+  "bubble": "cô gái — bến hẻm Hai Bà Trưng",
+  "b": "t35",
+  "w": 0,
+  "state": "last"
+ },
+ {
+  "scene": "diary",
+  "big": "KHÔNG BAO GIỜ VỀ",
+  "sfx": "boom",
+  "sfxVol": 0.4,
+  "vig": 0.85,
+  "b": "t36",
+  "w": 0
+ },
+ {
+  "scene": "diary",
+  "vig": true,
+  "b": "t37",
+  "w": 0
+ },
+ {
+  "scene": "diary",
+  "tag": "AI XUỐNG BẾN CỦA MÌNH",
+  "b": "t38",
+  "w": 0
+ },
+ {
+  "scene": "diary",
+  "vig": 0.85,
+  "sfx": "creak",
+  "sfxVol": 0.4,
+  "b": "t39",
+  "w": 0,
+  "state": "last"
+ },
+ {
+  "scene": "diary",
+  "big": "12 KHÁCH + 1 TÀI XẾ",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.5,
+  "vig": 0.9,
+  "b": "t40",
+  "w": 0,
+  "state": "last"
+ },
+ {
+  "scene": "busstop",
+  "who": "tung",
+  "pose": "stand",
+  "expr": "tired",
+  "vig": true,
+  "b": "t41",
+  "w": 0
+ },
+ {
+  "scene": "diary",
+  "vig": true,
+  "b": "t42",
+  "w": 0
+ },
+ {
+  "scene": "diary",
+  "big": "LUÔN CÓ NGƯỜI",
+  "sfx": "heart",
+  "sfxVol": 0.4,
+  "vig": 0.9,
+  "b": "t43",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 12,
+  "vig": 0.85,
+  "b": "t44",
+  "w": 0
+ },
+ {
+  "scene": "diary",
+  "vig": true,
+  "sfx": "click",
+  "sfxVol": 0.4,
+  "b": "t45",
+  "w": 0,
+  "state": "last"
+ },
+ {
+  "scene": "diary",
+  "big": "ĐỪNG LÀ KHÁCH",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.45,
+  "vig": 0.85,
+  "b": "t46",
+  "w": 0,
+  "state": "last"
+ },
+ {
+  "scene": "busstop",
+  "bus": true,
+  "who": "tung",
+  "sfx": "engine",
+  "sfxVol": 0.35,
+  "b": "t47",
+  "w": 0
+ },
+ {
+  "scene": "driverseat",
+  "stand": true,
+  "who": "tung",
+  "vig": true,
+  "sfx": "engine",
+  "sfxVol": 0.32,
+  "b": "t48",
+  "w": 0
+ },
+ {
+  "scene": "driverseat",
+  "stand": true,
+  "who": "tung",
+  "expr": "calm",
+  "big": "MƯỜI HAI",
+  "vig": true,
+  "b": "t49",
+  "w": 0
+ },
+ {
+  "scene": "driverseat",
+  "stand": true,
+  "who": "tung",
+  "vig": true,
+  "b": "t50",
+  "w": 0
+ },
+ {
+  "scene": "driverseat",
+  "stand": true,
+  "who": "tung",
+  "expr": "scared",
+  "stopped": true,
+  "sfx": "bell",
+  "sfxVol": 0.45,
+  "vig": 0.85,
+  "b": "t51",
+  "w": 0
+ },
+ {
+  "scene": "busstop",
+  "signLit": true,
+  "bus": true,
+  "big": "BẾN 13",
+  "sfx": "boom",
+  "sfxVol": 0.4,
+  "vig": 0.9,
+  "b": "t52",
+  "w": 0
+ },
+ {
+  "scene": "driverseat",
+  "stand": true,
+  "who": "tung",
+  "expr": "scared",
+  "stopped": true,
+  "vig": 0.9,
+  "b": "t53",
+  "w": 0
+ },
+ {
+  "scene": "driverseat",
+  "stand": true,
+  "who": "tung",
+  "expr": "shock",
+  "stopped": true,
+  "turn": true,
+  "sfx": "creak",
+  "sfxVol": 0.55,
+  "vig": 0.9,
+  "b": "t54",
+  "w": 0
+ },
+ {
+  "scene": "driverseat",
+  "stand": true,
+  "who": "tung",
+  "expr": "shock",
+  "stopped": true,
+  "turn": true,
+  "dexpr": "smirk",
+  "vig": 0.95,
+  "b": "t55",
+  "w": 0
+ },
+ {
+  "scene": "driverseat",
+  "stand": true,
+  "who": "tung",
+  "expr": "shock",
+  "stopped": true,
+  "turn": true,
+  "dexpr": "smirk",
+  "big": "LÀ ÔNG ẤY",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.5,
+  "vig": 0.95,
+  "b": "t56",
+  "w": 0
+ },
+ {
+  "scene": "driverseat",
+  "stand": true,
+  "who": "tung",
+  "expr": "shock",
+  "stopped": true,
+  "turn": true,
+  "dexpr": "smirk",
+  "bubble": "Đủ ca rồi. Xuống đi.",
+  "vig": 0.95,
+  "sfx": "heart",
+  "sfxVol": 0.45,
+  "b": "t57",
+  "w": 0
+ },
+ {
+  "scene": "driverseat",
+  "stand": true,
+  "who": "tung",
+  "expr": "shock",
+  "stopped": true,
+  "turn": true,
+  "dexpr": "calm",
+  "vig": 0.9,
+  "b": "t58",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 12,
+  "vig": 0.9,
+  "big": "CHỖ THỨ 13",
+  "sfx": "boom",
+  "sfxVol": 0.4,
+  "b": "t59",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 12,
+  "back": true,
+  "rule": {
+   "n": 2,
+   "text": "Đếm thành tiếng là tự nhận mình ngồi chỗ đó."
+  },
+  "vig": 0.9,
+  "b": "t60",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 11,
+  "rule": {
+   "n": 3,
+   "text": "Xuống ở bến của mình là bỏ lại cái xe thiếu đúng một người."
+  },
+  "vig": 0.9,
+  "b": "t61",
+  "w": 0
+ },
+ {
+  "scene": "driverseat",
+  "stand": true,
+  "who": "tung",
+  "expr": "shock",
+  "stopped": true,
+  "turn": true,
+  "vig": 0.95,
+  "sfx": "heart",
+  "sfxVol": 0.5,
+  "b": "t62",
+  "w": 0
+ },
+ {
+  "scene": "driverseat",
+  "stand": true,
+  "who": "tung",
+  "expr": "shock",
+  "stopped": true,
+  "driver": false,
+  "big": "THAY CA",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.55,
+  "vig": 0.95,
+  "b": "t63",
+  "w": 0
+ },
+ {
+  "scene": "busstop",
+  "away": true,
+  "awayWho": "taixe",
+  "signLit": true,
+  "vig": 0.9,
+  "sfx": "wind",
+  "sfxVol": 0.35,
+  "b": "t64",
+  "w": 0
+ },
+ {
+  "scene": "driverseat",
+  "driver": false,
+  "wheelglow": true,
+  "stopped": true,
+  "vig": 0.9,
+  "sfx": "heart",
+  "sfxVol": 0.3,
+  "b": "t65",
+  "w": 0
+ },
+ {
+  "scene": "driverseat",
+  "driver": false,
+  "wheelglow": true,
+  "tag": "23:40",
+  "sfx": "engine",
+  "sfxVol": 0.3,
+  "vig": 0.85,
+  "b": "t66",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 12,
+  "hud": {
+   "label": "ĐẾM BẰNG MẮT",
+   "value": 12,
+   "from": 1,
+   "unit": "người"
+  },
+  "hudTop": 1060,
+  "vig": 0.85,
+  "b": "t67",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "hand": true,
+  "heads": 12,
+  "stopped": true,
+  "sfx": "knock",
+  "sfxVol": 0.6,
+  "vig": 0.9,
+  "b": "t68",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "mirror": true,
+  "heads": 12,
+  "vig": 0.9,
+  "b": "t69",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "mirror": true,
+  "mireyes": true,
+  "heads": 12,
+  "sfx": "heart",
+  "sfxVol": 0.45,
+  "vig": 0.95,
+  "b": "t70",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 12,
+  "back": true,
+  "big": "LÚC NÀO CŨNG 13",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.5,
+  "vig": 0.95,
+  "b": "t71",
+  "w": 0
+ },
+ {
+  "scene": "busstop",
+  "bus": true,
+  "sfx": "engine",
+  "sfxVol": 0.3,
+  "vig": true,
+  "b": "t72",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 12,
+  "vig": 0.85,
+  "b": "t73",
+  "w": 0
+ },
+ {
+  "scene": "bus",
+  "heads": 12,
+  "back": true,
+  "choice": [
+   "XUỐNG BẾN CỦA MÌNH",
+   "NGỒI THÊM MỘT VÒNG"
+  ],
+  "vig": 0.9,
+  "b": "t74",
+  "w": 0
+ },
+ {
+  "scene": "driverseat",
+  "driver": false,
+  "wheelglow": true,
+  "vig": 0.9,
+  "b": "t75",
+  "w": 0
+ },
+ {
+  "scene": "busstop",
+  "bus": true,
+  "away": true,
+  "awayWho": "tung",
+  "vig": 0.9,
+  "sfx": "engine",
+  "sfxVol": 0.28,
+  "b": "t76",
+  "w": 0
+ }
+]

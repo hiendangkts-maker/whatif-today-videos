@@ -1,0 +1,9 @@
+{
+ "title": "Nếu bạn không thắt dây an toàn?",
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "+15%",
+ "gap": 0.1,
+ "tail": 1.0,
+ "music_bpm": 124,
+ "music_volume": 0.2
+}

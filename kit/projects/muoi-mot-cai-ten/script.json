@@ -1,0 +1,373 @@
+[
+ {
+  "key": "n01",
+  "voice": "Nếu như có một dãy trọ mười hai phòng, nhưng chỉ có mười một cái bảng tên."
+ },
+ {
+  "key": "n02",
+  "voice": "Phòng cuối dãy không có bảng. Không phải vì nó trống.",
+  "gap": 0.5
+ },
+ {
+  "key": "n03",
+  "voice": "Mà vì cái tên trên đó vừa bị ai đó đọc lên.",
+  "gap": 0.7
+ },
+ {
+  "key": "n04",
+  "voice": "Ở đây, tên của bạn là chỗ của bạn trong trí nhớ người khác.",
+  "gap": 0.8
+ },
+ {
+  "key": "n05",
+  "voice": "Tôi dọn vào phòng bốn hồi tháng trước. Rẻ bất thường, sạch bất thường."
+ },
+ {
+  "key": "n06",
+  "voice": "Bà chủ trọ đưa chìa khoá, rồi dặn ba điều. Bà không gọi đó là nội quy.",
+  "gap": 0.5
+ },
+ {
+  "key": "n07",
+  "voice": "Luật một: đừng bao giờ đọc to cái tên trên cửa phòng người khác.",
+  "gap": 0.5,
+  "tts": {
+   "voice": "vi-VN-HoaiMyNeural",
+   "rate": "-12%",
+   "pitch": "-10Hz"
+  }
+ },
+ {
+  "key": "n08",
+  "voice": "Luật hai: tên của con chỉ được viết đúng một chỗ.",
+  "gap": 0.5,
+  "tts": {
+   "voice": "vi-VN-HoaiMyNeural",
+   "rate": "-12%",
+   "pitch": "-10Hz"
+  }
+ },
+ {
+  "key": "n09",
+  "voice": "Luật ba: nếu con quên tên ai ở đây, đừng hỏi. Hỏi là nhận.",
+  "gap": 0.6,
+  "tts": {
+   "voice": "vi-VN-HoaiMyNeural",
+   "rate": "-12%",
+   "pitch": "-10Hz"
+  }
+ },
+ {
+  "key": "n10",
+  "voice": "Tôi hỏi bà, nhận cái gì. Bà đặt chìa khoá vào tay tôi rồi đi xuống nhà.",
+  "gap": 0.7
+ },
+ {
+  "key": "n11",
+  "voice": "Ba tuần đầu, tôi nghĩ đó chỉ là chuyện kiêng cữ của người già.",
+  "gap": 0.4
+ },
+ {
+  "key": "n12",
+  "voice": "Cho tới khi tôi để ý: ở dãy này không ai gọi tên ai bao giờ.",
+  "gap": 0.75
+ },
+ {
+  "key": "n13",
+  "voice": "Người ta gõ cửa nhau bằng ba tiếng gõ. Nhờ nhau bằng cách chỉ tay."
+ },
+ {
+  "key": "n14",
+  "voice": "Hành lang có mười hai cánh cửa. Tôi đếm bảng tên. Mười một.",
+  "gap": 0.6
+ },
+ {
+  "key": "n15",
+  "voice": "Cánh cửa cuối dãy chỉ còn bốn cái lỗ vít.",
+  "gap": 0.7
+ },
+ {
+  "key": "n16",
+  "voice": "Cô gái phòng chín là người duy nhất chịu nói chuyện với tôi.",
+  "gap": 0.4
+ },
+ {
+  "key": "n17",
+  "voice": "Cô cho tôi mượn ô, chỉ tôi chỗ đổ rác, nhắc tôi khoá cổng sau mười giờ."
+ },
+ {
+  "key": "n18",
+  "voice": "Ba tuần, tôi chưa hỏi tên cô lần nào. Ở đây không ai hỏi.",
+  "gap": 0.6
+ },
+ {
+  "key": "n19",
+  "voice": "Một tối, cô gõ cửa phòng tôi. Mặt tái mét.",
+  "gap": 0.5
+ },
+ {
+  "key": "n20",
+  "voice": "Cô hỏi: anh còn nhớ tên em không.",
+  "gap": 0.8
+ },
+ {
+  "key": "n21",
+  "voice": "Tôi đứng đó, miệng mở ra, và không có gì đi ra khỏi miệng tôi.",
+  "gap": 0.6
+ },
+ {
+  "key": "n22",
+  "voice": "Tôi biết mặt cô. Biết giọng. Biết cô hay buộc tóc bằng dây thun xanh.",
+  "gap": 0.4
+ },
+ {
+  "key": "n23",
+  "voice": "Nhưng chỗ đáng lẽ là cái tên, trong đầu tôi, trống trơn.",
+  "gap": 0.8
+ },
+ {
+  "key": "n24",
+  "voice": "Cô gật đầu như đã biết trước câu trả lời, rồi về phòng.",
+  "gap": 0.7
+ },
+ {
+  "key": "n25",
+  "voice": "Luật ba cấm tôi hỏi. Nhưng luật ba không cấm tôi đi đọc.",
+  "gap": 0.6
+ },
+ {
+  "key": "n26",
+  "voice": "Tôi xuống hành lang, đứng trước cửa phòng chín.",
+  "gap": 0.7
+ },
+ {
+  "key": "n27",
+  "voice": "Trên bảng có một cái tên. Tôi đọc nó lên, đúng một lần, rất nhỏ.",
+  "gap": 0.9
+ },
+ {
+  "key": "n28",
+  "voice": "Đèn hành lang không tắt. Không có gió. Không có tiếng gì hết.",
+  "gap": 0.8
+ },
+ {
+  "key": "n29",
+  "voice": "Sáng hôm sau, cửa phòng chín mở toang.",
+  "gap": 0.5
+ },
+ {
+  "key": "n30",
+  "voice": "Trong phòng không có đồ đạc, không có bụi. Như chưa từng có ai ở.",
+  "gap": 0.6
+ },
+ {
+  "key": "n31",
+  "voice": "Cái bảng tên trên cửa đã trắng trơn.",
+  "gap": 0.8
+ },
+ {
+  "key": "n32",
+  "voice": "Tôi hỏi người phòng tám. Anh ta nói phòng chín bỏ trống từ đầu năm.",
+  "gap": 0.5
+ },
+ {
+  "key": "n33",
+  "voice": "Tôi gọi số của cô. Thuê bao không tồn tại.",
+  "gap": 0.5
+ },
+ {
+  "key": "n34",
+  "voice": "Tôi mở lại ảnh chụp hôm đi đổ rác. Trong ảnh chỉ có tôi và cái thùng rác.",
+  "gap": 0.7
+ },
+ {
+  "key": "n35",
+  "voice": "Cả dãy trọ quên cô trong một đêm. Trừ tôi.",
+  "gap": 0.9
+ },
+ {
+  "key": "n36",
+  "voice": "Tôi xuống hỏi bà chủ. Bà không chối, cũng không giải thích."
+ },
+ {
+  "key": "n37",
+  "voice": "Bà đưa tôi một cuốn sổ tiền trọ, ghi từ năm chín mươi tám.",
+  "gap": 0.5
+ },
+ {
+  "key": "n38",
+  "voice": "Mỗi tháng một trang. Mỗi trang là một danh sách tên.",
+  "gap": 0.4
+ },
+ {
+  "key": "n39",
+  "voice": "Trang nào cũng đúng mười một cái tên. Không trang nào mười hai.",
+  "gap": 0.8
+ },
+ {
+  "key": "n40",
+  "voice": "Có những cái tên bị gạch. Gạch xong, tháng sau có tên mới thế vào.",
+  "gap": 0.5
+ },
+ {
+  "key": "n41",
+  "voice": "Tôi đếm số lần gạch trong hai mươi tám năm. Hơn sáu mươi lần.",
+  "gap": 0.9
+ },
+ {
+  "key": "n42",
+  "voice": "Bà nói đúng một câu: cái nhà này chỉ giữ được mười một cái tên.",
+  "gap": 0.7,
+  "tts": {
+   "voice": "vi-VN-HoaiMyNeural",
+   "rate": "-12%",
+   "pitch": "-10Hz"
+  }
+ },
+ {
+  "key": "n43",
+  "voice": "Mười hai cái phòng, mười một chỗ trong trí nhớ.",
+  "gap": 0.6
+ },
+ {
+  "key": "n44",
+  "voice": "Ai bị đọc tên lên thì cái tên đó rơi ra khỏi danh sách.",
+  "gap": 0.5
+ },
+ {
+  "key": "n45",
+  "voice": "Người thì vẫn còn. Chỉ là không còn ai nhớ để mà đi tìm.",
+  "gap": 0.7
+ },
+ {
+  "key": "n46",
+  "voice": "Và người bị quên thì ở phòng cuối dãy. Phòng không có bảng.",
+  "gap": 0.9
+ },
+ {
+  "key": "n47",
+  "voice": "Tôi lên phòng mười hai. Cửa không khoá."
+ },
+ {
+  "key": "n48",
+  "voice": "Trong phòng có một cái giường sắt, một cái bàn, và không có gì khác.",
+  "gap": 0.5
+ },
+ {
+  "key": "n49",
+  "voice": "Trên bàn có đúng hai thứ: một cái bảng tên trắng và một con dao khắc.",
+  "gap": 0.8
+ },
+ {
+  "key": "n50",
+  "voice": "Nhà này giữ mười một cái tên. Muốn một cái tên quay về, phải có một cái tên rời đi.",
+  "gap": 0.7
+ },
+ {
+  "key": "n51",
+  "voice": "Tôi đã định khắc tên cô ấy lên cái bảng trắng đó. Nhưng như vậy là thêm cái thứ mười hai.",
+  "gap": 0.6
+ },
+ {
+  "key": "n52",
+  "voice": "Rồi tôi đọc lại luật hai. Tên của con chỉ được viết đúng một chỗ.",
+  "gap": 0.7
+ },
+ {
+  "key": "n53",
+  "voice": "Nó không nói cái chỗ đó bắt buộc phải là cửa phòng con.",
+  "gap": 0.95
+ },
+ {
+  "key": "n54",
+  "voice": "Tôi tháo bốn con vít trên cửa phòng bốn.",
+  "gap": 0.5
+ },
+ {
+  "key": "n55",
+  "voice": "Mang bảng tên của mình lên phòng mười hai, vặn vào đúng bốn cái lỗ trống.",
+  "gap": 0.9
+ },
+ {
+  "key": "n56",
+  "voice": "Sáng hôm sau tôi nghe tiếng guốc ngoài hành lang."
+ },
+ {
+  "key": "n57",
+  "voice": "Cửa phòng chín mở. Cô đứng đó, buộc tóc bằng dây thun xanh.",
+  "gap": 0.6
+ },
+ {
+  "key": "n58",
+  "voice": "Bảng tên phòng chín đã có chữ trở lại.",
+  "gap": 0.5
+ },
+ {
+  "key": "n59",
+  "voice": "Cô nhìn tôi đúng hai giây, rồi cúi đầu chào như chào một người lạ.",
+  "gap": 0.9
+ },
+ {
+  "key": "n60",
+  "voice": "Cửa phòng bốn bây giờ chỉ còn bốn cái lỗ vít.",
+  "gap": 0.8
+ },
+ {
+  "key": "n61",
+  "voice": "Vẫn đủ mười một cái tên. Nhà này chưa bao giờ sai một con số nào.",
+  "gap": 0.9
+ },
+ {
+  "key": "n62",
+  "voice": "Giờ tôi ở phòng mười hai.",
+  "gap": 0.6
+ },
+ {
+  "key": "n63",
+  "voice": "Tôi vẫn đi làm, vẫn đóng tiền trọ. Bà chủ vẫn nhận tiền và không ghi tôi vào sổ.",
+  "gap": 0.5
+ },
+ {
+  "key": "n64",
+  "voice": "Hàng xóm vẫn gật đầu khi đi ngang. Kiểu gật đầu người ta dành cho người lạ trong thang máy.",
+  "gap": 0.7
+ },
+ {
+  "key": "n65",
+  "voice": "Mỗi tối tôi viết tên mình ra giấy để khỏi quên.",
+  "gap": 0.5
+ },
+ {
+  "key": "n66",
+  "voice": "Sáng nào tờ giấy cũng trắng.",
+  "gap": 0.8
+ },
+ {
+  "key": "n67",
+  "voice": "Luật hai: chỉ được viết đúng một chỗ. Chỗ đó bây giờ nằm trên cửa phòng mười hai.",
+  "gap": 0.9
+ },
+ {
+  "key": "n68",
+  "voice": "Nếu một người sống cạnh bạn ba tuần, rồi biến mất, và không ai nhớ ra là từng có người đó."
+ },
+ {
+  "key": "n69",
+  "voice": "Bạn lấy gì để chứng minh là bạn không điên?",
+  "gap": 0.8
+ },
+ {
+  "key": "n70",
+  "voice": "Và nếu bạn ở phòng bốn, bạn tháo bảng tên xuống, hay để cô ấy ở lại phòng mười hai?",
+  "gap": 0.8
+ },
+ {
+  "key": "n71",
+  "voice": "Gõ lựa chọn xuống bình luận. Tập sau đi theo bên đông hơn.",
+  "gap": 0.5
+ },
+ {
+  "key": "n72",
+  "voice": "Còn tên tôi thì thôi, đừng hỏi. Hỏi là nhận."
+ }
+]

@@ -1,0 +1,11 @@
+{
+ "title": "Nếu chuyến xe cuối chỉ nhận đúng 12 khách?",
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-2%",
+ "gap": 0.22,
+ "tail": 1.8,
+ "music_volume": 0.08,
+ "whoosh_volume": 0.16,
+ "gl": "swangle",
+ "browser": "/usr/bin/google-chrome"
+}

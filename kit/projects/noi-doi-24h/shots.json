@@ -1,0 +1,61 @@
+[
+ {"b":"b01","w":0,"scene":"por","who":"long","expr":"smirk","cam":"a","tag":"NAM · 17 TUỔI"},
+ {"b":"b01","w":5,"scene":"desk","lines":0,"tag":"19:00 · THỨ NĂM"},
+
+ {"b":"b02","w":0,"scene":"por","who":"long","expr":"talk","cam":"b","bubble":"Con làm bài xong rồi ạ"},
+ {"b":"b02","w":6,"scene":"por","who":"tuan","expr":"calm","cam":"c","tag":"MẸ"},
+
+ {"b":"b03","w":0,"scene":"book","state":"write","tag":"24 GIỜ SAU","hud":{"label":"ĐÃ TRÔI QUA","value":24,"from":0,"unit":"giờ"}},
+ {"b":"b03","w":6,"scene":"desk","lines":6},
+
+ {"b":"b04","w":0,"scene":"book","state":"write"},
+ {"b":"b04","w":5,"scene":"por","who":"long","expr":"shock","cam":"d","onomato":"?!","flash":true,"sfx":"boom","sfxVol":0.35},
+
+ {"b":"b05","w":0,"scene":"por","who":"long","expr":"smirk","cam":"b","bubble":"Trong ví tôi có 500k"},
+ {"b":"b05","w":5,"scene":"money","tag":"THỬ LẠI","sfx":"click","sfxVol":0.5},
+
+ {"b":"b06","w":0,"scene":"por","who":"long","expr":"laugh","cam":"c"},
+ {"b":"b06","w":4,"scene":"money","big":"500.000"},
+
+ {"b":"b07","w":0,"scene":"track","tag":"NGÀY 7","hud":{"label":"HẠNG CHẠY","value":1,"from":30,"unit":"/30"}},
+ {"b":"b07","w":6,"scene":"por","who":"long","expr":"laugh","cam":"a"},
+
+ {"b":"b08","w":0,"scene":"por","who":"tuan","expr":"calm","cam":"b","tag":"KHÔNG AI THẤY LẠ"},
+ {"b":"b08","w":4,"scene":"por","who":"long","expr":"sweat","cam":"d"},
+
+ {"b":"b09","w":0,"scene":"por","who":"long","expr":"talk","cam":"a","bubble":"Mẹ tôi khoẻ lắm"},
+ {"b":"b09","w":6,"scene":"mom","state":"sick","tag":"MẸ ĐANG ỐM","tagColor":"red"},
+
+ {"b":"b10","w":0,"scene":"mom","state":"well","tag":"KHOẺ LẠI","tagColor":"green","sfx":"click","sfxVol":0.5},
+
+ {"b":"b11","w":0,"scene":"scaleq","tag":"LUẬT CHƠI"},
+
+ {"b":"b12","w":0,"scene":"por","who":"long","expr":"sweat","cam":"c"},
+ {"b":"b12","w":5,"scene":"scaleq","tag":"MỘT ĐỔI MỘT","tagColor":"red"},
+
+ {"b":"b13","w":0,"scene":"spill","tag":"NGÀY 13","sfx":"splat","sfxAt":0.5,"sfxVol":0.5},
+ {"b":"b13","w":7,"scene":"por","who":"long","expr":"shock","cam":"b"},
+
+ {"b":"b14","w":0,"scene":"por","who":"long","expr":"talk","cam":"d","bubble":"Tao làm gì có em gái!","flash":true,"sfx":"boom","sfxVol":0.45},
+
+ {"b":"b15","w":0,"scene":"gone","tag":"24 GIỜ SAU","tagColor":"red"},
+ {"b":"b15","w":7,"scene":"phone","tag":"CHỈ CÒN 1 ẢNH"},
+
+ {"b":"b16","w":0,"scene":"cup","tag":"THẾ GIỚI QUÊN SỬA"},
+
+ {"b":"b17","w":0,"scene":"por","who":"long","expr":"calm","cam":"b"},
+ {"b":"b17","w":5,"scene":"bulb","state":"on"},
+
+ {"b":"b18","w":0,"scene":"por","who":"long","expr":"talk","cam":"a","bubble":"Tôi chưa bao giờ có nó"},
+ {"b":"b18","w":7,"scene":"bulb","state":"off","flash":true,"sfx":"click","sfxVol":0.6},
+
+ {"b":"b19","w":0,"scene":"breakfast","tag":"SÁNG HÔM SAU","tagColor":"green"},
+ {"b":"b19","w":7,"scene":"breakfast","cam":"b","bubble":"Anh chiếm nhà tắm lâu quá!"},
+
+ {"b":"b20","w":0,"scene":"desk","lines":6,"time":"day"},
+ {"b":"b20","w":6,"scene":"por","who":"long","expr":"shock","cam":"b","time":"day"},
+
+ {"b":"b21","w":0,"scene":"book","state":"thanks","big":"CẢM ƠN ANH"},
+
+ {"b":"b22","w":0,"scene":"logo","tag":"WHAT IF","bubble":"Bình luận câu của bạn"}
+]

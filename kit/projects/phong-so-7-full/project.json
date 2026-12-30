@@ -1,0 +1,11 @@
+{
+ "title": "Phòng số 7 — truyện ma (bản đầy đủ)",
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-2%",
+ "gap": 0.2,
+ "tail": 1.8,
+ "music_volume": 0.2,
+ "whoosh_volume": 0.12,
+ "gl": "swangle",
+ "browser": "/usr/bin/google-chrome"
+}

@@ -1,0 +1,815 @@
+[
+ {
+  "scene": "shopfront",
+  "sign": true,
+  "tag": "03:00",
+  "sfx": "wind",
+  "sfxVol": 0.3,
+  "b": "g01",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shopfront",
+  "sign": true,
+  "b": "g01",
+  "w": 9,
+  "vig": 0.5
+ },
+ {
+  "scene": "shop",
+  "sfx": "chime",
+  "sfxVol": 0.5,
+  "b": "g02",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "book": false,
+  "b": "g03",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "kexpr": "smirk",
+  "big": "BẠN KHÔNG CHỌN GIÁ",
+  "sfx": "heart",
+  "sfxVol": 0.45,
+  "b": "g04",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "hosp",
+  "who": "ha",
+  "expr": "sad",
+  "tag": "HẠ · 24 TUỔI",
+  "b": "g05",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shopfront",
+  "who": "ha",
+  "pose": "walk",
+  "sign": true,
+  "b": "g06",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shopfront",
+  "sign": true,
+  "tag": "BẢNG GỖ TRÊN CỬA",
+  "b": "g07",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shopfront",
+  "sign": true,
+  "rule": {
+   "n": 1,
+   "text": "Ở đây chỉ đổi, không mua. Tiền không có giá trị."
+  },
+  "b": "g08",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shop",
+  "rule": {
+   "n": 2,
+   "text": "Bạn nói thứ bạn cần, tôi nói cái giá. Không mặc cả."
+  },
+  "b": "g09",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "rule": {
+   "n": 3,
+   "text": "Ba lần là hết. Không ai đổi được lần thứ tư."
+  },
+  "sfx": "wind",
+  "sfxVol": 0.25,
+  "b": "g10",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shop",
+  "who": "ha",
+  "expr": "calm",
+  "b": "g11",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "kexpr": "dead",
+  "big": "LỊCH TRẢ NỢ",
+  "sfx": "heart",
+  "sfxVol": 0.45,
+  "b": "g12",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "clockw",
+  "hour": 2,
+  "min": 55,
+  "hud": {
+   "label": "GIỜ MỞ CỬA",
+   "value": 3,
+   "from": 0,
+   "unit": "giờ"
+  },
+  "hudTop": 1050,
+  "b": "g13",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "scared",
+  "hud": {
+   "label": "LẦN ĐỔI",
+   "value": 1,
+   "from": 0,
+   "unit": "/3"
+  },
+  "hudTop": 1050,
+  "b": "g14",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "scared",
+  "bubble": "Cháu cần hai mươi tám triệu",
+  "b": "g15",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "scared",
+  "kexpr": "calm",
+  "b": "g16",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "scared",
+  "kexpr": "smirk",
+  "bubble": "Được. Giá là mùi hương",
+  "sfx": "chime",
+  "sfxVol": 0.5,
+  "b": "g17",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "hosp",
+  "who": "ha",
+  "expr": "calm",
+  "b": "g18",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shop",
+  "who": "ha",
+  "expr": "shock",
+  "big": "MẤT MÙI HƯƠNG",
+  "sfx": "heart",
+  "sfxVol": 0.5,
+  "b": "g19",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "mirror",
+  "tag": "NẾU LÀ BẠN?",
+  "b": "g20",
+  "w": 0,
+  "vig": 0.5,
+  "who": "ha",
+  "rwho": "ha",
+  "mexpr": "scared",
+  "expr": "scared"
+ },
+ {
+  "scene": "shopfront",
+  "who": "ha",
+  "pose": "walk",
+  "sign": true,
+  "b": "g21",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "calm",
+  "hud": {
+   "label": "THÍ NGHIỆM",
+   "value": 1,
+   "from": 0,
+   "unit": "/3"
+  },
+  "hudTop": 1050,
+  "b": "g22",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "calm",
+  "kexpr": "calm",
+  "bubble": "Quán không bán thứ cô mua được ngoài kia",
+  "b": "g23",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "calm",
+  "money": true,
+  "hud": {
+   "label": "THÍ NGHIỆM",
+   "value": 2,
+   "from": 1,
+   "unit": "/3"
+  },
+  "hudTop": 1050,
+  "b": "g24",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "scared",
+  "money": true,
+  "kexpr": "smirk",
+  "bubble": "Tiền ở đây nhẹ như giấy",
+  "b": "g25",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "scared",
+  "hud": {
+   "label": "THÍ NGHIỆM",
+   "value": 3,
+   "from": 2,
+   "unit": "/3"
+  },
+  "hudTop": 1050,
+  "b": "g26",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "scared",
+  "kexpr": "dead",
+  "b": "g27",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "shock",
+  "kexpr": "dead",
+  "big": "THỨ KHÔNG ĐỂ Ý",
+  "sfx": "heart",
+  "sfxVol": 0.5,
+  "b": "g28",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shop",
+  "who": "ha",
+  "expr": "scared",
+  "flick": true,
+  "b": "g29",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "sad",
+  "hud": {
+   "label": "LẦN ĐỔI",
+   "value": 2,
+   "from": 1,
+   "unit": "/3"
+  },
+  "hudTop": 1050,
+  "b": "g30",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "shock",
+  "kexpr": "calm",
+  "bubble": "Giá là một người",
+  "sfx": "boom",
+  "sfxVol": 0.4,
+  "b": "g31",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "scared",
+  "kexpr": "calm",
+  "b": "g32",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "scared",
+  "kexpr": "smirk",
+  "bubble": "Cô sẽ không biết là mình mất",
+  "b": "g33",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "hosp",
+  "who": "ha",
+  "expr": "calm",
+  "tag": "MỘT TUẦN SAU",
+  "b": "g34",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "phone",
+  "tag": "ĐỪNG XOÁ",
+  "b": "g35",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "phone",
+  "sfx": "heart",
+  "sfxVol": 0.5,
+  "b": "g36",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "book": true,
+  "keeper": false,
+  "lamp": true,
+  "sfx": "creak",
+  "sfxVol": 0.5,
+  "b": "g37",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "diary",
+  "state": "mid",
+  "b": "g38",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "diary",
+  "state": "mid",
+  "hud": {
+   "label": "SỔ NỢ · DÒNG",
+   "value": 41,
+   "from": 0,
+   "unit": ""
+  },
+  "hudTop": 1050,
+  "b": "g39",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "diary",
+  "state": "last",
+  "hud": {
+   "label": "SỔ NỢ · DÒNG",
+   "value": 60,
+   "from": 41,
+   "unit": ""
+  },
+  "hudTop": 1050,
+  "b": "g40",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "diary",
+  "state": "last",
+  "big": "KHOA · PHÒNG 7",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.45,
+  "b": "g41",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "diary",
+  "state": "last",
+  "big": "NGƯỜI THAY CA",
+  "sfx": "heart",
+  "sfxVol": 0.55,
+  "b": "g42",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "diary",
+  "state": "last",
+  "pen": true,
+  "b": "g43",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "diary",
+  "state": "last",
+  "big": "HAI BÀN TAY TRẮNG",
+  "b": "g44",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "flashback",
+  "expr": "tired",
+  "tag": "KHOA ĐÃ THỬ",
+  "b": "g45",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "flashback",
+  "expr": "shock",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.4,
+  "b": "g46",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "diary",
+  "state": "last",
+  "pen": true,
+  "b": "g47",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "diary",
+  "state": "last",
+  "big": "XIN THỨ ÔNG TA KHÔNG CÓ",
+  "sfx": "click",
+  "sfxVol": 0.5,
+  "b": "g48",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shop",
+  "tag": "KỆ TOÀN ĐỒ CỦA NGƯỜI KHÁC",
+  "b": "g49",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shopfront",
+  "who": "ha",
+  "pose": "walk",
+  "sign": true,
+  "b": "g50",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "calm",
+  "big": "XIN ĐƯỢC QUÊN",
+  "sfx": "heart",
+  "sfxVol": 0.5,
+  "b": "g51",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "calm",
+  "kexpr": "shock",
+  "hud": {
+   "label": "LẦN ĐỔI",
+   "value": 3,
+   "from": 2,
+   "unit": "/3"
+  },
+  "hudTop": 1050,
+  "b": "g52",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "calm",
+  "kexpr": "smirk",
+  "sfx": "creak",
+  "sfxVol": 0.4,
+  "b": "g53",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "calm",
+  "kexpr": "smirk",
+  "bubble": "Được. Giá là chỗ đứng của cô",
+  "sfx": "chime",
+  "sfxVol": 0.55,
+  "b": "g54",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "scared",
+  "kexpr": "smirk",
+  "kpose": "point",
+  "b": "g55",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shop",
+  "who": "ongchu",
+  "pose": "walk",
+  "expr": "calm",
+  "sfx": "creak",
+  "sfxVol": 0.5,
+  "b": "g56",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shopfront",
+  "who": "ongchu",
+  "pose": "stand",
+  "sign": true,
+  "sfx": "wind",
+  "sfxVol": 0.35,
+  "b": "g57",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shopfront",
+  "who": "ongchu",
+  "expr": "smirk",
+  "sign": true,
+  "big": "MÙI MƯA",
+  "sfx": "boom",
+  "sfxVol": 0.45,
+  "b": "g58",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "shock",
+  "keeper": false,
+  "big": "LUẬT HAI",
+  "b": "g59",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "shock",
+  "keeper": false,
+  "shake": true,
+  "b": "g60",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "scared",
+  "keeper": false,
+  "b": "g61",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "ha",
+  "expr": "dead",
+  "keeper": false,
+  "big": "NGƯỜI THAY CA",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.5,
+  "b": "g62",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "book": true,
+  "keeper": false,
+  "sfx": "creak",
+  "sfxVol": 0.45,
+  "b": "g63",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "diary",
+  "state": "last",
+  "flash": true,
+  "sfx": "heart",
+  "sfxVol": 0.55,
+  "b": "g64",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "mirror",
+  "lag": true,
+  "mexpr": "dead",
+  "b": "g65",
+  "w": 0,
+  "vig": 0.5,
+  "who": "ha",
+  "rwho": "ha",
+  "rexpr": "dead",
+  "expr": "tired"
+ },
+ {
+  "scene": "counter",
+  "keeper": "ha",
+  "kexpr": "dead",
+  "big": "TRONG QUẦY",
+  "sfx": "boom",
+  "sfxVol": 0.5,
+  "b": "g66",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "hosp",
+  "tag": "BA THÁNG SAU",
+  "b": "g67",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shopfront",
+  "sign": true,
+  "b": "g68",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shopfront",
+  "who": "khach",
+  "pose": "stand",
+  "sign": true,
+  "sfx": "chime",
+  "sfxVol": 0.6,
+  "b": "g69",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "khach",
+  "expr": "sad",
+  "keeper": "ha",
+  "kexpr": "calm",
+  "bubble": "Em cần tiền. Rất cần",
+  "b": "g70",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "khach",
+  "expr": "sad",
+  "keeper": "ha",
+  "kexpr": "dead",
+  "b": "g71",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "khach",
+  "expr": "shock",
+  "keeper": "ha",
+  "kexpr": "smirk",
+  "big": "GIÁ LÀ MÙI HƯƠNG",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.5,
+  "b": "g72",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "who": "khach",
+  "expr": "sad",
+  "keeper": "ha",
+  "kexpr": "sad",
+  "b": "g73",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "counter",
+  "keeper": "ha",
+  "kexpr": "dead",
+  "sfx": "heart",
+  "sfxVol": 0.5,
+  "b": "g74",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shopfront",
+  "sign": true,
+  "sfx": "wind",
+  "sfxVol": 0.3,
+  "b": "g75",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shopfront",
+  "sign": true,
+  "b": "g76",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shopfront",
+  "sign": true,
+  "choice": [
+   "BƯỚC VÀO",
+   "ĐI TIẾP"
+  ],
+  "b": "g77",
+  "w": 0,
+  "vig": 0.5
+ },
+ {
+  "scene": "shop",
+  "bubble": "Nhớ: bạn không chọn giá",
+  "b": "g78",
+  "w": 0,
+  "vig": 0.5
+ }
+]

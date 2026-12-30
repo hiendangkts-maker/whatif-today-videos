@@ -1,0 +1,11 @@
+{
+ "title": "Nếu dãy trọ 12 phòng chỉ có 11 cái bảng tên?",
+ "voice": "vi-VN-NamMinhNeural",
+ "rate": "-2%",
+ "gap": 0.22,
+ "tail": 1.8,
+ "music_volume": 0.09,
+ "whoosh_volume": 0.16,
+ "gl": "swangle",
+ "browser": "/usr/bin/google-chrome"
+}

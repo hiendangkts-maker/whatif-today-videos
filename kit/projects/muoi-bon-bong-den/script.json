@@ -1,0 +1,403 @@
+[
+ {
+  "key": "n01",
+  "voice": "Tháng trước tôi trả tiền điện cho mười bốn bóng đèn mà tôi chưa từng bật lần nào.",
+  "gap": 0.45
+ },
+ {
+  "key": "n02",
+  "voice": "Nhà tôi thuê có đúng một cái bóng. Bà chủ bắt tôi để nó sáng suốt đêm.",
+  "gap": 0.4
+ },
+ {
+  "key": "n03",
+  "voice": "Nếu như trong nhà bạn có những bóng đèn mà bạn không tìm ra công tắc.",
+  "gap": 0.5
+ },
+ {
+  "key": "n04",
+  "voice": "Và tháng nào bạn cũng trả tiền cho chúng, đúng hạn, không thiếu một đồng.",
+  "gap": 0.8
+ },
+ {
+  "key": "n05",
+  "voice": "Tôi dọn vào căn nhà ống bốn tầng trong hẻm, hồi tháng ba năm ngoái.",
+  "gap": 0.25
+ },
+ {
+  "key": "n06",
+  "voice": "Giá thuê bằng một phần ba chỗ khác, vì chủ nhà chỉ cho thuê tầng trệt.",
+  "gap": 0.25
+ },
+ {
+  "key": "n07",
+  "voice": "Ba tầng trên khoá hết. Bà Sáu nói trên đó để đồ, không ai ở.",
+  "gap": 0.35
+ },
+ {
+  "key": "n08",
+  "voice": "Hôm đưa chìa khoá, bà dặn tôi đúng ba điều. Bà không gọi đó là nội quy.",
+  "gap": 0.5
+ },
+ {
+  "key": "n09",
+  "voice": "Thứ nhất. Trong nhà lúc nào cũng phải có đúng một bóng đèn sáng.",
+  "gap": 0.4,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n10",
+  "voice": "Không bao giờ tắt hết. Cũng không bao giờ để hai bóng cùng sáng.",
+  "gap": 0.5
+ },
+ {
+  "key": "n11",
+  "voice": "Thứ hai. Bóng cháy thì thay ngay trong đêm, đừng đợi tới sáng.",
+  "gap": 0.5,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n12",
+  "voice": "Thứ ba. Thấy bóng nào sáng mà con không bật thì đừng tắt. Tắt là nhận.",
+  "gap": 0.6,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n13",
+  "voice": "Tôi hỏi nhận cái gì. Bà không trả lời, chỉ đưa tôi một hộp bóng chín oát, còn mười một cái.",
+  "gap": 0.35
+ },
+ {
+  "key": "n14",
+  "voice": "Tôi nghĩ bà sợ trộm, nhà có đèn là có người. Tôi gật cho xong chuyện.",
+  "gap": 0.6
+ },
+ {
+  "key": "n15",
+  "voice": "Nửa năm đầu không có gì hết. Tôi bật cái bóng ở phòng ngoài, tắt sạch chỗ còn lại.",
+  "gap": 0.25
+ },
+ {
+  "key": "n16",
+  "voice": "Đi làm về nó vẫn sáng. Đi ngủ cũng để sáng. Riết thành quen.",
+  "gap": 0.3
+ },
+ {
+  "key": "n17",
+  "voice": "Cái hẻm đó yên tới mức nằm trong nhà nghe được tiếng tủ lạnh nhà bên.",
+  "gap": 0.3
+ },
+ {
+  "key": "n18",
+  "voice": "Tôi còn thấy mình khôn: thuê được nhà nguyên căn với giá một phòng trọ.",
+  "gap": 0.7
+ },
+ {
+  "key": "n19",
+  "voice": "Tới tháng thứ bảy thì cái hoá đơn về.",
+  "gap": 0.45
+ },
+ {
+  "key": "n20",
+  "voice": "Một trăm mười bốn số điện.",
+  "gap": 0.7
+ },
+ {
+  "key": "n21",
+  "voice": "Tôi ngồi tính lại, vì tôi biết rõ trong nhà mình có đúng những gì.",
+  "gap": 0.3
+ },
+ {
+  "key": "n22",
+  "voice": "Một bóng chín oát, bật mười hai tiếng một ngày. Ba phẩy hai số một tháng.",
+  "gap": 0.3
+ },
+ {
+  "key": "n23",
+  "voice": "Cái quạt bốn mươi lăm oát, chạy tám tiếng mỗi đêm. Mười phẩy tám số.",
+  "gap": 0.3
+ },
+ {
+  "key": "n24",
+  "voice": "Nồi cơm điện năm trăm oát, nửa tiếng mỗi ngày. Bảy phẩy năm số.",
+  "gap": 0.3
+ },
+ {
+  "key": "n25",
+  "voice": "Cộng thêm sạc điện thoại với cái ấm đun nước, tôi ra khoảng hai mươi bốn số.",
+  "gap": 0.45
+ },
+ {
+  "key": "n26",
+  "voice": "Hoá đơn ghi một trăm mười bốn. Dư ra chín mươi số.",
+  "gap": 0.6
+ },
+ {
+  "key": "n27",
+  "voice": "Chín mươi số điện đó phải chạy ở đâu đó.",
+  "gap": 0.45
+ },
+ {
+  "key": "n28",
+  "voice": "Một cái bóng chín oát cháy hai mươi bốn trên hai mươi bốn, suốt ba mươi ngày, ăn sáu phẩy năm số.",
+  "gap": 0.4
+ },
+ {
+  "key": "n29",
+  "voice": "Chín mươi chia cho sáu phẩy năm. Ra gần mười bốn.",
+  "gap": 0.6
+ },
+ {
+  "key": "n30",
+  "voice": "Mười bốn cái bóng đèn. Sáng cả ngày lẫn đêm. Ở đâu đó trong căn nhà này.",
+  "gap": 0.8
+ },
+ {
+  "key": "n31",
+  "voice": "Tôi soi từng ổ cắm ở tầng trệt. Đếm được chín cái, không cái nào cắm gì.",
+  "gap": 0.3
+ },
+ {
+  "key": "n32",
+  "voice": "Tôi cúp luôn cầu dao phòng mình rồi ra sân nhìn lên.",
+  "gap": 0.4
+ },
+ {
+  "key": "n33",
+  "voice": "Ba tầng trên tối đen. Tôi thở ra, nghĩ chắc cái công tơ hư.",
+  "gap": 0.5
+ },
+ {
+  "key": "n34",
+  "voice": "Hôm sau tôi gọi điện lực xuống kiểm tra.",
+  "gap": 0.4
+ },
+ {
+  "key": "n35",
+  "voice": "Công tơ chạy đúng. Nhà anh có nhánh thứ hai, kéo thẳng lên mấy tầng trên.",
+  "gap": 0.35,
+  "tts": {
+   "voice": "5"
+  }
+ },
+ {
+  "key": "n36",
+  "voice": "Mà nhánh đó không có cầu dao ở dưới này. Anh hỏi chủ nhà đi.",
+  "gap": 0.5,
+  "tts": {
+   "voice": "5"
+  }
+ },
+ {
+  "key": "n37",
+  "voice": "Tôi hỏi bà Sáu. Bà chỉ nói: con đóng tiền đủ là được rồi.",
+  "gap": 0.4
+ },
+ {
+  "key": "n38",
+  "voice": "Rồi bà hỏi tôi một câu, rất nhẹ. Tối qua nhà con có mấy bóng sáng.",
+  "gap": 0.8
+ },
+ {
+  "key": "n39",
+  "voice": "Chuyện xảy ra đêm tháng mười một, gần một giờ sáng.",
+  "gap": 0.4
+ },
+ {
+  "key": "n40",
+  "voice": "Cái bóng của tôi nổ đánh tách một tiếng rồi tắt ngúm.",
+  "gap": 0.5
+ },
+ {
+  "key": "n41",
+  "voice": "Nhà tối hoàn toàn. Tôi nhớ ngay cái luật thứ nhất.",
+  "gap": 0.4
+ },
+ {
+  "key": "n42",
+  "voice": "Tôi lục cái hộp bà Sáu đưa. Hộp rỗng. Bảy tháng tôi đã thay hết mười một cái bóng.",
+  "gap": 0.4
+ },
+ {
+  "key": "n43",
+  "voice": "Tiệm tạp hoá đầu hẻm đóng cửa từ mười giờ.",
+  "gap": 0.5
+ },
+ {
+  "key": "n44",
+  "voice": "Tôi đứng giữa nhà, đếm coi tối nay nhà mình có mấy bóng sáng. Không có cái nào.",
+  "gap": 0.6
+ },
+ {
+  "key": "n45",
+  "voice": "Rồi tôi nhìn về phía cầu thang.",
+  "gap": 0.6
+ },
+ {
+  "key": "n46",
+  "voice": "Dưới khe cửa tầng hai có một vạch sáng. Vàng, đều, không nhấp nháy.",
+  "gap": 0.6
+ },
+ {
+  "key": "n47",
+  "voice": "Trong nhà vẫn có một bóng đang sáng. Chỉ là nó không phải của tôi.",
+  "gap": 0.6
+ },
+ {
+  "key": "n48",
+  "voice": "Luật một vẫn đúng. Nhà vẫn có đúng một bóng sáng.",
+  "gap": 0.4
+ },
+ {
+  "key": "n49",
+  "voice": "Còn luật ba thì cấm tôi tắt nó.",
+  "gap": 0.7
+ },
+ {
+  "key": "n50",
+  "voice": "Tôi hiểu ra cái bẫy nằm ở chỗ nào.",
+  "gap": 0.5
+ },
+ {
+  "key": "n51",
+  "voice": "Nếu đêm nay tôi không có bóng nào, thì cái bóng sáng của căn nhà này nằm ở trên đó.",
+  "gap": 0.5
+ },
+ {
+  "key": "n52",
+  "voice": "Và chỗ của tôi trong nhà, kể từ đêm nay, là một cái bóng trên trần tầng hai.",
+  "gap": 0.9
+ },
+ {
+  "key": "n53",
+  "voice": "Tôi lên tới chiếu nghỉ. Cửa tầng hai có khoá, nhưng khoá lỏng, đẩy thì hở ra một khe.",
+  "gap": 0.4
+ },
+ {
+  "key": "n54",
+  "voice": "Tôi ghé mắt nhìn vào.",
+  "gap": 0.6
+ },
+ {
+  "key": "n55",
+  "voice": "Trần nhà trên đó căng một sợi dây điện, chạy từ bức tường này sang bức tường kia.",
+  "gap": 0.4
+ },
+ {
+  "key": "n56",
+  "voice": "Trên sợi dây là một hàng đui đèn. Tôi đếm được mười lăm cái.",
+  "gap": 0.5
+ },
+ {
+  "key": "n57",
+  "voice": "Mười bốn cái có bóng. Cả mười bốn cái đều đang sáng.",
+  "gap": 0.5
+ },
+ {
+  "key": "n58",
+  "voice": "Cái thứ mười lăm bỏ trống. Chỉ có hai sợi đồng chìa ra, chờ sẵn.",
+  "gap": 0.6
+ },
+ {
+  "key": "n59",
+  "voice": "Dưới mỗi cái bóng, trên sàn, đặt một cái vali hoặc một cái túi xách.",
+  "gap": 0.4
+ },
+ {
+  "key": "n60",
+  "voice": "Mười bốn cái. Xếp thẳng một hàng, phủ bụi, không cái nào mở.",
+  "gap": 0.9
+ },
+ {
+  "key": "n61",
+  "voice": "Tôi không nhớ mình xuống cầu thang bằng cách nào.",
+  "gap": 0.35
+ },
+ {
+  "key": "n62",
+  "voice": "Một giờ bốn mươi, tôi đập cửa nhà bà Sáu ở cuối hẻm.",
+  "gap": 0.4
+ },
+ {
+  "key": "n63",
+  "voice": "Bà mở ngay, như đang ngồi chờ sẵn, tóc còn chưa kịp buộc.",
+  "gap": 0.5
+ },
+ {
+  "key": "n64",
+  "voice": "Con hỏi trễ thêm chút nữa là bà không kịp đâu.",
+  "gap": 0.5,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n65",
+  "voice": "Bà đưa tôi một cái bóng chín oát, còn nguyên trong hộp giấy.",
+  "gap": 0.4
+ },
+ {
+  "key": "n66",
+  "voice": "Tôi về, bắc ghế, vặn nó vào. Nó sáng.",
+  "gap": 0.5
+ },
+ {
+  "key": "n67",
+  "voice": "Tôi đứng nhìn nó tới sáng, không dám ngồi xuống.",
+  "gap": 0.6
+ },
+ {
+  "key": "n68",
+  "voice": "Sáng ra tôi mới hiểu. Cái luật nghe vớ vẩn nhất, bóng cháy thì thay ngay trong đêm, mới là cái luật giữ tôi lại.",
+  "gap": 0.5
+ },
+ {
+  "key": "n69",
+  "voice": "Không phải để nhà có đèn. Mà để trong nhà luôn có một cái bóng mang tên tôi, ở dưới này.",
+  "gap": 0.9
+ },
+ {
+  "key": "n70",
+  "voice": "Tháng này hoá đơn lại về. Một trăm hai mươi mốt số điện.",
+  "gap": 0.6
+ },
+ {
+  "key": "n71",
+  "voice": "Hơn tháng trước đúng sáu phẩy rưỡi. Bằng một bóng chín oát cháy cả tháng không nghỉ.",
+  "gap": 0.6
+ },
+ {
+  "key": "n72",
+  "voice": "Cái đui đèn thứ mười lăm đã có bóng.",
+  "gap": 0.7
+ },
+ {
+  "key": "n73",
+  "voice": "Tôi không biết ai vừa dọn tới trên đó. Tôi chỉ biết họ nằm ngay trên đầu tôi.",
+  "gap": 0.6
+ },
+ {
+  "key": "n74",
+  "voice": "Còn tôi thì vẫn đóng tiền điện. Tháng nào cũng đủ. Và tối nào cũng để đúng một bóng sáng.",
+  "gap": 0.8
+ },
+ {
+  "key": "n75",
+  "voice": "Còn bạn. Đêm đó bạn đi xin cái bóng đèn, hay bạn lên tầng hai tắt cái bóng không phải của mình.",
+  "gap": 0.6
+ },
+ {
+  "key": "n76",
+  "voice": "Gõ lựa chọn xuống bình luận. Tập sau đi theo bên đông hơn."
+ }
+]

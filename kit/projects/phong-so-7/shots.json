@@ -1,0 +1,408 @@
+[
+ {
+  "b": "b01",
+  "w": 0,
+  "scene": "hall",
+  "flick": true,
+  "tag": "PHÒNG SỐ 7",
+  "sfx": "wind",
+  "sfxVol": 0.3,
+  "vig": 0.45
+ },
+ {
+  "b": "b01",
+  "w": 5,
+  "scene": "door7",
+  "tag": "GIÁ RẺ BẤT THƯỜNG",
+  "vig": 0.45
+ },
+ {
+  "b": "b02",
+  "w": 0,
+  "scene": "landlady",
+  "tag": "BÀ CHỦ TRỌ",
+  "vig": 0.45
+ },
+ {
+  "b": "b02",
+  "w": 7,
+  "scene": "landlady",
+  "tag": "MỘT LUẬT DUY NHẤT",
+  "vig": 0.45
+ },
+ {
+  "b": "b03",
+  "w": 0,
+  "scene": "door7",
+  "flick": true,
+  "big": "ĐỪNG MỞ",
+  "sfx": "wind",
+  "sfxVol": 0.25,
+  "vig": 0.45
+ },
+ {
+  "b": "b04",
+  "w": 0,
+  "scene": "roomdark",
+  "who": "me",
+  "vig": 0.45
+ },
+ {
+  "b": "b04",
+  "w": 6,
+  "scene": "roomdark",
+  "who": "me",
+  "flick": true,
+  "vig": 0.45
+ },
+ {
+  "b": "b05",
+  "w": 0,
+  "scene": "clockw",
+  "min": 7,
+  "hud": {
+   "label": "ĐỒNG HỒ",
+   "value": 7,
+   "from": 0,
+   "unit": "phút"
+  },
+  "hudTop": 1040,
+  "vig": 0.45
+ },
+ {
+  "b": "b05",
+  "w": 5,
+  "scene": "door7",
+  "state": "knock",
+  "sfx": "knock",
+  "sfxAt": 0.05,
+  "sfxVol": 0.85,
+  "vig": 0.45
+ },
+ {
+  "b": "b06",
+  "w": 0,
+  "scene": "door7",
+  "state": "knock",
+  "flick": true,
+  "onomato": "CỐC. CỐC. CỐC.",
+  "sfx": "knock",
+  "sfxVol": 0.8,
+  "vig": 0.45
+ },
+ {
+  "b": "b07",
+  "w": 0,
+  "scene": "peep",
+  "state": "empty",
+  "tag": "MẮT THẦN",
+  "vig": 0.45,
+  "peep": true
+ },
+ {
+  "b": "b07",
+  "w": 5,
+  "scene": "peep",
+  "state": "empty",
+  "sfx": "wind",
+  "sfxVol": 0.25,
+  "vig": 0.45,
+  "peep": true
+ },
+ {
+  "b": "b08",
+  "w": 0,
+  "scene": "clockw",
+  "min": 7,
+  "tag": "ĐÊM THỨ HAI",
+  "vig": 0.45
+ },
+ {
+  "b": "b08",
+  "w": 6,
+  "scene": "door7",
+  "state": "knock",
+  "sfx": "knock",
+  "sfxVol": 0.8,
+  "vig": 0.45
+ },
+ {
+  "b": "b09",
+  "w": 0,
+  "scene": "door7",
+  "state": "knock",
+  "flick": true,
+  "bubble": "...tên tôi",
+  "sfx": "heart",
+  "sfxAt": 0.2,
+  "sfxVol": 0.5,
+  "vig": 0.45
+ },
+ {
+  "b": "b10",
+  "w": 0,
+  "scene": "landlady",
+  "tag": "SÁNG HÔM SAU",
+  "vig": 0.45
+ },
+ {
+  "b": "b11",
+  "w": 0,
+  "scene": "landlady",
+  "vig": 0.45
+ },
+ {
+  "b": "b11",
+  "w": 6,
+  "scene": "door7",
+  "big": "ĐÃ MỞ CỬA",
+  "sfx": "heart",
+  "sfxVol": 0.45,
+  "vig": 0.45
+ },
+ {
+  "b": "b12",
+  "w": 0,
+  "scene": "roomdark",
+  "flick": true,
+  "vig": 0.45
+ },
+ {
+  "b": "b12",
+  "w": 7,
+  "scene": "roomdark",
+  "tag": "VẪN Ở TRONG PHÒNG",
+  "tagColor": "red",
+  "vig": 0.45
+ },
+ {
+  "b": "b13",
+  "w": 0,
+  "scene": "roomdark",
+  "who": "me",
+  "tag": "ĐÊM THỨ BA",
+  "vig": 0.45
+ },
+ {
+  "b": "b13",
+  "w": 6,
+  "scene": "door7",
+  "vig": 0.45
+ },
+ {
+  "b": "b14",
+  "w": 0,
+  "scene": "clockw",
+  "min": 0,
+  "hud": {
+   "label": "GIỜ",
+   "value": 0,
+   "from": 59,
+   "unit": "phút"
+  },
+  "hudTop": 1040,
+  "vig": 0.45
+ },
+ {
+  "b": "b15",
+  "w": 0,
+  "scene": "clockw",
+  "min": 7,
+  "vig": 0.45
+ },
+ {
+  "b": "b15",
+  "w": 5,
+  "scene": "closet",
+  "state": "shut",
+  "sfx": "creak",
+  "sfxAt": 0.1,
+  "sfxVol": 0.7,
+  "vig": 0.45
+ },
+ {
+  "b": "b16",
+  "w": 0,
+  "scene": "roomdark",
+  "who": "me",
+  "flick": true,
+  "vig": 0.45
+ },
+ {
+  "b": "b16",
+  "w": 4,
+  "scene": "closet",
+  "state": "open",
+  "sfx": "creak",
+  "sfxVol": 0.6,
+  "vig": 0.45
+ },
+ {
+  "b": "b17",
+  "w": 0,
+  "scene": "door7",
+  "state": "knock",
+  "flick": true,
+  "onomato": "CỐC!",
+  "flash": true,
+  "sfx": "knock",
+  "sfxVol": 0.9,
+  "vig": 0.45
+ },
+ {
+  "b": "b18",
+  "w": 0,
+  "scene": "roomdark",
+  "who": "me",
+  "vig": 0.45
+ },
+ {
+  "b": "b18",
+  "w": 5,
+  "scene": "peep",
+  "state": "empty",
+  "sfx": "heart",
+  "sfxVol": 0.5,
+  "vig": 0.45,
+  "peep": true
+ },
+ {
+  "b": "b19",
+  "w": 0,
+  "scene": "peep",
+  "state": "self",
+  "tag": "NGOÀI HÀNH LANG",
+  "tagColor": "red",
+  "sfx": "heart",
+  "sfxVol": 0.6,
+  "vig": 0.45,
+  "peep": true
+ },
+ {
+  "b": "b19",
+  "w": 5,
+  "scene": "selfout",
+  "shake": true,
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.35,
+  "vig": 0.45
+ },
+ {
+  "b": "b20",
+  "w": 0,
+  "scene": "selfout",
+  "bubble": "Mở cửa đi, ngoài này lạnh lắm",
+  "sfx": "wind",
+  "sfxVol": 0.3,
+  "vig": 0.45
+ },
+ {
+  "b": "b21",
+  "w": 0,
+  "scene": "roomdark",
+  "who": "me",
+  "flick": true,
+  "sfx": "heart",
+  "sfxVol": 0.5,
+  "vig": 0.45
+ },
+ {
+  "b": "b22",
+  "w": 0,
+  "scene": "mirror",
+  "tag": "TRONG GƯƠNG",
+  "vig": 0.45
+ },
+ {
+  "b": "b22",
+  "w": 6,
+  "scene": "mirror",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.4,
+  "vig": 0.45
+ },
+ {
+  "b": "b23",
+  "w": 0,
+  "scene": "landlady",
+  "tag": "SÁNG HÔM SAU",
+  "vig": 0.45
+ },
+ {
+  "b": "b24",
+  "w": 0,
+  "scene": "landlady",
+  "vig": 0.45
+ },
+ {
+  "b": "b25",
+  "w": 0,
+  "scene": "peep",
+  "state": "late",
+  "big": "LÀ CHÁU MÀ?",
+  "sfx": "heart",
+  "sfxVol": 0.55,
+  "vig": 0.45,
+  "peep": true
+ },
+ {
+  "b": "b25",
+  "w": 6,
+  "scene": "hall",
+  "state": "figure",
+  "flick": true,
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.4,
+  "vig": 0.45
+ },
+ {
+  "b": "b26",
+  "w": 0,
+  "scene": "hall",
+  "flick": true,
+  "vig": 0.45
+ },
+ {
+  "b": "b27",
+  "w": 0,
+  "scene": "rainwin",
+  "tag": "00:07",
+  "sfx": "wind",
+  "sfxVol": 0.3,
+  "vig": 0.45
+ },
+ {
+  "b": "b27",
+  "w": 7,
+  "scene": "clockw",
+  "min": 7,
+  "vig": 0.45
+ },
+ {
+  "b": "b28",
+  "w": 0,
+  "scene": "endhall",
+  "sfx": "creak",
+  "sfxAt": 0.8,
+  "sfxVol": 0.6,
+  "vig": 0.45
+ },
+ {
+  "b": "b28",
+  "w": 7,
+  "scene": "endhall",
+  "big": "PHÒNG SỐ 7",
+  "vig": 0.45
+ },
+ {
+  "b": "b29",
+  "w": 0,
+  "scene": "hall",
+  "flick": true,
+  "bubble": "Kể cho mình nghe",
+  "vig": 0.45
+ }
+]

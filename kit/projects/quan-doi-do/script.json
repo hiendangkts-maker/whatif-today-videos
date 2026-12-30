@@ -1,0 +1,413 @@
+[
+ {
+  "key": "g01",
+  "voice": "Nếu có một cái quán chỉ mở từ ba giờ đến ba giờ ba mươi sáng."
+ },
+ {
+  "key": "g02",
+  "voice": "Ở đó bạn đổi được bất cứ thứ gì bạn đang cần.",
+  "gap": 0.4
+ },
+ {
+  "key": "g03",
+  "voice": "Nhưng bạn không được chọn cái giá. Chủ quán chọn.",
+  "gap": 0.45
+ },
+ {
+  "key": "g04",
+  "voice": "Và cái giá luôn là thứ bạn quên mất mình đang có.",
+  "gap": 0.7
+ },
+ {
+  "key": "g05",
+  "voice": "Tôi tên Hạ. Tháng đó tôi nợ tiền viện phí của mẹ, hai mươi tám triệu."
+ },
+ {
+  "key": "g06",
+  "voice": "Người ta chỉ tôi tới cái quán trong hẻm Hai Bà Trưng. Chỉ mở lúc ba giờ sáng."
+ },
+ {
+  "key": "g07",
+  "voice": "Trên cửa có một tấm bảng gỗ, viết tay, ba dòng.",
+  "gap": 0.45
+ },
+ {
+  "key": "g08",
+  "voice": "Luật một: ở đây chỉ đổi, không mua. Tiền không có giá trị.",
+  "gap": 0.5
+ },
+ {
+  "key": "g09",
+  "voice": "Luật hai: bạn nói thứ bạn cần, tôi nói cái giá. Không mặc cả.",
+  "gap": 0.5
+ },
+ {
+  "key": "g10",
+  "voice": "Luật ba: ba lần là hết. Không ai đổi được lần thứ tư.",
+  "gap": 0.65
+ },
+ {
+  "key": "g11",
+  "voice": "Tôi đã nghĩ luật ba là để giới hạn lòng tham."
+ },
+ {
+  "key": "g12",
+  "voice": "Nó không phải để giới hạn. Nó là lịch trả nợ.",
+  "gap": 0.7
+ },
+ {
+  "key": "g13",
+  "voice": "Ba giờ kém năm, cánh cửa quán hé ra một khe sáng.",
+  "gap": 0.4
+ },
+ {
+  "key": "g14",
+  "voice": "Lần đổi thứ nhất, tôi run đến mức nói lắp."
+ },
+ {
+  "key": "g15",
+  "voice": "Tôi nói: cháu cần hai mươi tám triệu.",
+  "gap": 0.45
+ },
+ {
+  "key": "g16",
+  "voice": "Ông ta không hỏi vì sao. Ông ta nhìn tôi đúng ba giây.",
+  "gap": 0.5
+ },
+ {
+  "key": "g17",
+  "voice": "Được. Giá là mùi hương.",
+  "gap": 0.7,
+  "tts": {
+   "voice": "vi-VN-NamMinhNeural",
+   "rate": "-6%",
+   "pitch": "-14Hz"
+  }
+ },
+ {
+  "key": "g18",
+  "voice": "Sáng hôm sau có người lạ trả viện phí giúp mẹ tôi. Không để lại tên."
+ },
+ {
+  "key": "g19",
+  "voice": "Còn tôi thì không ngửi được gì nữa. Không cà phê, không mưa, không gì cả.",
+  "gap": 0.55
+ },
+ {
+  "key": "g20",
+  "voice": "Nếu bạn phải mất một giác quan để cứu một người, bạn có đổi không?",
+  "gap": 0.6
+ },
+ {
+  "key": "g21",
+  "voice": "Tôi tự nhủ: rẻ. Và đó là lúc tôi bắt đầu thử nó."
+ },
+ {
+  "key": "g22",
+  "voice": "Thí nghiệm một: tôi xin một thứ rất nhỏ. Một cái bật lửa.",
+  "gap": 0.4
+ },
+ {
+  "key": "g23",
+  "voice": "Quán không bán thứ cô mua được ngoài kia.",
+  "gap": 0.55,
+  "tts": {
+   "voice": "vi-VN-NamMinhNeural",
+   "rate": "-6%",
+   "pitch": "-14Hz"
+  }
+ },
+ {
+  "key": "g24",
+  "voice": "Thí nghiệm hai: tôi đặt tiền mặt lên quầy, trả gấp ba.",
+  "gap": 0.4
+ },
+ {
+  "key": "g25",
+  "voice": "Tiền ở đây nhẹ như giấy.",
+  "gap": 0.55,
+  "tts": {
+   "voice": "vi-VN-NamMinhNeural",
+   "rate": "-6%",
+   "pitch": "-14Hz"
+  }
+ },
+ {
+  "key": "g26",
+  "voice": "Thí nghiệm ba: tôi hỏi thẳng, cái giá được tính thế nào."
+ },
+ {
+  "key": "g27",
+  "voice": "Ông ta im một lúc, rồi nói một câu tôi nhớ đến tận giờ.",
+  "gap": 0.45
+ },
+ {
+  "key": "g28",
+  "voice": "Tôi không lấy thứ cô quý nhất. Tôi lấy thứ cô không để ý là mình có.",
+  "gap": 0.75,
+  "tts": {
+   "voice": "vi-VN-NamMinhNeural",
+   "rate": "-6%",
+   "pitch": "-14Hz"
+  }
+ },
+ {
+  "key": "g29",
+  "voice": "Nghĩa là tôi sẽ không bao giờ biết trước mình sắp mất gì.",
+  "gap": 0.55
+ },
+ {
+  "key": "g30",
+  "voice": "Lần đổi thứ hai, tôi xin cho mẹ tôi khỏi bệnh.",
+  "gap": 0.4
+ },
+ {
+  "key": "g31",
+  "voice": "Giá là một người.",
+  "gap": 0.65,
+  "tts": {
+   "voice": "vi-VN-NamMinhNeural",
+   "rate": "-6%",
+   "pitch": "-14Hz"
+  }
+ },
+ {
+  "key": "g32",
+  "voice": "Tôi hỏi ai. Ông ta chỉ lắc đầu.",
+  "gap": 0.4
+ },
+ {
+  "key": "g33",
+  "voice": "Cô sẽ không biết là mình mất.",
+  "gap": 0.65,
+  "tts": {
+   "voice": "vi-VN-NamMinhNeural",
+   "rate": "-6%",
+   "pitch": "-14Hz"
+  }
+ },
+ {
+  "key": "g34",
+  "voice": "Mẹ tôi khỏe lại trong một tuần. Bác sĩ gọi đó là phép màu."
+ },
+ {
+  "key": "g35",
+  "voice": "Còn trong điện thoại tôi, từ hôm đó, có một số máy lưu tên: đừng xoá.",
+  "gap": 0.5
+ },
+ {
+  "key": "g36",
+  "voice": "Tôi không nhớ nổi đó là ai. Gọi thì không ai bắt máy.",
+  "gap": 0.55
+ },
+ {
+  "key": "g37",
+  "voice": "Đêm đó tôi lục dưới quầy và tìm thấy cuốn sổ."
+ },
+ {
+  "key": "g38",
+  "voice": "Nó không phải sổ bán hàng. Nó là bảng kê: từng người, từng cái giá, từng ngày trả.",
+  "gap": 0.4
+ },
+ {
+  "key": "g39",
+  "voice": "Dòng bốn mươi mốt: một người đổi giấc ngủ lấy một căn nhà. Đã trả."
+ },
+ {
+  "key": "g40",
+  "voice": "Dòng sáu mươi: một người đổi giọng nói lấy một vai diễn. Đã trả.",
+  "gap": 0.4
+ },
+ {
+  "key": "g41",
+  "voice": "Và một dòng viết tay nguệch ngoạc: Khoa, phòng số bảy, đã trả.",
+  "gap": 0.75
+ },
+ {
+  "key": "g42",
+  "voice": "Cuối sổ còn một cột tôi không hiểu. Cột đó ghi: người thay ca.",
+  "gap": 0.8
+ },
+ {
+  "key": "g43",
+  "voice": "Tôi lật tiếp, và thấy chữ của chính người tên Khoa ấy ở mép trang."
+ },
+ {
+  "key": "g44",
+  "voice": "Nếu ông ta chỉ lấy được thứ mình đang có, thì hãy đến đây với hai bàn tay trắng.",
+  "gap": 0.55
+ },
+ {
+  "key": "g45",
+  "voice": "Khoa đã thử. Cậu ấy cho hết, bán hết, đến quán với đúng bộ quần áo trên người."
+ },
+ {
+  "key": "g46",
+  "voice": "Và ông ta vẫn tìm ra một thứ để lấy.",
+  "gap": 0.55
+ },
+ {
+  "key": "g47",
+  "voice": "Nhưng ngay dưới dòng đó, Khoa viết thêm một câu khác hẳn.",
+  "gap": 0.4
+ },
+ {
+  "key": "g48",
+  "voice": "Đừng mang ít đi. Hãy xin một thứ mà ông ta không có sẵn.",
+  "gap": 0.65
+ },
+ {
+  "key": "g49",
+  "voice": "Tôi hiểu ra: cái quán này chỉ trao được thứ nó từng thu của người khác.",
+  "gap": 0.45
+ },
+ {
+  "key": "g50",
+  "voice": "Nên lần thứ ba, tôi xin một thứ chưa ai từng đem đổi.",
+  "gap": 0.4
+ },
+ {
+  "key": "g51",
+  "voice": "Tôi xin được quên cái quán này đi.",
+  "gap": 0.85
+ },
+ {
+  "key": "g52",
+  "voice": "Lần đầu tiên, ông ta im lâu hơn ba giây.",
+  "gap": 0.45
+ },
+ {
+  "key": "g53",
+  "voice": "Rồi ông ta cười.",
+  "gap": 0.4
+ },
+ {
+  "key": "g54",
+  "voice": "Được. Giá là chỗ đứng của cô.",
+  "gap": 0.75,
+  "tts": {
+   "voice": "vi-VN-NamMinhNeural",
+   "rate": "-6%",
+   "pitch": "-14Hz"
+  }
+ },
+ {
+  "key": "g55",
+  "voice": "Tôi hỏi chỗ đứng là gì. Ông ta chỉ xuống sàn, ngay chỗ tôi đang đứng.",
+  "gap": 0.5
+ },
+ {
+  "key": "g56",
+  "voice": "Rồi ông ta bước ra khỏi quầy. Lần đầu tiên tôi thấy ông ta bước ra."
+ },
+ {
+  "key": "g57",
+  "voice": "Ông ta đi ngang qua tôi, ra tới cửa, và hít một hơi thật sâu.",
+  "gap": 0.45
+ },
+ {
+  "key": "g58",
+  "voice": "Ba mươi mốt năm rồi tôi mới ngửi được mùi mưa.",
+  "gap": 0.85,
+  "tts": {
+   "voice": "vi-VN-NamMinhNeural",
+   "rate": "-6%",
+   "pitch": "-14Hz"
+  }
+ },
+ {
+  "key": "g59",
+  "voice": "Luật hai. Ông ta không bao giờ lấy thứ tôi quý nhất.",
+  "gap": 0.5
+ },
+ {
+  "key": "g60",
+  "voice": "Ông ta lấy thứ tôi không để ý là mình có: chỗ của tôi ở phía ngoài cái quầy.",
+  "gap": 0.6
+ },
+ {
+  "key": "g61",
+  "voice": "Và luật ba không phải để giới hạn lòng tham."
+ },
+ {
+  "key": "g62",
+  "voice": "Ba lần đổi là vừa đủ để trả xong một ca trực.",
+  "gap": 0.8
+ },
+ {
+  "key": "g63",
+  "voice": "Tôi quay lại. Cuốn sổ đã mở sẵn ở một trang trắng."
+ },
+ {
+  "key": "g64",
+  "voice": "Dòng trên cùng có tên tôi, viết bằng nét chữ tôi chưa từng viết.",
+  "gap": 0.6
+ },
+ {
+  "key": "g65",
+  "voice": "Tôi được toại nguyện thật. Tôi quên mất cái quán.",
+  "gap": 0.45
+ },
+ {
+  "key": "g66",
+  "voice": "Bởi vì từ giờ, tôi không còn đứng ở ngoài để mà nhớ nó nữa.",
+  "gap": 0.85
+ },
+ {
+  "key": "g67",
+  "voice": "Mẹ tôi khỏe. Nợ trả hết. Hai điều đó là thật."
+ },
+ {
+  "key": "g68",
+  "voice": "Bà vẫn đi chợ qua hẻm Hai Bà Trưng mỗi sáng, và không nhìn vào cái quán bao giờ.",
+  "gap": 0.5
+ },
+ {
+  "key": "g69",
+  "voice": "Ba giờ sáng hôm kia, có một cô gái gõ cửa quán.",
+  "gap": 0.45
+ },
+ {
+  "key": "g70",
+  "voice": "Cô ấy nói cô ấy cần tiền. Rất cần.",
+  "gap": 0.5
+ },
+ {
+  "key": "g71",
+  "voice": "Tôi nhìn cô ấy đúng ba giây, như người ta từng nhìn tôi.",
+  "gap": 0.5
+ },
+ {
+  "key": "g72",
+  "voice": "Và tôi nghe giọng mình nói: được, giá là mùi hương.",
+  "gap": 0.85
+ },
+ {
+  "key": "g73",
+  "voice": "Tôi đã định cảnh báo cô ấy. Thật đấy.",
+  "gap": 0.5
+ },
+ {
+  "key": "g74",
+  "voice": "Nhưng ba mươi mốt năm là lâu lắm, mà tôi thì mới đứng đây được hai tháng.",
+  "gap": 0.8
+ },
+ {
+  "key": "g75",
+  "voice": "Nếu đêm nay bạn đi ngang một cái quán sáng đèn lúc ba giờ sáng."
+ },
+ {
+  "key": "g76",
+  "voice": "Và bạn đang cần một thứ mà tiền không mua được.",
+  "gap": 0.4
+ },
+ {
+  "key": "g77",
+  "voice": "Bạn bước vào, hay bạn đi tiếp?",
+  "gap": 0.75
+ },
+ {
+  "key": "g78",
+  "voice": "Trước khi trả lời, nhớ giùm tôi: bạn không được chọn cái giá. Gõ lựa chọn xuống bình luận."
+ }
+]

@@ -1,0 +1,705 @@
+[
+ {
+  "scene": "meter",
+  "tag": "NẾU NHƯ",
+  "two": false,
+  "vig": true,
+  "sfx": "click",
+  "sfxVol": 0.5,
+  "b": "n01",
+  "w": 0
+ },
+ {
+  "scene": "bulb",
+  "swing": true,
+  "vig": true,
+  "b": "n01",
+  "w": 8
+ },
+ {
+  "scene": "roomdark",
+  "who": "nam",
+  "expr": "tired",
+  "flick": true,
+  "vig": true,
+  "b": "n02",
+  "w": 0
+ },
+ {
+  "scene": "stairs",
+  "gap": 0.85,
+  "flick": true,
+  "sfx": "creak",
+  "sfxVol": 0.45,
+  "vig": 0.9,
+  "b": "n03",
+  "w": 0
+ },
+ {
+  "scene": "meter",
+  "big": "14 BÓNG · 24/24",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.45,
+  "vig": 0.9,
+  "two": true,
+  "b": "n04",
+  "w": 0
+ },
+ {
+  "scene": "packing",
+  "expr": "tired",
+  "vig": true,
+  "b": "n05",
+  "w": 0
+ },
+ {
+  "scene": "alley",
+  "who": "nam",
+  "pose": "walk",
+  "time": "night",
+  "vig": true,
+  "b": "n06",
+  "w": 0
+ },
+ {
+  "scene": "stairs",
+  "gap": 0,
+  "who": "nam",
+  "step": 1,
+  "expr": "tired",
+  "sfx": "creak",
+  "sfxVol": 0.35,
+  "vig": true,
+  "b": "n07",
+  "w": 0
+ },
+ {
+  "scene": "landlady",
+  "who2": "nam",
+  "bpose": "point",
+  "vig": true,
+  "b": "n08",
+  "w": 0
+ },
+ {
+  "scene": "landlady",
+  "who2": "nam",
+  "bexpr": "calm",
+  "rule": {
+   "n": 1,
+   "text": "Trong nhà lúc nào cũng phải có đúng một bóng đèn sáng."
+  },
+  "b": "n09",
+  "w": 0
+ },
+ {
+  "scene": "bulb",
+  "big": "ĐÚNG 1 BÓNG",
+  "vig": true,
+  "b": "n10",
+  "w": 0
+ },
+ {
+  "scene": "landlady",
+  "who2": "nam",
+  "bexpr": "calm",
+  "rule": {
+   "n": 2,
+   "text": "Bóng cháy thì thay ngay trong đêm, đừng đợi tới sáng."
+  },
+  "b": "n11",
+  "w": 0
+ },
+ {
+  "scene": "landlady",
+  "who2": "nam",
+  "bexpr": "smirk",
+  "rule": {
+   "n": 3,
+   "text": "Thấy bóng nào sáng mà con không bật thì đừng tắt. Tắt là nhận."
+  },
+  "b": "n12",
+  "w": 0
+ },
+ {
+  "scene": "landlady",
+  "who2": "nam",
+  "expr": "scared",
+  "bexpr": "smirk",
+  "big": "HỘP CÒN 11 BÓNG",
+  "vig": 0.85,
+  "b": "n13",
+  "w": 0
+ },
+ {
+  "scene": "roomdark",
+  "who": "nam",
+  "expr": "tired",
+  "flick": true,
+  "vig": true,
+  "b": "n14",
+  "w": 0
+ },
+ {
+  "scene": "bulb",
+  "swing": true,
+  "vig": true,
+  "b": "n15",
+  "w": 0
+ },
+ {
+  "scene": "roomdark",
+  "who": "nam",
+  "pose": "sit",
+  "expr": "tired",
+  "vig": true,
+  "b": "n16",
+  "w": 0
+ },
+ {
+  "scene": "alley",
+  "time": "night",
+  "vig": true,
+  "sfx": "wind",
+  "sfxVol": 0.3,
+  "b": "n17",
+  "w": 0
+ },
+ {
+  "scene": "rainwin",
+  "vig": true,
+  "b": "n18",
+  "w": 0
+ },
+ {
+  "scene": "diary",
+  "vig": true,
+  "sfx": "click",
+  "sfxVol": 0.4,
+  "b": "n19",
+  "w": 0
+ },
+ {
+  "scene": "diary",
+  "state": "last",
+  "big": "114 SỐ ĐIỆN",
+  "sfx": "boom",
+  "sfxVol": 0.5,
+  "flash": true,
+  "vig": 0.9,
+  "b": "n20",
+  "w": 0
+ },
+ {
+  "scene": "diary",
+  "vig": true,
+  "b": "n21",
+  "w": 0
+ },
+ {
+  "scene": "bulb",
+  "big": "1 BÓNG = 3,2 SỐ",
+  "vig": true,
+  "b": "n22",
+  "w": 0
+ },
+ {
+  "scene": "roomdark",
+  "who": "nam",
+  "pose": "sit",
+  "big": "QUẠT = 10,8 SỐ",
+  "vig": true,
+  "b": "n23",
+  "w": 0
+ },
+ {
+  "scene": "diary",
+  "big": "NỒI CƠM = 7,5 SỐ",
+  "vig": true,
+  "b": "n24",
+  "w": 0
+ },
+ {
+  "scene": "diary",
+  "state": "last",
+  "big": "TỔNG: 24 SỐ",
+  "vig": true,
+  "b": "n25",
+  "w": 0
+ },
+ {
+  "scene": "meter",
+  "two": false,
+  "big": "HOÁ ĐƠN: 114 SỐ",
+  "flash": true,
+  "vig": 0.9,
+  "b": "n26",
+  "w": 0
+ },
+ {
+  "scene": "meter",
+  "two": true,
+  "big": "DƯ 90 SỐ",
+  "sfx": "boom",
+  "sfxVol": 0.45,
+  "vig": 0.9,
+  "b": "n27",
+  "w": 0
+ },
+ {
+  "scene": "bulb",
+  "big": "1 BÓNG = 6,5 SỐ",
+  "vig": true,
+  "b": "n28",
+  "w": 0
+ },
+ {
+  "scene": "diary",
+  "state": "last",
+  "big": "90 ÷ 6,5 ≈ 14",
+  "vig": 0.9,
+  "b": "n29",
+  "w": 0
+ },
+ {
+  "scene": "stairs",
+  "gap": 0.9,
+  "flick": true,
+  "big": "14 BÓNG SÁNG",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.5,
+  "vig": 0.95,
+  "b": "n30",
+  "w": 0
+ },
+ {
+  "scene": "roomdark",
+  "who": "nam",
+  "expr": "tired",
+  "flick": true,
+  "vig": true,
+  "b": "n31",
+  "w": 0
+ },
+ {
+  "scene": "alley",
+  "who": "nam",
+  "pose": "point",
+  "time": "night",
+  "vig": true,
+  "b": "n32",
+  "w": 0
+ },
+ {
+  "scene": "stairs",
+  "gap": 0,
+  "vig": 0.9,
+  "b": "n33",
+  "w": 0
+ },
+ {
+  "scene": "phone",
+  "who": "nam",
+  "expr": "tired",
+  "vig": true,
+  "b": "n34",
+  "w": 0
+ },
+ {
+  "scene": "meter",
+  "two": true,
+  "big": "NHÁNH THỨ HAI",
+  "sfx": "click",
+  "sfxVol": 0.4,
+  "vig": 0.9,
+  "b": "n35",
+  "w": 0
+ },
+ {
+  "scene": "meter",
+  "two": true,
+  "big": "KHÔNG CẦU DAO",
+  "vig": 0.9,
+  "b": "n36",
+  "w": 0
+ },
+ {
+  "scene": "landlady",
+  "who2": "nam",
+  "bexpr": "smirk",
+  "vig": true,
+  "b": "n37",
+  "w": 0
+ },
+ {
+  "scene": "landlady",
+  "who2": "nam",
+  "expr": "scared",
+  "bexpr": "smirk",
+  "sfx": "heart",
+  "sfxVol": 0.35,
+  "vig": 0.9,
+  "b": "n38",
+  "w": 0
+ },
+ {
+  "scene": "clockw",
+  "hour": 0,
+  "min": 52,
+  "vig": true,
+  "b": "n39",
+  "w": 0
+ },
+ {
+  "scene": "bulb",
+  "flick": true,
+  "shake": 0.03,
+  "sfx": "click",
+  "sfxVol": 0.7,
+  "vig": 0.9,
+  "b": "n40",
+  "w": 0
+ },
+ {
+  "scene": "bulb",
+  "dead": true,
+  "sfx": "boom",
+  "sfxVol": 0.4,
+  "vig": 0.95,
+  "b": "n41",
+  "w": 0
+ },
+ {
+  "scene": "roomdark",
+  "who": "nam",
+  "expr": "scared",
+  "big": "HỘP RỖNG",
+  "vig": 0.9,
+  "b": "n42",
+  "w": 0
+ },
+ {
+  "scene": "shopfront",
+  "vig": 0.9,
+  "b": "n43",
+  "w": 0
+ },
+ {
+  "scene": "roomdark",
+  "who": "nam",
+  "expr": "scared",
+  "big": "0 BÓNG SÁNG",
+  "vig": 0.95,
+  "b": "n44",
+  "w": 0
+ },
+ {
+  "scene": "stairs",
+  "gap": 0.2,
+  "who": "nam",
+  "step": 0,
+  "expr": "scared",
+  "sfx": "creak",
+  "sfxVol": 0.4,
+  "vig": 0.9,
+  "b": "n45",
+  "w": 0
+ },
+ {
+  "scene": "stairs",
+  "gap": 1,
+  "flick": true,
+  "big": "MỘT VẠCH SÁNG",
+  "sfx": "boom",
+  "sfxVol": 0.5,
+  "flash": true,
+  "vig": 0.9,
+  "b": "n46",
+  "w": 0
+ },
+ {
+  "scene": "stairs",
+  "gap": 1,
+  "vig": 0.9,
+  "b": "n47",
+  "w": 0
+ },
+ {
+  "scene": "stairs",
+  "gap": 1,
+  "rule": {
+   "n": 1,
+   "text": "Trong nhà lúc nào cũng phải có đúng một bóng đèn sáng."
+  },
+  "b": "n48",
+  "w": 0
+ },
+ {
+  "scene": "stairs",
+  "gap": 1,
+  "rule": {
+   "n": 3,
+   "text": "Thấy bóng nào sáng mà con không bật thì đừng tắt. Tắt là nhận."
+  },
+  "b": "n49",
+  "w": 0
+ },
+ {
+  "scene": "bulb",
+  "dead": true,
+  "sfx": "heart",
+  "sfxVol": 0.4,
+  "vig": 0.95,
+  "b": "n50",
+  "w": 0
+ },
+ {
+  "scene": "stairs",
+  "gap": 1,
+  "push": true,
+  "vig": 0.9,
+  "b": "n51",
+  "w": 0
+ },
+ {
+  "scene": "bulb",
+  "big": "MỘT BÓNG TÊN TÔI",
+  "flash": true,
+  "vig": 0.95,
+  "b": "n52",
+  "w": 0
+ },
+ {
+  "scene": "stairs",
+  "gap": 1,
+  "who": "nam",
+  "step": 5,
+  "expr": "scared",
+  "push": true,
+  "sfx": "creak",
+  "sfxVol": 0.45,
+  "vig": 0.9,
+  "b": "n53",
+  "w": 0
+ },
+ {
+  "scene": "stairs",
+  "gap": 1,
+  "open": true,
+  "push": true,
+  "who": "nam",
+  "step": 8,
+  "expr": "scared",
+  "sfx": "creak",
+  "sfxVol": 0.4,
+  "vig": 0.95,
+  "b": "n54",
+  "w": 0
+ },
+ {
+  "scene": "attic",
+  "on": 14,
+  "bags": false,
+  "flick": true,
+  "vig": 0.9,
+  "b": "n55",
+  "w": 0
+ },
+ {
+  "scene": "attic",
+  "on": 14,
+  "bags": false,
+  "big": "15 ĐUI ĐÈN",
+  "sfx": "boom",
+  "sfxVol": 0.5,
+  "vig": 0.9,
+  "b": "n56",
+  "w": 0
+ },
+ {
+  "scene": "attic",
+  "on": 14,
+  "bags": false,
+  "big": "14 ĐANG SÁNG",
+  "flash": true,
+  "vig": 0.9,
+  "b": "n57",
+  "w": 0
+ },
+ {
+  "scene": "attic",
+  "on": 14,
+  "bags": false,
+  "big": "ĐUI 15: TRỐNG",
+  "sfx": "boom",
+  "sfxVol": 0.45,
+  "vig": 0.95,
+  "b": "n58",
+  "w": 0,
+  "cam": "close"
+ },
+ {
+  "scene": "attic",
+  "on": 14,
+  "vig": 0.9,
+  "b": "n59",
+  "w": 0,
+  "cam": "floor"
+ },
+ {
+  "scene": "attic",
+  "on": 14,
+  "big": "14 CÁI VALI",
+  "vig": 0.95,
+  "b": "n60",
+  "w": 0,
+  "cam": "floor"
+ },
+ {
+  "scene": "stairs",
+  "gap": 1,
+  "who": "nam",
+  "step": 3,
+  "expr": "shock",
+  "vig": 0.9,
+  "b": "n61",
+  "w": 0
+ },
+ {
+  "scene": "nextdoor",
+  "who": "nam",
+  "expr": "scared",
+  "sfx": "knock",
+  "sfxVol": 0.6,
+  "vig": 0.9,
+  "b": "n62",
+  "w": 0
+ },
+ {
+  "scene": "landlady",
+  "who2": "nam",
+  "bexpr": "calm",
+  "expr": "scared",
+  "vig": true,
+  "b": "n63",
+  "w": 0
+ },
+ {
+  "scene": "landlady",
+  "who2": "nam",
+  "bexpr": "smirk",
+  "bubble": "Con hỏi trễ thêm chút nữa là bà không kịp đâu.",
+  "vig": true,
+  "b": "n64",
+  "w": 0
+ },
+ {
+  "scene": "landlady",
+  "who2": "nam",
+  "bpose": "reach",
+  "vig": true,
+  "b": "n65",
+  "w": 0
+ },
+ {
+  "scene": "bulb",
+  "flick": true,
+  "sfx": "click",
+  "sfxVol": 0.6,
+  "flash": true,
+  "vig": true,
+  "b": "n66",
+  "w": 0
+ },
+ {
+  "scene": "roomdark",
+  "who": "nam",
+  "expr": "tired",
+  "flick": true,
+  "vig": true,
+  "b": "n67",
+  "w": 0
+ },
+ {
+  "scene": "bulb",
+  "rule": {
+   "n": 2,
+   "text": "Bóng cháy thì thay ngay trong đêm, đừng đợi tới sáng."
+  },
+  "b": "n68",
+  "w": 0
+ },
+ {
+  "scene": "bulb",
+  "big": "MỘT BÓNG TÊN TÔI",
+  "vig": 0.85,
+  "b": "n69",
+  "w": 0
+ },
+ {
+  "scene": "meter",
+  "two": true,
+  "big": "121 SỐ ĐIỆN",
+  "sfx": "boom",
+  "sfxVol": 0.5,
+  "flash": true,
+  "vig": 0.9,
+  "b": "n70",
+  "w": 0
+ },
+ {
+  "scene": "diary",
+  "state": "last",
+  "big": "+6,5 SỐ = 1 BÓNG",
+  "vig": 0.9,
+  "b": "n71",
+  "w": 0
+ },
+ {
+  "scene": "attic",
+  "on": 15,
+  "filled": true,
+  "big": "ĐUI 15 ĐÃ ĐẦY",
+  "sfx": "boom",
+  "sfxVol": 0.5,
+  "vig": 0.95,
+  "b": "n72",
+  "w": 0,
+  "cam": "close"
+ },
+ {
+  "scene": "roomdark",
+  "who": "nam",
+  "expr": "scared",
+  "flick": true,
+  "vig": 0.95,
+  "b": "n73",
+  "w": 0
+ },
+ {
+  "scene": "bulb",
+  "swing": true,
+  "vig": true,
+  "b": "n74",
+  "w": 0
+ },
+ {
+  "scene": "stairs",
+  "gap": 1,
+  "choice": [
+   "ĐI XIN BÓNG ĐÈN",
+   "LÊN TẮT CÁI BÓNG ĐÓ"
+  ],
+  "vig": 0.9,
+  "b": "n75",
+  "w": 0
+ },
+ {
+  "scene": "bulb",
+  "vig": true,
+  "b": "n76",
+  "w": 0
+ }
+]

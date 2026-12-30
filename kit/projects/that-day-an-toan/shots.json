@@ -1,0 +1,271 @@
+[
+ {
+  "b": "b01",
+  "w": 0,
+  "scene": "face",
+  "who": "long",
+  "expr": "smirk",
+  "cam": "a",
+  "tag": "LONG",
+  "hud": {
+   "label": "SỐ LẦN THẮT DÂY",
+   "value": 0,
+   "unit": "lần"
+  }
+ },
+ {
+  "b": "b01",
+  "w": 4,
+  "scene": "buckle",
+  "state": "loose",
+  "tag": "DÂY ĐAI: BỎ KHÔNG",
+  "tagColor": "red"
+ },
+ {
+  "b": "b02",
+  "w": 0,
+  "scene": "face",
+  "who": "long",
+  "expr": "talk",
+  "cam": "b",
+  "bubble": "Tao lái cẩn thận!"
+ },
+ {
+  "b": "b02",
+  "w": 4,
+  "scene": "face",
+  "who": "long",
+  "expr": "laugh",
+  "cam": "c",
+  "bubble": "Dây đai là cho đứa lái ẩu"
+ },
+ {
+  "b": "b03",
+  "w": 0,
+  "scene": "face",
+  "who": "tuan",
+  "expr": "calm",
+  "cam": "b",
+  "tag": "TUẤN · GHẾ PHỤ"
+ },
+ {
+  "b": "b03",
+  "w": 3,
+  "scene": "dash",
+  "state": "place",
+  "tag": "2 QUẢ TRỨNG"
+ },
+ {
+  "b": "b04",
+  "w": 0,
+  "scene": "egg",
+  "which": "band",
+  "cam": "a",
+  "tag": "CÓ DÂY CHUN",
+  "tagColor": "green"
+ },
+ {
+  "b": "b04",
+  "w": 5,
+  "scene": "egg",
+  "which": "free",
+  "cam": "b",
+  "tag": "TỰ DO",
+  "tagColor": "red"
+ },
+ {
+  "b": "b05",
+  "w": 0,
+  "scene": "street",
+  "state": "drive",
+  "hud": {
+   "label": "TỐC ĐỘ",
+   "value": 50,
+   "from": 0,
+   "unit": "km/h"
+  }
+ },
+ {
+  "b": "b05",
+  "w": 6,
+  "scene": "face",
+  "who": "long",
+  "expr": "whistle",
+  "cam": "a"
+ },
+ {
+  "b": "b06",
+  "w": 0,
+  "scene": "top",
+  "tag": "BẤT NGỜ!",
+  "tagColor": "red"
+ },
+ {
+  "b": "b06",
+  "w": 5,
+  "scene": "face",
+  "who": "long",
+  "expr": "shock",
+  "cam": "d",
+  "onomato": "!!",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.4
+ },
+ {
+  "b": "b07",
+  "w": 0,
+  "scene": "wheel",
+  "onomato": "KÉTTT!",
+  "flash": true,
+  "sfx": "skid"
+ },
+ {
+  "b": "b07",
+  "w": 4,
+  "scene": "street",
+  "state": "stop",
+  "tag": "XE ĐÃ DỪNG ✓",
+  "tagColor": "green",
+  "hud": {
+   "label": "TỐC ĐỘ XE",
+   "value": 0,
+   "from": 50,
+   "unit": "km/h"
+  }
+ },
+ {
+  "b": "b08",
+  "w": 0,
+  "scene": "dash",
+  "state": "slide",
+  "tag": "0,1 GIÂY SAU"
+ },
+ {
+  "b": "b09",
+  "w": 0,
+  "scene": "fly",
+  "tag": "VẪN 50 KM/H",
+  "tagColor": "red"
+ },
+ {
+  "b": "b09",
+  "w": 8,
+  "scene": "splat",
+  "onomato": "BỐP!",
+  "flash": true,
+  "sfx": "splat"
+ },
+ {
+  "b": "b10",
+  "w": 0,
+  "scene": "egg",
+  "which": "wiggle",
+  "cam": "a",
+  "tag": "VẪN NGUYÊN ✓",
+  "tagColor": "green"
+ },
+ {
+  "b": "b11",
+  "w": 0,
+  "scene": "face",
+  "who": "long",
+  "expr": "sweat",
+  "cam": "b",
+  "bubble": "Chỉ là quả trứng thôi mà..."
+ },
+ {
+  "b": "b12",
+  "w": 0,
+  "scene": "reveal",
+  "state": "egg",
+  "tag": "GIỜ HÃY TƯỞNG TƯỢNG..."
+ },
+ {
+  "b": "b12",
+  "w": 4,
+  "scene": "reveal",
+  "state": "egg",
+  "cam": "b",
+  "tag": "...ĐÓ LÀ BẠN"
+ },
+ {
+  "b": "b12",
+  "w": 9,
+  "scene": "reveal",
+  "state": "human",
+  "big": "60 KG",
+  "flash": true,
+  "sfx": "boom"
+ },
+ {
+  "b": "b13",
+  "w": 0,
+  "scene": "xray",
+  "state": "car",
+  "hud": {
+   "label": "XE",
+   "value": 0,
+   "unit": "km/h"
+  }
+ },
+ {
+  "b": "b13",
+  "w": 3,
+  "scene": "xray",
+  "state": "body",
+  "hud": {
+   "label": "NGƯỜI",
+   "value": 50,
+   "unit": "km/h"
+  },
+  "hudColor": "red"
+ },
+ {
+  "b": "b14",
+  "w": 0,
+  "scene": "building",
+  "tag": "≈ TẦNG 3",
+  "hud": {
+   "label": "TƯƠNG ĐƯƠNG RƠI TỪ",
+   "value": 10,
+   "from": 0,
+   "unit": "m"
+  },
+  "hudTop": 1040
+ },
+ {
+  "b": "b15",
+  "w": 0,
+  "scene": "egg",
+  "which": "band",
+  "cam": "b",
+  "tag": "DÂY CHUN = DÂY ĐAI",
+  "tagColor": "green"
+ },
+ {
+  "b": "b15",
+  "w": 8,
+  "scene": "belt",
+  "tag": "GIỮ BẠN CÙNG CHIẾC XE",
+  "tagColor": "green"
+ },
+ {
+  "b": "b16",
+  "w": 0,
+  "scene": "face",
+  "who": "tuan",
+  "expr": "give",
+  "cam": "a"
+ },
+ {
+  "b": "b16",
+  "w": 6,
+  "scene": "buckle",
+  "state": "click",
+  "onomato": "TÁCH!",
+  "flash": true,
+  "sfx": "click",
+  "sfxAt": 0.4
+ }
+]
