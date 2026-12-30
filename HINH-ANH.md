@@ -50,11 +50,55 @@ thành cái quầy kín mặt trước, vì ánh đèn để trên mặt bàn th
 Mỗi cảnh kín cần một mảng xanh lạnh nhỏ — ô cửa, khe cửa, màn hình — chừng 5–10% khung,
 để `MA.am` có cái mà tương phản. Ánh lạnh hắt vào không tính là nguồn thứ hai.
 
+## Nhân vật trong bộ cảnh dựng theo mét
+
+Nhân vật trong `chars_horror.tsx` cao khoảng **2,45 đơn vị**, đầu to bằng gần một phần ba
+thân — tỉ lệ cách điệu, cố ý. Bộ cảnh bãi giữ xe lại dựng theo mét thật (quầy cao 0,84 m),
+nên mọi `<Person>` ở đây phải nhân hằng số `NG = 0.66`, không thì người to gấp rưỡi cái xe máy.
+Khi dựng tập mới, chọn một trong hai: hoặc dựng cảnh theo tỉ lệ nhân vật, hoặc dựng theo mét
+rồi thu nhân vật lại. Đừng trộn.
+
+**Đừng đặt nhân vật sau một mặt bàn hay quầy.** Đã thử ông bảo vệ ngồi sau quầy: cái quầy che
+hết thân, còn lại mỗi cái đầu trôi giữa khung, và vì đầu vốn to nên nó thành quả bóng. Chỉnh
+sáng, nâng ghế, đổi góc máy đều không cứu được. Cách đúng là cho nhân vật một cảnh riêng đứng
+đủ người (`ongbay`), còn cảnh quầy để tĩnh vật.
+
+Hai nhân vật của dòng truyện ma đi làm:
+
+| Khoá | Ai | Dấu nhận |
+|---|---|---|
+| `baove` | Ông Bảy, bảo vệ già | Đồng phục xanh xám, cầu vai, túi ngực, phù hiệu vàng, mũ lưỡi trai, tóc hoa râm, hơi khom |
+| `hung` | Hưng, người kể | Áo khoác gió có khoá kéo, tóc ngắn, dáng thẳng |
+
+Màu áo `baove` là `#3f5a6b` — xanh lạnh, nên trong cảnh ấm bản thân ông ấy đã là mảng lạnh.
+
+## Nhân vật trong bộ cảnh dựng theo mét
+
+Nhân vật trong `chars_horror.tsx` cao khoảng **2,45 đơn vị**, đầu to bằng gần một phần ba
+thân — tỉ lệ cách điệu, cố ý. Bộ cảnh bãi giữ xe lại dựng theo mét thật (quầy cao 0,84 m),
+nên mọi `<Person>` ở đây phải nhân hằng số `NG = 0.66`, không thì người to gấp rưỡi cái xe máy.
+Khi dựng tập mới, chọn một trong hai: dựng cảnh theo tỉ lệ nhân vật, hoặc dựng theo mét rồi
+thu nhân vật lại. Đừng trộn hai lối trong một tập.
+
+**Đừng đặt nhân vật sau một mặt bàn hay quầy.** Đã thử ông bảo vệ ngồi sau quầy: cái quầy che
+hết thân, còn lại mỗi cái đầu trôi giữa khung, và vì đầu vốn to nên nó thành quả bóng. Chỉnh
+sáng, nâng ghế, đổi góc máy đều không cứu được. Cách đúng là cho nhân vật một cảnh riêng đứng
+đủ người (`ongbay`), còn cảnh quầy để tĩnh vật.
+
+Hai nhân vật của dòng truyện ma đi làm:
+
+| Khoá | Ai | Dấu nhận |
+|---|---|---|
+| `baove` | Ông Bảy, bảo vệ già | Đồng phục xanh xám, cầu vai, túi ngực, phù hiệu vàng, mũ lưỡi trai, tóc hoa râm, hơi khom |
+| `hung` | Hưng, người kể | Áo khoác gió có khoá kéo, tóc ngắn, dáng thẳng |
+
+Màu áo `baove` là `#3f5a6b`, xanh lạnh, nên trong cảnh ấm bản thân ông ấy đã là mảng lạnh.
+
 ## Bộ cảnh theo tập
 
 | Tập | File | Cảnh |
 |---|---|---|
-| Bãi giữ xe | `src/scenes_ve.tsx` | `vemac` `baixe` `choi` `demxe` `sove` `vedu` |
+| Bãi giữ xe | `src/scenes_ve.tsx` | `vemac` `baixe` `choi` `ongbay` `demxe` `sove` `vedu` |
 
 Dùng lại được cho các tập sau: `Xe` (xe máy), `Ve` (tấm vé), `So` (chữ số), và cả cụm
 bàn–sổ–đèn trong `choi` — chỉ cần đổi vật trên bàn là thành phòng bảo vệ xưởng, phòng

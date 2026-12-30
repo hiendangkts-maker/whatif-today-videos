@@ -5,6 +5,10 @@ import {CamRig, M, lerp, ease} from './models';
 import {Person} from './chars_horror';
 import {MA, Dem, Am, Bui, Be, Thep, Giay, Muc, So} from './look';
 
+// Nhân vật trong chars_horror cao khoảng 2,45 đơn vị. Bộ cảnh này dựng theo mét thật
+// (quầy cao 0,84 m) nên mọi Person ở đây phải nhân NG, không thì to gấp rưỡi cái xe.
+const NG = 0.66;
+
 // ---------- chiếc xe máy: đủ nhận ra dáng, đủ nhẹ để xếp 40 cái ----------
 const Xe: React.FC<{pos: [number, number, number]; rot?: number; mau?: string; s?: number; den?: boolean}> =
 ({pos, rot = 0, mau = '#2b3038', s = 1, den}) => (
@@ -125,6 +129,8 @@ const BaiXe: React.FC<{shot: any; dur: number}> = ({shot, dur}) => {
         <mesh key={x} position={[x, 1.55, -5.52]}><boxGeometry args={[0.18, 3.1, 0.07]} /><M c="#332f2a" r={0.95} /></mesh>
       ))}
       <mesh position={[-0.9, 2.62, 1.4]}><cylinderGeometry args={[0.12, 0.16, 0.1, 10]} /><Thep /></mesh>
+      {/* ông Bảy đi kiểm bãi — một người giữa mấy chục cái xe, cho ra tỉ lệ */}
+      <Person who="baove" expr="calm" pose="walk" pos={[-1.62, 0, -0.15]} rot={[0, 1.35, 0]} s={NG} />
       <mesh position={[-0.9, 1.3, 1.4]}><cylinderGeometry args={[0.04, 0.04, 2.6, 8]} /><Thep /></mesh>
     </>
   );
@@ -139,6 +145,11 @@ const Choi: React.FC<{shot: any; dur: number}> = ({shot, dur}) => (
     <mesh position={[0, 1.3, -0.75]} receiveShadow><boxGeometry args={[2.6, 2.6, 0.1]} /><M c={MA.son} r={0.9} /></mesh>
     <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[6, 6]} /><Be mon /></mesh>
     <mesh position={[0, 0.84, -0.3]} castShadow receiveShadow><boxGeometry args={[1.5, 0.05, 0.62]} /><M c="#4a3b2c" r={0.9} /></mesh>
+    {/* Quầy không người: ông Bảy có cảnh riêng. Sau quầy chỉ thấy cái đầu trôi, không dùng được. */}
+    <mesh position={[-0.04, 0.3, -0.98]} castShadow><boxGeometry args={[0.4, 0.05, 0.36]} /><M c="#4a3b2c" r={0.9} /></mesh>
+    {[[-0.2, -0.83], [0.13, -0.83], [-0.2, -1.13], [0.13, -1.13]].map(([x, z], i) => (
+      <mesh key={i} position={[x, 0.14, z]}><boxGeometry args={[0.035, 0.28, 0.035]} /><M c="#3a2e22" r={0.92} /></mesh>
+    ))}
     {/* quầy kín mặt trước: khung dọc không còn hở mảng đen ở dưới như bàn bốn chân */}
     <mesh position={[0, 0.42, 0.0]} receiveShadow castShadow>
       <boxGeometry args={[1.5, 0.84, 0.04]} /><M c="#4e4132" r={0.9} />
@@ -209,6 +220,8 @@ const DemXe: React.FC<{shot: any; dur: number}> = ({shot, dur}) => {
       <Am pos={[0.6, 2.3, -4.4]} manh={13} xa={6} mau={MA.am_dam} />
       <CamRig k={1} fov={50} from={[0.2, 1.42, 3.0]} to={[0.32, 1.36, 2.3]}
         look={[0.95, 0.42, -1.6]} dur={dur} shake={shot.shake ?? 0} />
+      {/* Hưng đi dọc hàng, quay lưng lại máy — người xem đếm cùng anh ta chứ không nhìn anh ta đếm */}
+      <Person who="hung" expr="tired" pose="walk" pos={[1.48, 0, -3.1 - p * 0.7]} rot={[0, Math.PI - 0.18, 0]} s={NG} />
       <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[30, 30]} /><Be mon /></mesh>
       <mesh position={[2.3, 1.5, -2]} receiveShadow><boxGeometry args={[0.12, 3, 9]} /><M c={MA.son} r={0.9} /></mesh>
       {Array.from({length: n}, (_, i) => i).filter((i) => i !== trong).map((i) => (
@@ -281,4 +294,33 @@ const VeDu: React.FC<{shot: any; dur: number}> = ({shot, dur}) => {
   );
 };
 
-export const SCENES_VE = {vemac: VeMac, baixe: BaiXe, choi: Choi, demxe: DemXe, sove: SoVe, vedu: VeDu};
+const OngBay: React.FC<{shot: any; dur: number}> = ({shot, dur}) => {
+  const f = useCurrentFrame();
+  const n = shot.n ?? 5;
+  return (
+    <>
+      <Dem kieu="ngoai" manh={3.4} />
+      <Am pos={[-1.15, 2.5, 1.5]} manh={44} xa={11} nhay={shot.nhay ?? 0.1} />
+      <CamRig k={1} fov={38} from={[1.05, 1.5, 2.9]} to={[0.94, 1.47, 2.62]} look={[-0.15, 1.0, -0.75]} dur={dur} shake={shot.shake ?? 0} />
+      <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[30, 30]} /><Be mon uot /></mesh>
+      <mesh position={[0, 1.55, -5.2]} receiveShadow><boxGeometry args={[16, 3.1, 0.16]} /><M c="#3c3a35" r={0.92} /></mesh>
+      <mesh position={[0, 3.14, -5.2]}><boxGeometry args={[16, 0.09, 0.26]} /><M c="#2c2a26" r={0.9} /></mesh>
+      {/* cột đèn: nguồn ấm phải có thân, không thì ánh sáng từ hư không */}
+      <mesh position={[-1.15, 1.25, 1.5]} castShadow><cylinderGeometry args={[0.05, 0.07, 2.5, 10]} /><Thep /></mesh>
+      <mesh position={[-1.15, 2.56, 1.5]}><cylinderGeometry args={[0.12, 0.16, 0.1, 10]} /><Thep /></mesh>
+      <Person who="baove" expr="tired" pose="stand" pos={[-0.18, 0, -0.75]} rot={[0, 0.24, 0]} s={NG} />
+      {/* cây đèn pin trong tay: đốm ấm thứ hai được phép, vì nó là vật trong tay người */}
+      <mesh position={[0.22, 0.72, -0.52]} rotation={[0.5, 0, 0.2]} castShadow>
+        <cylinderGeometry args={[0.022, 0.026, 0.18, 10]} /><Thep />
+      </mesh>
+      <mesh position={[0.26, 0.64, -0.44]}><sphereGeometry args={[0.028, 10, 8]} /><M c="#ffe2b0" e={MA.am} ei={2.4} /></mesh>
+      {Array.from({length: n}, (_, i) => (
+        <Xe key={i} pos={[-1.75 + i * 0.72, 0, -2.75 + (random(`o${i}`) - 0.5) * 0.14]}
+          rot={Math.PI + (random(`ro${i}`) - 0.5) * 0.2} mau={['#2f3842', '#443b32', '#333a44'][i % 3]} s={0.98} />
+      ))}
+      <Bui n={30} tam={[-1.1, 1.6, 1.1]} r={1.7} />
+    </>
+  );
+};
+
+export const SCENES_VE = {vemac: VeMac, baixe: BaiXe, choi: Choi, demxe: DemXe, sove: SoVe, vedu: VeDu, ongbay: OngBay};

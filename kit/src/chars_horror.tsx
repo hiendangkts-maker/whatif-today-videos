@@ -3,15 +3,15 @@ import React from 'react';
 import {useCurrentFrame} from 'remotion';
 import {M} from './models';
 
-export type Who = 'nam' | 'batu' | 'linh' | 'khoa' | 'copy' | 'ha' | 'ongchu' | 'khach' | 'tung' | 'taixe';
+export type Who = 'nam' | 'batu' | 'linh' | 'khoa' | 'copy' | 'ha' | 'ongchu' | 'khach' | 'tung' | 'taixe' | 'baove' | 'hung';
 export type Expr = 'calm' | 'tired' | 'scared' | 'shock' | 'smirk' | 'dead' | 'sad';
 export type Pose = 'stand' | 'sit' | 'walk' | 'point' | 'curl' | 'reach';
 
-const SKIN: Record<Who, string> = {nam: '#e0b188', batu: '#cfa988', linh: '#edc8a2', khoa: '#bda99c', copy: '#c6d2e4', ha: '#f0cda8', ongchu: '#c0ac94', khach: '#e9c39d', tung: '#d9a87f', taixe: '#9fa3a8'};
-const CLOTH: Record<Who, string> = {nam: '#36476b', batu: '#5d4a38', linh: '#a85f78', khoa: '#c6bda6', copy: '#2d3b5e', ha: '#6f8a7a', ongchu: '#8a8475', khach: '#7a5f86', tung: '#4a6b63', taixe: '#2f3a4a'};
-const PANTS: Record<Who, string> = {nam: '#23262f', batu: '#3b3228', linh: '#2c2535', khoa: '#4a4438', copy: '#1b2236', ha: '#2a2d3a', ongchu: '#2e2b26', khach: '#232a33', tung: '#2b2f38', taixe: '#1b2029'};
-const HAIR: Record<Who, string> = {nam: '#15111a', batu: '#c9c9d2', linh: '#0f0c14', khoa: '#1a1520', copy: '#0b0910', ha: '#120e16', ongchu: '#6b6358', khach: '#171320', tung: '#171016', taixe: '#0d1016'};
-const SIZE: Record<Who, number> = {nam: 1, batu: 0.88, linh: 0.94, khoa: 1.05, copy: 1.02, ha: 0.93, ongchu: 1.04, khach: 0.91, tung: 1.01, taixe: 1.06};
+const SKIN: Record<Who, string> = {nam: '#e0b188', batu: '#cfa988', linh: '#edc8a2', khoa: '#bda99c', copy: '#c6d2e4', ha: '#f0cda8', ongchu: '#c0ac94', khach: '#e9c39d', tung: '#d9a87f', taixe: '#9fa3a8', baove: '#c3a583', hung: '#dcb189'};
+const CLOTH: Record<Who, string> = {nam: '#36476b', batu: '#5d4a38', linh: '#a85f78', khoa: '#c6bda6', copy: '#2d3b5e', ha: '#6f8a7a', ongchu: '#8a8475', khach: '#7a5f86', tung: '#4a6b63', taixe: '#2f3a4a', baove: '#3f5a6b', hung: '#4c4336'};
+const PANTS: Record<Who, string> = {nam: '#23262f', batu: '#3b3228', linh: '#2c2535', khoa: '#4a4438', copy: '#1b2236', ha: '#2a2d3a', ongchu: '#2e2b26', khach: '#232a33', tung: '#2b2f38', taixe: '#1b2029', baove: '#272e36', hung: '#2a2d33'};
+const HAIR: Record<Who, string> = {nam: '#15111a', batu: '#c9c9d2', linh: '#0f0c14', khoa: '#1a1520', copy: '#0b0910', ha: '#120e16', ongchu: '#6b6358', khach: '#171320', tung: '#171016', taixe: '#0d1016', baove: '#8d8a85', hung: '#1b1620'};
+const SIZE: Record<Who, number> = {nam: 1, batu: 0.88, linh: 0.94, khoa: 1.05, copy: 1.02, ha: 0.93, ongchu: 1.04, khach: 0.91, tung: 1.01, taixe: 1.06, baove: 0.95, hung: 1.0};
 
 /* một chi: capsule */
 const Limb: React.FC<{p: [number, number, number]; r?: [number, number, number]; l?: number; c: string; w?: number}> =
@@ -28,7 +28,7 @@ export const Person: React.FC<{
   const sit = pose === 'sit', curl = pose === 'curl';
   const br = breathe ? Math.sin(f / 22) * 0.012 : 0;
   const sway = pose === 'walk' ? Math.sin(f / 6) * 0.35 : 0;
-  const stoop = who === 'batu' ? 0.18 : who === 'ongchu' ? 0.1 : who === 'taixe' ? -0.06 : 0;   // bà Tư còng, ông chủ hơi khom
+  const stoop = who === 'batu' ? 0.18 : who === 'ongchu' ? 0.1 : who === 'baove' ? 0.13 : who === 'taixe' ? -0.06 : 0;   // bà Tư còng, ông chủ hơi khom
   const eyeOpen = expr === 'shock' ? 1.5 : expr === 'scared' ? 1.25 : expr === 'tired' || expr === 'dead' ? 0.6 : 1;
   const brow = expr === 'scared' || expr === 'sad' ? 0.3 : expr === 'shock' ? 0.12 : expr === 'smirk' ? -0.25 : 0;
   const mouthW = expr === 'shock' ? 0.17 : expr === 'scared' ? 0.13 : expr === 'smirk' ? 0.2 : 0.14;
@@ -88,6 +88,24 @@ export const Person: React.FC<{
             ))}
           </>
         )}
+        {who === 'baove' && (
+          <>
+            {[-0.24, 0.24].map((x) => (
+              <mesh key={x} position={[x, 0.74, 0.12]} rotation={[0, 0, x > 0 ? -0.18 : 0.18]}>
+                <boxGeometry args={[0.2, 0.05, 0.3]} /><M c="#334b5a" r={0.9} />
+              </mesh>
+            ))}
+            <mesh position={[-0.16, 0.44, 0.32]}><boxGeometry args={[0.17, 0.19, 0.03]} /><M c="#334b5a" r={0.92} /></mesh>
+            <mesh position={[0.17, 0.52, 0.33]}><boxGeometry args={[0.1, 0.05, 0.02]} /><M c="#9a7f3c" e="#9a7f3c" ei={0.3} r={0.5} m={0.5} /></mesh>
+            <mesh position={[0, 0.36, 0.33]}><boxGeometry args={[0.05, 0.98, 0.03]} /><M c="#334b5a" r={0.92} /></mesh>
+          </>
+        )}
+        {who === 'hung' && (
+          <>
+            <mesh position={[0, 0.38, 0.33]}><boxGeometry args={[0.04, 1.0, 0.03]} /><M c="#6e6350" r={0.85} m={0.3} /></mesh>
+            <mesh position={[0, 0.76, 0.3]}><boxGeometry args={[0.4, 0.14, 0.06]} /><M c="#5b5243" r={0.88} /></mesh>
+          </>
+        )}
         {(who === 'khoa' || who === 'copy') && <mesh position={[0, 0.4, 0.33]}><boxGeometry args={[0.07, 0.9, 0.04]} /><M c={who === 'copy' ? '#0a0d16' : '#9c927c'} r={0.9} /></mesh>}
 
         {/* tay */}
@@ -123,6 +141,21 @@ export const Person: React.FC<{
           ))}
           {/* tóc theo từng người */}
           {who === 'nam' && <mesh position={[0, 0.1, -0.02]} scale={[1.03, 0.82, 1.05]}><sphereGeometry args={[0.37, 20, 16]} /><M c={ha} r={0.9} /></mesh>}
+          {who === 'hung' && (
+            <>
+              <mesh position={[0, 0.11, -0.02]} scale={[1.02, 0.78, 1.04]}><sphereGeometry args={[0.37, 20, 16]} /><M c={ha} r={0.92} /></mesh>
+              <mesh position={[0, -0.26, 0.3]} scale={[0.72, 0.3, 0.4]}><sphereGeometry args={[0.2, 12, 10]} /><M c="#2a2129" r={0.95} /></mesh>
+            </>
+          )}
+          {who === 'baove' && (
+            <>
+              <mesh position={[0, 0.08, -0.02]} scale={[1.03, 0.8, 1.04]}><sphereGeometry args={[0.37, 18, 14]} /><M c={ha} r={0.95} /></mesh>
+              <mesh position={[0, 0.3, -0.01]} scale={[1.06, 0.52, 1.08]}><sphereGeometry args={[0.37, 18, 14]} /><M c="#2f4456" r={0.9} /></mesh>
+              <mesh position={[0, 0.22, 0.34]} rotation={[0.16, 0, 0]}><boxGeometry args={[0.52, 0.03, 0.26]} /><M c="#27394a" r={0.9} /></mesh>
+              <mesh position={[0, 0.34, 0.3]}><boxGeometry args={[0.1, 0.07, 0.03]} /><M c="#9a7f3c" e="#9a7f3c" ei={0.35} r={0.5} m={0.5} /></mesh>
+              <mesh position={[0, -0.3, 0.3]} scale={[0.66, 0.26, 0.36]}><sphereGeometry args={[0.2, 12, 10]} /><M c="#b9b4ab" r={0.95} /></mesh>
+            </>
+          )}
           {who === 'copy' && (
             <>
               <mesh position={[0, 0.09, -0.02]} scale={[1.05, 0.8, 1.06]}><sphereGeometry args={[0.37, 20, 16]} /><M c={ha} r={0.35} /></mesh>

@@ -1,0 +1,75 @@
+[
+ {"key":"n01","voice":"Bãi xe tôi trông có đúng hai trăm chỗ. Đêm nào tôi cũng đếm ra hai trăm lẻ một chiếc.","gap":0.5},
+ {"key":"n02","voice":"Tôi làm bảo vệ ca đêm ở một bãi giữ xe trong hẻm, quận Tân Bình.","gap":0.3},
+ {"key":"n03","voice":"Mười một giờ đêm tới sáu giờ sáng. Hai trăm tám mươi nghìn một ca.","gap":0.45},
+ {"key":"n04","voice":"Nếu như chỗ bạn làm có một con số mà bạn không được phép viết ra.","gap":0.4},
+ {"key":"n05","voice":"Và đêm nào bạn cũng đếm đúng ra con số đó.","gap":0.8},
+
+ {"key":"n06","voice":"Tôi tên Hưng. Ba mươi tư tuổi. Trước tôi chạy giao hàng, gãy tay, nghỉ.","gap":0.25},
+ {"key":"n07","voice":"Ông anh họ giới thiệu tôi vô đây. Nói việc nhẹ, ngồi không là chính.","gap":0.3},
+ {"key":"n08","voice":"Người bàn giao cho tôi là ông Bảy. Ông làm ở bãi này mười một năm.","gap":0.3},
+ {"key":"n09","voice":"Tối đầu tiên, ông dẫn tôi đi một vòng, rồi dặn tôi ba điều.","gap":0.5},
+
+ {"key":"n10","voice":"Thứ nhất. Đếm xe hai lần. Mười một giờ đêm, và bốn giờ sáng. Ghi vô sổ.","gap":0.4,"tts":{"voice":"5","speed":"1.0"}},
+ {"key":"n11","voice":"Thứ hai. Vé đánh số từ một tới hai trăm. Không bao giờ viết số hai trăm lẻ một.","gap":0.4,"tts":{"voice":"5","speed":"1.0"}},
+ {"key":"n12","voice":"Thứ ba. Nếu đếm ra hai trăm lẻ một, đừng đi tìm chiếc thứ hai trăm lẻ một. Ghi hai trăm, rồi thôi.","gap":0.6,"tts":{"voice":"5","speed":"1.0"}},
+ {"key":"n13","voice":"Tôi hỏi ông sao kỳ vậy. Ông nói bãi có hai trăm chỗ thì sổ phải ghi hai trăm.","gap":0.3},
+ {"key":"n14","voice":"Rồi ông đưa tôi cuốn sổ. Bìa đỏ, mép sờn, dày gần hết.","gap":0.6},
+
+ {"key":"n15","voice":"Tuần đầu không có gì. Tôi đếm, tôi ghi, tôi ngồi.","gap":0.25},
+ {"key":"n16","voice":"Mười một giờ: một trăm tám mươi mấy. Bốn giờ sáng: chín mươi, một trăm.","gap":0.25},
+ {"key":"n17","voice":"Khách ở đây là công nhân chạy ca. Xe ra xe vô cả đêm.","gap":0.5},
+ {"key":"n18","voice":"Đêm thứ chín, tôi đếm lần đầu ra hai trăm lẻ một.","gap":0.7},
+
+ {"key":"n19","voice":"Tôi nghĩ mình đếm nhầm. Tôi đi lại từ đầu dãy.","gap":0.4},
+ {"key":"n20","voice":"Hai trăm lẻ một.","gap":0.6},
+ {"key":"n21","voice":"Tôi đếm lần thứ ba, lần này chạm tay vô từng cái yên một.","gap":0.4},
+ {"key":"n22","voice":"Hai trăm lẻ một.","gap":0.7},
+ {"key":"n23","voice":"Tôi về chòi, lật sổ coi vé phát ra đêm đó. Đúng hai trăm tấm.","gap":0.4},
+ {"key":"n24","voice":"Nghĩa là trong bãi có một chiếc xe không có vé.","gap":0.8},
+
+ {"key":"n25","voice":"Nếu như chỗ bạn làm có một thứ đến mỗi đêm, đậu vô đúng một chỗ, rồi sáng tự đi.","gap":0.4},
+ {"key":"n26","voice":"Và không ai nhớ nổi nó vô lúc nào.","gap":0.8},
+
+ {"key":"n27","voice":"Tôi làm trái lời ông Bảy. Tôi đi tìm.","gap":0.5},
+ {"key":"n28","voice":"Nó nằm ở hàng cuối, sát tường. Chỗ đó tối nào tôi cũng để trống, vì nền lún.","gap":0.4},
+ {"key":"n29","voice":"Chiếc Dream cũ, màu rượu chát, yên bọc nilon rách một đường.","gap":0.4},
+ {"key":"n30","voice":"Dưới yên có một tấm vé. Số hai trăm lẻ một.","gap":0.6},
+ {"key":"n31","voice":"Mực cũ, giấy ngả vàng. Nhưng tấm vé khô ráo.","gap":0.7},
+
+ {"key":"n32","voice":"Tôi ghi biển số vô lòng bàn tay rồi đi về chòi.","gap":0.4},
+ {"key":"n33","voice":"Bốn giờ sáng tôi ra đếm lần hai. Chỗ đó trống. Vết dầu còn in trên nền.","gap":0.8},
+
+ {"key":"n34","voice":"Sáng hôm sau tôi hỏi ông Bảy. Ông không ngạc nhiên.","gap":0.4},
+ {"key":"n35","voice":"Ông hỏi lại tôi: mày có ghi hai trăm lẻ một vô sổ không.","gap":0.4},
+ {"key":"n36","voice":"Tôi nói không. Ông thở ra một hơi dài.","gap":0.5},
+ {"key":"n37","voice":"Rồi ông kể.","gap":0.7},
+
+ {"key":"n38","voice":"Mười một năm trước, con trai ông đi làm ca đêm, gửi xe ở bãi này.","gap":0.3},
+ {"key":"n39","voice":"Thằng nhỏ hai mươi hai tuổi. Lấy xe lúc mười một giờ khuya, rồi đi.","gap":0.4},
+ {"key":"n40","voice":"Không về. Người ta tìm nó ba tháng. Không thấy.","gap":0.6},
+ {"key":"n41","voice":"Cuống vé của nó, số hai trăm lẻ một, ông Bảy giữ tới giờ.","gap":0.5},
+ {"key":"n42","voice":"Đêm đó bãi có hai trăm lẻ một chiếc. Sổ ghi hai trăm.","gap":0.5},
+ {"key":"n43","voice":"Ông nói, chừng nào sổ còn ghi hai trăm thì nó còn đang gửi xe ở đây.","gap":0.5},
+ {"key":"n44","voice":"Ghi hai trăm lẻ một là nhận đã có đủ hai trăm lẻ một chiếc. Mà xe đã nhận thì phải có người tới lấy.","gap":0.9},
+
+ {"key":"n45","voice":"Tôi nghe xong thì cười. Tôi nghĩ ông già quá rồi.","gap":0.5},
+ {"key":"n46","voice":"Ba đêm sau tôi lại đếm ra hai trăm lẻ một. Tôi mở sổ. Tôi ghi hai trăm lẻ một.","gap":0.5},
+ {"key":"n47","voice":"Tôi còn viết thêm một dòng bên cạnh. Đã kiểm, đúng số.","gap":0.9},
+
+ {"key":"n48","voice":"Bốn giờ sáng có tiếng gõ cửa chòi. Ba tiếng.","gap":0.6},
+ {"key":"n49","voice":"Tôi mở. Ngoài sân không có ai. Trên bậc cửa có một cuống vé.","gap":0.5},
+ {"key":"n50","voice":"Số hai trăm lẻ một. Phần của người gửi. Rách làm đôi, nghĩa là xe đã có người lấy.","gap":0.8},
+
+ {"key":"n51","voice":"Tôi chạy ra hàng cuối. Chỗ đó trống. Chiếc Dream không còn.","gap":0.5},
+ {"key":"n52","voice":"Tôi chạy về chòi. Ông Bảy ngồi trên ghế, áo còn khoác, đèn pin còn trong tay.","gap":0.5},
+ {"key":"n53","voice":"Ông đi lúc nào tôi không biết. Mặt ông không sợ.","gap":0.9},
+
+ {"key":"n54","voice":"Bãi bây giờ có đúng hai trăm chỗ. Đêm nào tôi cũng đếm ra đúng hai trăm.","gap":0.4},
+ {"key":"n55","voice":"Sổ mới, bìa đỏ, tôi ghi từ trang đầu.","gap":0.4},
+ {"key":"n56","voice":"Tôi vẫn để trống cái chỗ ở hàng cuối sát tường. Nền chỗ đó lún.","gap":0.6},
+ {"key":"n57","voice":"Và trong túi áo tôi vẫn còn một tấm vé. Số hai trăm lẻ một.","gap":0.5},
+ {"key":"n58","voice":"Tôi chưa ghi nó vô sổ lần nào nữa.","gap":0.9},
+
+ {"key":"n59","voice":"Nếu đêm nay chỗ bạn làm đếm dư ra một. Đừng đi tìm nó.","gap":1.0}
+]
