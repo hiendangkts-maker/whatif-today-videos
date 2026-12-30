@@ -70,7 +70,9 @@ export const Bui: React.FC<{n?: number; tam?: [number, number, number]; r?: numb
 };
 
 // ---------- vật liệu dùng chung ----------
-export const Be = ({mon}: {mon?: boolean}) => <M c={mon ? MA.be_mon : MA.be} r={0.95} />;
+// bê tông: để hơi bóng, ánh đèn ấm hắt được trên mặt sàn mới ra đêm
+export const Be = ({mon, uot}: {mon?: boolean; uot?: boolean}) =>
+  <M c={mon ? MA.be_mon : MA.be} r={uot ? 0.5 : 0.8} m={uot ? 0.18 : 0.06} />;
 export const Son = () => <M c={MA.son} r={0.88} />;
 export const Thep = ({sang}: {sang?: boolean}) => <M c={MA.thep} r={sang ? 0.32 : 0.6} m={0.65} />;
 export const Giay = ({cu}: {cu?: boolean}) => <M c={cu ? '#c4b899' : MA.giay} r={0.95} />;

@@ -33,6 +33,23 @@ Chốt ngày 30/12/2026, dựa trên số liệu TikTok (Windsor.ai) của kênh
 - Nhịp một tập: cận vật → toàn cảnh → nơi làm việc → hành động đếm/kiểm → bằng chứng trên
   giấy → cận vật lần nữa, lần này sai. Mở và đóng bằng cùng một vật.
 
+## Ba lỗi khung dọc đã mắc và cách tránh
+
+**Hàng sau lấp chỗ trống của hàng trước.** Cảnh toàn bãi xe nhìn từ ngang tầm mắt: hàng xe
+phía sau trám đúng vào cái ô trống của hàng trước, thành một dải liền, mất sạch ý nghĩa.
+Chữa bằng cách nâng máy lên chừng 2,7 m nhìn chếch xuống và đẩy hàng sau lệch nửa ô.
+Luật chung: khi một khoảng trống là nội dung chính, phải kiểm xem có gì phía sau trám vào không.
+
+**Một phần ba khung bỏ không.** Khung 9:16 cao gấp rưỡi khung ngang, nên cảnh nào cũng
+dễ thừa một dải trên hoặc dưới. Bãi xe thừa trời đêm phía trên — chữa bằng tường rào và
+tấm biển. Chòi bảo vệ thừa gầm bàn đen phía dưới — chữa bằng cách đổi cái bàn bốn chân
+thành cái quầy kín mặt trước, vì ánh đèn để trên mặt bàn thì không đời nào rọi xuống gầm
+được; thắp sáng chỗ đó là nói dối, bỏ nó khỏi khung hoặc lấp nó bằng vật thể mới là cách làm.
+
+**Không có mảng lạnh thì ánh ấm không ra ấm.** Cảnh trong nhà dễ thành một màu nâu đều.
+Mỗi cảnh kín cần một mảng xanh lạnh nhỏ — ô cửa, khe cửa, màn hình — chừng 5–10% khung,
+để `MA.am` có cái mà tương phản. Ánh lạnh hắt vào không tính là nguồn thứ hai.
+
 ## Bộ cảnh theo tập
 
 | Tập | File | Cảnh |
