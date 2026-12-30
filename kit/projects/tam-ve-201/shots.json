@@ -1,77 +1,547 @@
 [
- {"scene":"vemac","so":"201","chong":true,"vig":true,"sfx":"click","sfxVol":0.45,"b":"n01","w":0},
- {"scene":"baixe","n":7,"trong":3,"tag":"NẾU NHƯ","vig":true,"b":"n01","w":9},
- {"scene":"alley","who":"hung","pose":"walk","time":"night","vig":true,"b":"n02","w":0},
- {"scene":"choi","treo":9,"vig":true,"b":"n03","w":0},
- {"scene":"demxe","n":9,"trong":4,"vig":0.9,"sfx":"wind","sfxVol":0.3,"b":"n04","w":0},
- {"scene":"vemac","so":"201","vig":0.9,"flash":true,"sfx":"boom","sfxVol":0.4,"b":"n05","w":0},
-
- {"scene":"packing","expr":"tired","vig":true,"b":"n06","w":0},
- {"scene":"alleyday","vig":true,"b":"n07","w":0},
- {"scene":"ongbay","n":5,"vig":true,"b":"n08","w":0},
- {"scene":"baixe","n":7,"trong":3,"vig":true,"b":"n09","w":0},
-
- {"scene":"choi","treo":9,"rule":{"n":1,"text":"Đếm xe lúc 11 giờ đêm và 4 giờ sáng. Ghi vô sổ."},"vig":true,"sfx":"click","sfxVol":0.4,"b":"n10","w":0},
- {"scene":"vemac","so":"200","chong":true,"rule":{"n":2,"text":"Vé đánh số từ 1 tới 200. Không bao giờ viết 201."},"vig":true,"sfx":"click","sfxVol":0.4,"b":"n11","w":0},
- {"scene":"demxe","n":9,"trong":4,"rule":{"n":3,"text":"Đếm ra 201 thì đừng đi tìm. Ghi 200 rồi thôi."},"vig":0.9,"sfx":"click","sfxVol":0.4,"b":"n12","w":0},
- {"scene":"ongbay","n":5,"vig":true,"b":"n13","w":0},
- {"scene":"sove","vig":true,"sfx":"creak","sfxVol":0.3,"b":"n14","w":0},
-
- {"scene":"demxe","n":9,"trong":4,"vig":true,"b":"n15","w":0},
- {"scene":"sove","big":"187 · 11:00","vig":true,"b":"n16","w":0},
- {"scene":"bikes","state":1,"vig":true,"sfx":"engine","sfxVol":0.3,"b":"n17","w":0},
- {"scene":"clockw","hour":11,"min":0,"vig":true,"sfx":"heart","sfxVol":0.35,"b":"n18","w":0},
- {"scene":"demxe","n":9,"trong":4,"big":"201","flash":true,"sfx":"boom","sfxVol":0.5,"vig":0.9,"b":"n18","w":7},
-
- {"scene":"baixe","n":7,"trong":3,"vig":true,"b":"n19","w":0},
- {"scene":"demxe","n":9,"trong":4,"big":"201","vig":0.9,"sfx":"heart","sfxVol":0.4,"b":"n20","w":0},
- {"scene":"demxe","n":9,"trong":4,"shake":0.3,"vig":0.9,"b":"n21","w":0},
- {"scene":"demxe","n":9,"trong":4,"big":"201","flash":true,"sfx":"boom","sfxVol":0.5,"vig":0.85,"b":"n22","w":0},
- {"scene":"sove","vig":true,"sfx":"creak","sfxVol":0.3,"b":"n23","w":0},
- {"scene":"sove","big":"200 VÉ · 201 XE","flash":true,"sfx":"boom","sfxVol":0.45,"vig":0.85,"b":"n24","w":0},
-
- {"scene":"baixe","n":7,"trong":3,"tag":"NẾU NHƯ","vig":0.9,"sfx":"wind","sfxVol":0.3,"b":"n25","w":0},
- {"scene":"vedu","so":"201","vig":0.9,"b":"n26","w":0},
-
- {"scene":"ongbay","n":5,"vig":true,"b":"n27","w":0},
- {"scene":"demxe","n":9,"trong":4,"vig":true,"sfx":"wind","sfxVol":0.28,"b":"n28","w":0},
- {"scene":"vedu","so":"201","vig":true,"b":"n29","w":0},
- {"scene":"vemac","so":"201","vig":0.9,"sfx":"heart","sfxVol":0.4,"b":"n30","w":0},
- {"scene":"vemac","so":"201","chong":true,"vig":0.9,"b":"n31","w":0},
-
- {"scene":"plate","n":1,"glow":true,"vig":true,"sfx":"click","sfxVol":0.4,"b":"n32","w":0},
- {"scene":"vedu","so":"201","vig":0.9,"sfx":"wind","sfxVol":0.3,"b":"n33","w":0},
-
- {"scene":"choi","treo":9,"vig":true,"b":"n34","w":0},
- {"scene":"ongbay","n":5,"vig":true,"b":"n35","w":0},
- {"scene":"ongbay","n":5,"vig":true,"b":"n36","w":0},
- {"scene":"choi","treo":9,"vig":0.9,"sfx":"creak","sfxVol":0.3,"b":"n37","w":0},
-
- {"scene":"flashback","expr":"tired","vig":true,"b":"n38","w":0},
- {"scene":"bikes","state":1,"dusk":true,"vig":true,"sfx":"engine","sfxVol":0.3,"b":"n39","w":0},
- {"scene":"alley","who":"hung","pose":"walk","time":"night","vig":0.9,"sfx":"wind","sfxVol":0.3,"b":"n40","w":0},
- {"scene":"vemac","so":"201","vig":0.9,"sfx":"heart","sfxVol":0.35,"b":"n41","w":0},
- {"scene":"sove","vig":0.9,"b":"n42","w":0},
- {"scene":"ongbay","n":5,"vig":true,"b":"n43","w":0},
- {"scene":"sove","big":"GHI 201 = NHẬN 201","flash":true,"sfx":"boom","sfxVol":0.5,"vig":0.85,"b":"n44","w":0},
-
- {"scene":"choi","treo":9,"vig":true,"b":"n45","w":0},
- {"scene":"demxe","n":9,"trong":4,"big":"201","vig":0.9,"sfx":"heart","sfxVol":0.4,"b":"n46","w":0},
- {"scene":"sove","big":"201","flash":true,"sfx":"boom","sfxVol":0.55,"vig":0.85,"b":"n47","w":0},
-
- {"scene":"clockw","hour":4,"min":0,"vig":0.9,"sfx":"knock","sfxVol":0.6,"b":"n48","w":0},
- {"scene":"choi","treo":9,"vig":0.85,"sfx":"creak","sfxVol":0.4,"b":"n49","w":0},
- {"scene":"vemac","so":"201","vig":0.85,"flash":true,"sfx":"boom","sfxVol":0.5,"b":"n50","w":0},
-
- {"scene":"demxe","n":9,"trong":4,"shake":0.4,"vig":0.85,"sfx":"heart","sfxVol":0.5,"b":"n51","w":0},
- {"scene":"choi","treo":9,"vig":0.85,"sfx":"wind","sfxVol":0.35,"b":"n52","w":0},
- {"scene":"ongbay","n":5,"vig":0.85,"b":"n53","w":0},
-
- {"scene":"baixe","n":7,"trong":-1,"vig":true,"b":"n54","w":0},
- {"scene":"sove","vig":true,"b":"n55","w":0},
- {"scene":"vedu","so":"201","vig":true,"sfx":"wind","sfxVol":0.3,"b":"n56","w":0},
- {"scene":"vemac","so":"201","vig":0.9,"b":"n57","w":0},
- {"scene":"vemac","so":"201","chong":true,"vig":0.9,"sfx":"heart","sfxVol":0.3,"b":"n58","w":0},
-
- {"scene":"vedu","so":"201","tag":"NẾU NHƯ","vig":0.85,"sfx":"wind","sfxVol":0.35,"b":"n59","w":0}
+ {
+  "scene": "vemac",
+  "so": "201",
+  "chong": true,
+  "vig": true,
+  "sfx": "click",
+  "sfxVol": 0.45,
+  "b": "n01",
+  "w": 0
+ },
+ {
+  "scene": "baixe",
+  "n": 7,
+  "trong": 3,
+  "tag": "NẾU NHƯ",
+  "vig": true,
+  "b": "n01",
+  "w": 9
+ },
+ {
+  "scene": "alley",
+  "who": "hung",
+  "pose": "walk",
+  "time": "night",
+  "vig": true,
+  "b": "n02",
+  "w": 0
+ },
+ {
+  "scene": "choi",
+  "treo": 9,
+  "vig": true,
+  "b": "n03",
+  "w": 0
+ },
+ {
+  "scene": "demxe",
+  "n": 9,
+  "trong": 4,
+  "vig": 0.9,
+  "sfx": "wind",
+  "sfxVol": 0.3,
+  "b": "n04",
+  "w": 0
+ },
+ {
+  "scene": "vemac",
+  "so": "201",
+  "vig": 0.9,
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.4,
+  "b": "n05",
+  "w": 0
+ },
+ {
+  "scene": "packing",
+  "expr": "tired",
+  "vig": true,
+  "b": "n06",
+  "w": 0
+ },
+ {
+  "scene": "alleyday",
+  "vig": true,
+  "b": "n07",
+  "w": 0
+ },
+ {
+  "scene": "ongbay",
+  "n": 5,
+  "vig": true,
+  "b": "n08",
+  "w": 0
+ },
+ {
+  "scene": "baixe",
+  "n": 7,
+  "trong": 3,
+  "vig": true,
+  "b": "n09",
+  "w": 0
+ },
+ {
+  "scene": "choi",
+  "treo": 9,
+  "rule": {
+   "n": 1,
+   "text": "Đếm xe lúc 11 giờ đêm và 4 giờ sáng. Ghi vô sổ."
+  },
+  "vig": true,
+  "sfx": "click",
+  "sfxVol": 0.4,
+  "b": "n10",
+  "w": 0
+ },
+ {
+  "scene": "vemac",
+  "so": "200",
+  "chong": true,
+  "rule": {
+   "n": 2,
+   "text": "Vé đánh số từ 1 tới 200. Không bao giờ viết 201."
+  },
+  "vig": true,
+  "sfx": "click",
+  "sfxVol": 0.4,
+  "b": "n11",
+  "w": 0
+ },
+ {
+  "scene": "demxe",
+  "n": 9,
+  "trong": 4,
+  "rule": {
+   "n": 3,
+   "text": "Đếm ra 201 thì đừng đi tìm. Ghi 200 rồi thôi."
+  },
+  "vig": 0.9,
+  "sfx": "click",
+  "sfxVol": 0.4,
+  "b": "n12",
+  "w": 0
+ },
+ {
+  "scene": "ongbay",
+  "n": 5,
+  "vig": true,
+  "b": "n13",
+  "w": 0
+ },
+ {
+  "scene": "sove",
+  "vig": true,
+  "sfx": "creak",
+  "sfxVol": 0.3,
+  "b": "n14",
+  "w": 0
+ },
+ {
+  "scene": "demxe",
+  "n": 9,
+  "trong": 4,
+  "vig": true,
+  "b": "n15",
+  "w": 0
+ },
+ {
+  "scene": "sove",
+  "big": "187 · 11:00",
+  "vig": true,
+  "b": "n16",
+  "w": 0
+ },
+ {
+  "scene": "bikes",
+  "state": 1,
+  "vig": true,
+  "sfx": "engine",
+  "sfxVol": 0.3,
+  "b": "n17",
+  "w": 0
+ },
+ {
+  "scene": "clockw",
+  "hour": 11,
+  "min": 0,
+  "vig": true,
+  "sfx": "heart",
+  "sfxVol": 0.35,
+  "b": "n18",
+  "w": 0
+ },
+ {
+  "scene": "demxe",
+  "n": 9,
+  "trong": 4,
+  "big": "201",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.5,
+  "vig": 0.9,
+  "b": "n18",
+  "w": 7
+ },
+ {
+  "scene": "baixe",
+  "n": 7,
+  "trong": 3,
+  "vig": true,
+  "b": "n19",
+  "w": 0
+ },
+ {
+  "scene": "demxe",
+  "n": 9,
+  "trong": 4,
+  "big": "201",
+  "vig": 0.9,
+  "sfx": "heart",
+  "sfxVol": 0.4,
+  "b": "n20",
+  "w": 0
+ },
+ {
+  "scene": "demxe",
+  "n": 9,
+  "trong": 4,
+  "shake": 0.3,
+  "vig": 0.9,
+  "b": "n21",
+  "w": 0
+ },
+ {
+  "scene": "demxe",
+  "n": 9,
+  "trong": 4,
+  "big": "201",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.5,
+  "vig": 0.85,
+  "b": "n22",
+  "w": 0
+ },
+ {
+  "scene": "sove",
+  "vig": true,
+  "sfx": "creak",
+  "sfxVol": 0.3,
+  "b": "n23",
+  "w": 0
+ },
+ {
+  "scene": "sove",
+  "big": "200 VÉ · 201 XE",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.45,
+  "vig": 0.85,
+  "b": "n24",
+  "w": 0
+ },
+ {
+  "scene": "baixe",
+  "n": 7,
+  "trong": 3,
+  "tag": "NẾU NHƯ",
+  "vig": 0.9,
+  "sfx": "wind",
+  "sfxVol": 0.3,
+  "b": "n25",
+  "w": 0
+ },
+ {
+  "scene": "vedu",
+  "so": "201",
+  "vig": 0.9,
+  "b": "n26",
+  "w": 0
+ },
+ {
+  "scene": "ongbay",
+  "n": 5,
+  "vig": true,
+  "b": "n27",
+  "w": 0
+ },
+ {
+  "scene": "demxe",
+  "n": 9,
+  "trong": 4,
+  "vig": true,
+  "sfx": "wind",
+  "sfxVol": 0.28,
+  "b": "n28",
+  "w": 0
+ },
+ {
+  "scene": "vedu",
+  "so": "201",
+  "vig": true,
+  "b": "n29",
+  "w": 0
+ },
+ {
+  "scene": "vemac",
+  "so": "201",
+  "vig": 0.9,
+  "sfx": "heart",
+  "sfxVol": 0.4,
+  "b": "n30",
+  "w": 0
+ },
+ {
+  "scene": "vemac",
+  "so": "201",
+  "chong": true,
+  "vig": 0.9,
+  "b": "n31",
+  "w": 0
+ },
+ {
+  "scene": "plate",
+  "n": 1,
+  "glow": true,
+  "vig": true,
+  "sfx": "click",
+  "sfxVol": 0.4,
+  "b": "n32",
+  "w": 0
+ },
+ {
+  "scene": "vedu",
+  "so": "201",
+  "vig": 0.9,
+  "sfx": "wind",
+  "sfxVol": 0.3,
+  "b": "n33",
+  "w": 0
+ },
+ {
+  "scene": "choi",
+  "treo": 9,
+  "vig": true,
+  "b": "n34",
+  "w": 0
+ },
+ {
+  "scene": "ongbay",
+  "n": 5,
+  "vig": true,
+  "b": "n35",
+  "w": 0
+ },
+ {
+  "scene": "ongbay",
+  "n": 5,
+  "vig": true,
+  "b": "n36",
+  "w": 0
+ },
+ {
+  "scene": "choi",
+  "treo": 9,
+  "vig": 0.9,
+  "sfx": "creak",
+  "sfxVol": 0.3,
+  "b": "n37",
+  "w": 0
+ },
+ {
+  "scene": "flashback",
+  "expr": "tired",
+  "vig": true,
+  "b": "n38",
+  "w": 0
+ },
+ {
+  "scene": "bikes",
+  "state": 1,
+  "dusk": true,
+  "vig": true,
+  "sfx": "engine",
+  "sfxVol": 0.3,
+  "b": "n39",
+  "w": 0
+ },
+ {
+  "scene": "alley",
+  "who": "hung",
+  "pose": "walk",
+  "time": "night",
+  "vig": 0.9,
+  "sfx": "wind",
+  "sfxVol": 0.3,
+  "b": "n40",
+  "w": 0
+ },
+ {
+  "scene": "vemac",
+  "so": "201",
+  "vig": 0.9,
+  "sfx": "heart",
+  "sfxVol": 0.35,
+  "b": "n41",
+  "w": 0
+ },
+ {
+  "scene": "sove",
+  "vig": 0.9,
+  "b": "n42",
+  "w": 0
+ },
+ {
+  "scene": "ongbay",
+  "n": 5,
+  "vig": true,
+  "b": "n43",
+  "w": 0
+ },
+ {
+  "scene": "sove",
+  "big": "NHẬN 201",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.5,
+  "vig": 0.85,
+  "b": "n44",
+  "w": 0
+ },
+ {
+  "scene": "choi",
+  "treo": 9,
+  "vig": true,
+  "b": "n45",
+  "w": 0
+ },
+ {
+  "scene": "demxe",
+  "n": 9,
+  "trong": 4,
+  "big": "201",
+  "vig": 0.9,
+  "sfx": "heart",
+  "sfxVol": 0.4,
+  "b": "n46",
+  "w": 0
+ },
+ {
+  "scene": "sove",
+  "big": "201",
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.55,
+  "vig": 0.85,
+  "b": "n47",
+  "w": 0
+ },
+ {
+  "scene": "clockw",
+  "hour": 4,
+  "min": 0,
+  "vig": 0.9,
+  "sfx": "knock",
+  "sfxVol": 0.6,
+  "b": "n48",
+  "w": 0
+ },
+ {
+  "scene": "choi",
+  "treo": 9,
+  "vig": 0.85,
+  "sfx": "creak",
+  "sfxVol": 0.4,
+  "b": "n49",
+  "w": 0
+ },
+ {
+  "scene": "vemac",
+  "so": "201",
+  "vig": 0.85,
+  "flash": true,
+  "sfx": "boom",
+  "sfxVol": 0.5,
+  "b": "n50",
+  "w": 0
+ },
+ {
+  "scene": "demxe",
+  "n": 9,
+  "trong": 4,
+  "shake": 0.4,
+  "vig": 0.85,
+  "sfx": "heart",
+  "sfxVol": 0.5,
+  "b": "n51",
+  "w": 0
+ },
+ {
+  "scene": "choi",
+  "treo": 9,
+  "vig": 0.85,
+  "sfx": "wind",
+  "sfxVol": 0.35,
+  "b": "n52",
+  "w": 0
+ },
+ {
+  "scene": "ongbay",
+  "n": 5,
+  "vig": 0.85,
+  "b": "n53",
+  "w": 0
+ },
+ {
+  "scene": "baixe",
+  "n": 7,
+  "trong": -1,
+  "vig": true,
+  "b": "n54",
+  "w": 0
+ },
+ {
+  "scene": "sove",
+  "vig": true,
+  "b": "n55",
+  "w": 0
+ },
+ {
+  "scene": "vedu",
+  "so": "201",
+  "vig": true,
+  "sfx": "wind",
+  "sfxVol": 0.3,
+  "b": "n56",
+  "w": 0
+ },
+ {
+  "scene": "vemac",
+  "so": "201",
+  "vig": 0.9,
+  "b": "n57",
+  "w": 0
+ },
+ {
+  "scene": "vemac",
+  "so": "201",
+  "chong": true,
+  "vig": 0.9,
+  "sfx": "heart",
+  "sfxVol": 0.3,
+  "b": "n58",
+  "w": 0
+ },
+ {
+  "scene": "vedu",
+  "so": "201",
+  "tag": "NẾU NHƯ",
+  "vig": 0.85,
+  "sfx": "wind",
+  "sfxVol": 0.35,
+  "b": "n59",
+  "w": 0
+ }
 ]
