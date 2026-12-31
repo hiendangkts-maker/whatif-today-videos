@@ -13,11 +13,25 @@ có giọng đọc AI, phụ đề karaoke, nhạc nền tự né giọng, tiế
 | ffmpeg | Windows: `winget install Gyan.FFmpeg` (mở lại terminal sau khi cài) |
 
 ```bash
-cd whatif-3d-kit
-npm install                 # Remotion + three.js (~300 MB)
+git clone https://github.com/hiendangkts-maker/whatif-today-videos.git
+cd whatif-today-videos/kit  # mọi lệnh bên dưới chạy trong thư mục kit/
+npm ci                      # Remotion + three.js (~300 MB)
 pip install edge-tts numpy  # giọng đọc + nhạc/kiểm tra khung hình
 ```
 Lần render đầu Remotion tự tải Chrome headless (cần mạng).
+
+### Chạy thử 5 giây đầu của dự án mẫu
+
+Giọng đọc của `that-day-an-toan` có sẵn trong kho nên không cần chạy `tts`:
+
+```bash
+python scripts/make_video.py projects/that-day-an-toan --steps timing
+npx remotion render src/index.ts whatif projects/that-day-an-toan/out/silent.mp4 --frames=0-149 --concurrency=1 --gl=swangle
+python scripts/make_video.py projects/that-day-an-toan --steps check,music,mix,mux
+# → projects/that-day-an-toan/out/that-day-an-toan.mp4 (5 giây, có tiếng)
+```
+
+Bước `timing` ghi đè `src/timeline.json`. Muốn trả về như cũ: `git checkout src/timeline.json`.
 
 ## 2. Làm 1 video mới
 
@@ -86,3 +100,9 @@ dùng Whisper để lấy mốc chữ. Muốn nhạc của bạn: đặt `music.
 | Không tải được Chrome | Đặt `REMOTION_BROWSER` = đường dẫn chrome.exe |
 
 **Lưu ý khi đăng:** giọng đọc là AI → bật nhãn "Nội dung do AI tạo" trên TikTok/YouTube.
+
+## 7. Font và âm thanh
+
+- Font Be Vietnam Pro (4 file `kit/public/bvp-*.woff2`) lấy từ Google Fonts, giấy phép SIL OFL 1.1: `kit/public/OFL.txt`.
+- `kit/sfx/` có `boom`, `click`, `skid`, `splat`, `whoosh`. Còn thiếu `bell`, `chime`, `creak`, `engine`, `heart`, `knock`, `wind`:
+  dự án nào dùng các tiếng này sẽ lỗi ở bước `mix` cho đến khi thêm file `.wav` cùng tên vào `kit/sfx/`.
