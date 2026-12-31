@@ -109,6 +109,29 @@ người ra xa tâm (bán kính 0,8 → 1,0 m) và chếch máy đi, đừng d�
 Kèm theo: tư thế `bet` (ngồi xếp bằng) mới thêm vào `chars_horror`. Tư thế `sit` có sẵn là
 ngồi ghế — đùi ngang, cẳng chân thả xuống dưới y = 0 — nên đặt lên chiếu là chân thọc xuyên sàn.
 
+## Lỗi nặng nhất: hai mặt sàn nằm chồng đúng y = 0
+
+Cảnh mâm cơm có nền nhà `planeGeometry` rộng 6 m ở y = 0, rồi trải cái chiếu cũng ở
+y = 0. Hai mặt phẳng trùng nhau tuyệt đối thì bộ đệm độ sâu không phân xử được: máy nhích
+vài mi-li-mét giữa hai khung là mặt thắng đổi, cả mảng sàn nhảy từ nâu sáng sang nâu tối
+rồi lại sáng. **195 khung trên 8010 nhấp nháy** — xem thành phim thì chớp như đèn hỏng.
+
+Ba điều đáng nhớ:
+
+Bước `check` bắt được, nhưng nó in ra "khung đáng ngờ" kèm gợi ý *render lại với
+concurrency 1* — mà phim này vốn đã render ở concurrency 1. Em suýt bỏ qua vì tưởng báo
+nhầm. **Nhìn một khung bị đánh dấu là chưa đủ: phải xem nó cạnh hai khung liền kề.** Một
+mình nó trông hoàn toàn bình thường.
+
+Chẩn đoán sai hai lần. Đầu tiên đổ cho đèn đổ bóng — tắt đi, vẫn nháy. Rồi đổ cho sọc chiếu
+quá mảnh — nâng cao lên, giảm tương phản, chỉ bớt từ 23 xuống 16. Phép thử quyết định là
+**bỏ hẳn sọc đi: nháy nặng thêm, lên 30.** Hoá ra sọc đang che bớt chỗ hai mặt sàn tranh
+nhau. Hễ sửa mà chỉ đỡ một phần thì thường là chưa đúng bệnh.
+
+Chữa bằng cách hạ nền nhà xuống y = −0,012 ở cả bảy cảnh. Chênh sáng giữa hai khung liền
+nhau từ 23 còn **0,32**. Luật: **không bao giờ để hai mặt phẳng nằm cùng một cao độ** —
+nền với chiếu, chiếu với ván, tường với tranh. Cách nhau ít nhất 5 mm.
+
 ## Chọn độ chếch máy khi quay một cái đựng
 
 Thử ba góc trên cùng cái chén, cùng cự ly 0,70 m:

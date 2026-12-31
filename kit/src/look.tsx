@@ -40,11 +40,11 @@ export const Dem: React.FC<{kieu?: Kieu; manh?: number; xa?: number}> = ({kieu =
 
 // ---------- nguồn sáng ấm: dấu hiệu nhận diện của series ----------
 // Mỗi cảnh ĐÚNG MỘT cái. Nhiều hơn là mất chất.
-export const Am: React.FC<{pos: [number, number, number]; manh?: number; xa?: number; nhay?: number; mau?: string}> =
-({pos, manh = 9, xa = 5, nhay = 0, mau = MA.am}) => {
+export const Am: React.FC<{pos: [number, number, number]; manh?: number; xa?: number; nhay?: number; mau?: string; bong?: boolean}> =
+({pos, manh = 9, xa = 5, nhay = 0, mau = MA.am, bong = true}) => {
   const f = useCurrentFrame();
   const n = nhay ? 1 - nhay * (random(`nhay${Math.floor(f / 2)}`) > 0.82 ? 0.75 : 0) : 1;
-  return <pointLight position={pos} color={mau} intensity={manh * n} distance={xa} decay={2} castShadow />;
+  return <pointLight position={pos} color={mau} intensity={manh * n} distance={xa} decay={2} castShadow={bong} />;
 };
 
 // ---------- bụi trong luồng sáng: rẻ, nhưng là thứ làm khung hình "có không khí" ----------
