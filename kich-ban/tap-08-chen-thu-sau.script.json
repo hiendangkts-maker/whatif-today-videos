@@ -2,22 +2,22 @@
  {
   "key": "n01",
   "voice": "Nhà tôi năm người. Bữa cơm nào mẹ cũng dọn sáu cái chén.",
-  "gap": 0.45
+  "gap": 0.3
  },
  {
   "key": "n02",
-  "voice": "Mẹ dặn ba điều. Một, dọn mâm phải đủ sáu chén.",
-  "gap": 0.25
+  "voice": "Mẹ dặn ba điều. Một, luôn đủ sáu chén.",
+  "gap": 0.2
  },
  {
   "key": "n03",
-  "voice": "Hai, cái chén thứ sáu không ai được đụng vào.",
-  "gap": 0.25
+  "voice": "Hai, không ai được đụng cái thứ sáu.",
+  "gap": 0.2
  },
  {
   "key": "n04",
-  "voice": "Ba, nếu thấy cơm trong đó vơi đi, đừng hỏi ai ăn.",
-  "gap": 0.5
+  "voice": "Ba, thấy cơm trong đó vơi, đừng hỏi ai ăn.",
+  "gap": 0.45
  },
  {
   "key": "n05",

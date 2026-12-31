@@ -69,37 +69,62 @@ Hai nhân vật của dòng truyện ma đi làm:
 |---|---|---|
 | `baove` | Ông Bảy, bảo vệ già | Đồng phục xanh xám, cầu vai, túi ngực, phù hiệu vàng, mũ lưỡi trai, tóc hoa râm, hơi khom |
 | `hung` | Hưng, người kể | Áo khoác gió có khoá kéo, tóc ngắn, dáng thẳng |
+| `me` | Mẹ, ~55 | Áo bà ba nâu có nẹp dọc ngực, tóc búi sau gáy |
+| `ba` | Ba, ~60 | Sơ mi cũ hai túi ngực, tóc ngắn hoa râm |
 
 Màu áo `baove` là `#3f5a6b` — xanh lạnh, nên trong cảnh ấm bản thân ông ấy đã là mảng lạnh.
-
-## Nhân vật trong bộ cảnh dựng theo mét
-
-Nhân vật trong `chars_horror.tsx` cao khoảng **2,45 đơn vị**, đầu to bằng gần một phần ba
-thân — tỉ lệ cách điệu, cố ý. Bộ cảnh bãi giữ xe lại dựng theo mét thật (quầy cao 0,84 m),
-nên mọi `<Person>` ở đây phải nhân hằng số `NG = 0.66`, không thì người to gấp rưỡi cái xe máy.
-Khi dựng tập mới, chọn một trong hai: dựng cảnh theo tỉ lệ nhân vật, hoặc dựng theo mét rồi
-thu nhân vật lại. Đừng trộn hai lối trong một tập.
-
-**Đừng đặt nhân vật sau một mặt bàn hay quầy.** Đã thử ông bảo vệ ngồi sau quầy: cái quầy che
-hết thân, còn lại mỗi cái đầu trôi giữa khung, và vì đầu vốn to nên nó thành quả bóng. Chỉnh
-sáng, nâng ghế, đổi góc máy đều không cứu được. Cách đúng là cho nhân vật một cảnh riêng đứng
-đủ người (`ongbay`), còn cảnh quầy để tĩnh vật.
-
-Hai nhân vật của dòng truyện ma đi làm:
-
-| Khoá | Ai | Dấu nhận |
-|---|---|---|
-| `baove` | Ông Bảy, bảo vệ già | Đồng phục xanh xám, cầu vai, túi ngực, phù hiệu vàng, mũ lưỡi trai, tóc hoa râm, hơi khom |
-| `hung` | Hưng, người kể | Áo khoác gió có khoá kéo, tóc ngắn, dáng thẳng |
-
-Màu áo `baove` là `#3f5a6b`, xanh lạnh, nên trong cảnh ấm bản thân ông ấy đã là mảng lạnh.
 
 ## Bộ cảnh theo tập
 
 | Tập | File | Cảnh |
 |---|---|---|
 | Bãi giữ xe | `src/scenes_ve.tsx` | `vemac` `baixe` `choi` `ongbay` `demxe` `sove` `vedu` |
+| Mâm cơm | `src/scenes_com.tsx` | `chenmac` `mamcom` `ancom` `chan` `buong` `gac` `hinh` `baychen` |
 
 Dùng lại được cho các tập sau: `Xe` (xe máy), `Ve` (tấm vé), `So` (chữ số), và cả cụm
 bàn–sổ–đèn trong `choi` — chỉ cần đổi vật trên bàn là thành phòng bảo vệ xưởng, phòng
 công tơ, hay bàn của người cho vay.
+
+## Bốn lỗi của tập mâm cơm
+
+**Vật rỗng nhìn vào trong thấy thủng.** Cái chén dựng bằng hình trụ hở hai đầu
+(`cylinderGeometry` với `openEnded`) chỉ được vẽ một mặt, nên lòng chén đen kịt. Đã thêm
+`hai` vào `M` (`side` DoubleSide) cho những vật phải thấy được bên trong. Hễ dựng thứ gì
+rỗng — chén, tô, lu, ống — là phải nhớ.
+
+**Lòng vật cùng màu với thứ đựng bên trong thì mức đựng tàng hình.** Chén vơi một nửa
+trông y hệt chén đầy, vì thành trong và hạt cơm đều trăng trắng như nhau. Mà mức cơm lại
+là cú ngoặt của cả tập. Chữa bằng một lớp thành trong tối hơn hẳn (`#b8b1a0`) để mặt cơm
+sáng nổi lên trên nó.
+
+**Khung 9:16 chỉ rộng bằng 0,5625 lần chiều cao.** Cái chạn bát dựng nằm ngang, ở `fov` 36
+cách 1,5 m thì bề ngang thấy được chỉ 55 cm — chồng chén rơi hẳn ra ngoài khung mà nhìn
+ảnh không biết là mất. Đã dựng lại thành chạn ba tầng cao 1,6 m. Luật: **lấp khung dọc
+bằng chiều cao, đừng bày hàng ngang.**
+
+**Nhìn thẳng từ trên xuống thì nhân vật chỉ còn cái đầu.** Đầu các nhân vật to gần một phần
+ba thân, nên cảnh cả nhà quây quanh mâm chụp từ trên thành một vòng tóc. Chữa bằng cách đẩy
+người ra xa tâm (bán kính 0,8 → 1,0 m) và chếch máy đi, đừng dựng đứng.
+
+Kèm theo: tư thế `bet` (ngồi xếp bằng) mới thêm vào `chars_horror`. Tư thế `sit` có sẵn là
+ngồi ghế — đùi ngang, cẳng chân thả xuống dưới y = 0 — nên đặt lên chiếu là chân thọc xuyên sàn.
+
+## Chọn độ chếch máy khi quay một cái đựng
+
+Thử ba góc trên cùng cái chén, cùng cự ly 0,70 m:
+
+| Độ chếch | Thấy gì | Dùng khi |
+|---|---|---|
+| 14° | Dáng chén rõ, lòng chén đen kịt | Không dùng |
+| 29° | Thấy cả dáng chén lẫn mặt cơm | Cảnh mở, cảnh thường |
+| 50° | Mất dáng, nhưng đọc được mức bên trong | Cảnh nói về mức đựng |
+
+Vì vậy `chenmac` có `nhin="trong"` để đổi sang góc 50° cho riêng các cảnh đếm cơm.
+
+## Kiểm một vật có lọt khung không, trước khi render
+
+Ở khung 9:16, nửa góc nhìn dọc là `fov/2`, nửa góc ngang là `arctan(0,5625 × tan(fov/2))` —
+với `fov` 46 thì chỉ 13,4°. Tính góc giữa trục nhìn và véc-tơ từ máy tới vật; lớn hơn là vật
+nằm ngoài khung. Con số đếm đặt trên mặt chiếu tiền cảnh lệch 27° trong khi nửa góc dọc chỉ
+23°, nên nó rơi ra ngoài mà ảnh thử không hề báo lỗi. Cuối cùng bỏ hẳn con số: để một graphic
+bị mép khung cắt cụt còn tệ hơn là không có.

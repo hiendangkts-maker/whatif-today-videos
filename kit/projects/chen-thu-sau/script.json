@@ -1,0 +1,393 @@
+[
+ {
+  "key": "n01",
+  "voice": "Nhà tôi năm người. Bữa cơm nào mẹ cũng dọn sáu cái chén.",
+  "gap": 0.3
+ },
+ {
+  "key": "n02",
+  "voice": "Mẹ dặn ba điều. Một, luôn đủ sáu chén.",
+  "gap": 0.2
+ },
+ {
+  "key": "n03",
+  "voice": "Hai, không ai được đụng cái thứ sáu.",
+  "gap": 0.2
+ },
+ {
+  "key": "n04",
+  "voice": "Ba, thấy cơm trong đó vơi, đừng hỏi ai ăn.",
+  "gap": 0.45
+ },
+ {
+  "key": "n05",
+  "voice": "Tôi hỏi.",
+  "gap": 0.8
+ },
+ {
+  "key": "n06",
+  "voice": "Nếu như ở nhà bạn có một chỗ ngồi luôn được dọn ra, mà không ai ngồi.",
+  "gap": 0.35
+ },
+ {
+  "key": "n07",
+  "voice": "Và suốt hai mươi bảy năm, không một ai trong nhà nhắc tới nó.",
+  "gap": 0.7
+ },
+ {
+  "key": "n08",
+  "voice": "Tôi tên Linh. Hai mươi chín tuổi. Làm kế toán cho một công ty gỗ ở Sài Gòn.",
+  "gap": 0.3
+ },
+ {
+  "key": "n09",
+  "voice": "Tháng mười hai mẹ trượt bậc thềm, gãy chân. Tôi xin nghỉ không lương, bắt xe về quê.",
+  "gap": 0.3
+ },
+ {
+  "key": "n10",
+  "voice": "Nhà ở một xóm nhỏ ngoài Quảng Ngãi. Năm người: bà nội, ba, mẹ, tôi, và thằng Khoa em tôi.",
+  "gap": 0.35
+ },
+ {
+  "key": "n11",
+  "voice": "Năm người ăn cơm. Mẹ dọn sáu chén.",
+  "gap": 0.6
+ },
+ {
+  "key": "n12",
+  "voice": "Tôi về tới ngày thứ ba mới để ý.",
+  "gap": 0.3
+ },
+ {
+  "key": "n13",
+  "voice": "Bữa nào cũng y hệt. Mẹ bưng mâm ra, xếp năm cái chén quanh mâm, rồi đặt cái thứ sáu ở mép, phía cửa.",
+  "gap": 0.3
+ },
+ {
+  "key": "n14",
+  "voice": "Múc cơm đầy, gạt bằng. Gắp vào đó một miếng trong mâm. Không bữa nào quên.",
+  "gap": 0.35
+ },
+ {
+  "key": "n15",
+  "voice": "Ăn xong, chén ai nấy mang đi rửa. Riêng cái thứ sáu mẹ tự rửa, rửa sau cùng, úp riêng một góc chạn.",
+  "gap": 0.5
+ },
+ {
+  "key": "n16",
+  "voice": "Tôi hỏi bà nội. Bà nói, nhà mình xưa giờ dọn vậy.",
+  "gap": 0.3
+ },
+ {
+  "key": "n17",
+  "voice": "Tôi hỏi ba. Ba bảo, ăn đi con.",
+  "gap": 0.3
+ },
+ {
+  "key": "n18",
+  "voice": "Tôi hỏi Khoa. Nó hai mươi hai tuổi, lớn lên trong cái nhà này, mà nó nói nó chưa từng thắc mắc.",
+  "gap": 0.65
+ },
+ {
+  "key": "n19",
+  "voice": "Đêm đó mẹ gọi tôi vào buồng.",
+  "gap": 0.3
+ },
+ {
+  "key": "n20",
+  "voice": "Mẹ ngồi trên giường, chân bó bột, tay vân vê mép chiếu.",
+  "gap": 0.4
+ },
+ {
+  "key": "n21",
+  "voice": "Con ở nhà thì mẹ dặn lại ba điều.",
+  "gap": 0.35,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n22",
+  "voice": "Thứ nhất. Bữa nào mẹ không xuống bếp được thì con dọn. Đủ sáu chén. Thiếu một cái là không được.",
+  "gap": 0.35,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n23",
+  "voice": "Thứ hai. Cái chén thứ sáu con đừng đụng vào. Đừng ăn, đừng dọn sớm, đừng dời chỗ.",
+  "gap": 0.4,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n24",
+  "voice": "Thứ ba.",
+  "gap": 0.7,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n25",
+  "voice": "Nếu con thấy cơm trong đó vơi đi, thì đừng hỏi ai ăn. Cứ dọn tiếp bữa sau.",
+  "gap": 0.5,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n26",
+  "voice": "Tôi hỏi tại sao.",
+  "gap": 0.35
+ },
+ {
+  "key": "n27",
+  "voice": "Mẹ nói: tại hỏi là nhận.",
+  "gap": 0.6
+ },
+ {
+  "key": "n28",
+  "voice": "Lúc đó tôi không hiểu câu ấy.",
+  "gap": 0.7
+ },
+ {
+  "key": "n29",
+  "voice": "Tuần đầu tôi làm đúng. Sáu chén. Không đụng.",
+  "gap": 0.3
+ },
+ {
+  "key": "n30",
+  "voice": "Tuần thứ hai tôi bắt đầu đếm.",
+  "gap": 0.35
+ },
+ {
+  "key": "n31",
+  "voice": "Tôi làm kế toán mười năm. Tôi không chịu nổi một con số không khớp.",
+  "gap": 0.4
+ },
+ {
+  "key": "n32",
+  "voice": "Mỗi bữa tôi múc đúng một chén đầy, gạt bằng miệng chén. Ăn xong tôi ra xem.",
+  "gap": 0.35
+ },
+ {
+  "key": "n33",
+  "voice": "Mười bốn bữa liền, cơm còn nguyên. Nguội, khô mặt, nguyên.",
+  "gap": 0.45
+ },
+ {
+  "key": "n34",
+  "voice": "Bữa thứ mười lăm, nó vơi một nửa.",
+  "gap": 0.6
+ },
+ {
+  "key": "n35",
+  "voice": "Không rơi ra ngoài. Không có dấu đũa. Vơi đều, như ai xới từ giữa ra.",
+  "gap": 0.4
+ },
+ {
+  "key": "n36",
+  "voice": "Tôi đứng đó đếm lại ba lần.",
+  "gap": 0.7
+ },
+ {
+  "key": "n37",
+  "voice": "Tối đó cả nhà ngồi ăn. Bà nội kể chuyện xóm. Ba mở ti vi coi dự báo thời tiết.",
+  "gap": 0.35
+ },
+ {
+  "key": "n38",
+  "voice": "Tôi đặt đũa xuống và hỏi: mẹ ơi, chén này của ai.",
+  "gap": 0.5
+ },
+ {
+  "key": "n39",
+  "voice": "Ti vi vẫn nói. Không ai trả lời.",
+  "gap": 0.45
+ },
+ {
+  "key": "n40",
+  "voice": "Tôi hỏi lại: ai ăn chén này hả mẹ.",
+  "gap": 0.5
+ },
+ {
+  "key": "n41",
+  "voice": "Bà nội ngừng nhai. Ba với tay tắt ti vi.",
+  "gap": 0.45
+ },
+ {
+  "key": "n42",
+  "voice": "Mẹ đặt chén của mẹ xuống, rất nhẹ.",
+  "gap": 0.4
+ },
+ {
+  "key": "n43",
+  "voice": "Con hỏi rồi.",
+  "gap": 0.8,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n44",
+  "voice": "Mẹ bảo Khoa dọn mâm. Rồi mẹ chống nạng dẫn tôi lên gác.",
+  "gap": 0.35
+ },
+ {
+  "key": "n45",
+  "voice": "Trên gác có một cái rương gỗ. Trong rương có cái khăn mùi xoa, gói một tấm hình.",
+  "gap": 0.4
+ },
+ {
+  "key": "n46",
+  "voice": "Hình một đứa con gái chừng năm tuổi, tóc cột hai chùm, đứng trước cái lu nước.",
+  "gap": 0.5
+ },
+ {
+  "key": "n47",
+  "voice": "Chị con. Tên Liên.",
+  "gap": 0.45,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n48",
+  "voice": "Hồi đó con mới hai tuổi. Con có ngồi cạnh nó trong bữa cơm, mà con không nhớ được.",
+  "gap": 0.45,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n49",
+  "voice": "Sốt ba ngày. Xuống tới trạm huyện phải đi bộ bốn tiếng.",
+  "gap": 0.55,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n50",
+  "voice": "Tôi hỏi sao không ai nói với con.",
+  "gap": 0.4
+ },
+ {
+  "key": "n51",
+  "voice": "Nói thì con sẽ hỏi. Mà hỏi là nhận.",
+  "gap": 0.45,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n52",
+  "voice": "Hai mươi bảy năm mẹ dọn cho nó một chén cơm. Dọn thôi. Không gọi tên, không hỏi, không nhìn.",
+  "gap": 0.4,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n53",
+  "voice": "Dọn là mẹ nhớ nó. Hỏi là mẹ gọi nó.",
+  "gap": 0.45,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n54",
+  "voice": "Mà gọi thì nó phải trả lời.",
+  "gap": 0.9,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n55",
+  "voice": "Sáng hôm sau mẹ không xuống bếp. Mẹ bảo tôi dọn.",
+  "gap": 0.35
+ },
+ {
+  "key": "n56",
+  "voice": "Tôi lấy chén ra khỏi chạn. Đếm: bà, ba, mẹ, Khoa, tôi. Năm. Thêm cái thứ sáu ở góc. Sáu.",
+  "gap": 0.4
+ },
+ {
+  "key": "n57",
+  "voice": "Tôi xếp sáu cái lên mâm, bưng ra nhà trên, đặt xuống chiếu.",
+  "gap": 0.5
+ },
+ {
+  "key": "n58",
+  "voice": "Trên mâm có bảy cái chén.",
+  "gap": 0.8
+ },
+ {
+  "key": "n59",
+  "voice": "Tôi đếm lại. Bảy.",
+  "gap": 0.7
+ },
+ {
+  "key": "n60",
+  "voice": "Cả nhà ngồi xuống. Mẹ chống nạng ra, nhìn cái mâm, rồi nhìn tôi rất lâu.",
+  "gap": 0.45
+ },
+ {
+  "key": "n61",
+  "voice": "Mẹ múc cơm. Cho bà. Cho ba. Cho Khoa. Cho mẹ. Cho cái chén thứ sáu ở mép.",
+  "gap": 0.45
+ },
+ {
+  "key": "n62",
+  "voice": "Rồi mẹ múc cái thứ bảy, đặt xuống chỗ trống cạnh cửa. Chỗ không có ghế.",
+  "gap": 0.6
+ },
+ {
+  "key": "n63",
+  "voice": "Tôi nói: mẹ ơi, còn con.",
+  "gap": 0.7
+ },
+ {
+  "key": "n64",
+  "voice": "Mẹ không quay lại.",
+  "gap": 0.5
+ },
+ {
+  "key": "n65",
+  "voice": "Mẹ biết. Mẹ dọn rồi đó con.",
+  "gap": 1.0,
+  "tts": {
+   "voice": "18",
+   "speed": "1.0"
+  }
+ },
+ {
+  "key": "n66",
+  "voice": "Mâm cơm nhà bạn tối nay có mấy cái chén?",
+  "gap": 0.4
+ },
+ {
+  "key": "n67",
+  "voice": "Bạn sẽ hỏi, hay bạn cứ ăn?",
+  "gap": 0.6
+ }
+]

@@ -32,8 +32,8 @@ export const Lights: React.FC<{sky?: string; ground?: string; sun?: V3; intensit
   </>
 );
 
-const M: React.FC<{c: string; r?: number; m?: number; e?: string; ei?: number; o?: number; w?: boolean}> = ({c, r = 0.55, m = 0, e, ei = 0, o, w}) => (
-  <meshStandardMaterial color={c} roughness={r} metalness={m} emissive={e || '#000'} emissiveIntensity={ei} transparent={o !== undefined} opacity={o ?? 1} wireframe={w} />
+const M: React.FC<{c: string; r?: number; m?: number; e?: string; ei?: number; o?: number; w?: boolean; hai?: boolean}> = ({c, r = 0.55, m = 0, e, ei = 0, o, w, hai}) => (
+  <meshStandardMaterial color={c} roughness={r} metalness={m} emissive={e || '#000'} emissiveIntensity={ei} transparent={o !== undefined} opacity={o ?? 1} wireframe={w} side={hai ? 2 : 0} />
 );
 export {M};
 

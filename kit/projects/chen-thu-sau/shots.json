@@ -1,0 +1,481 @@
+[
+ {
+  "scene": "chenmac",
+  "sfx": "click",
+  "sfxVol": 0.4,
+  "vig": true,
+  "b": "n01",
+  "w": 0
+ },
+ {
+  "scene": "mamcom",
+  "vig": true,
+  "b": "n01",
+  "w": 7
+ },
+ {
+  "scene": "chenmac",
+  "vig": true,
+  "b": "n02",
+  "w": 0
+ },
+ {
+  "scene": "mamcom",
+  "vig": true,
+  "b": "n02",
+  "w": 5
+ },
+ {
+  "scene": "chan",
+  "vig": true,
+  "b": "n03",
+  "w": 0
+ },
+ {
+  "scene": "chenmac",
+  "com": 0.5,
+  "vig": true,
+  "b": "n04",
+  "w": 0,
+  "nhin": "trong"
+ },
+ {
+  "scene": "chenmac",
+  "shake": 0.1,
+  "sfx": "thud",
+  "sfxVol": 0.5,
+  "vig": true,
+  "b": "n05",
+  "w": 0
+ },
+ {
+  "scene": "mamcom",
+  "tag": "NẾU NHƯ",
+  "vig": true,
+  "b": "n06",
+  "w": 0
+ },
+ {
+  "scene": "ancom",
+  "linh": false,
+  "vig": true,
+  "b": "n06",
+  "w": 10
+ },
+ {
+  "scene": "chenmac",
+  "mon": true,
+  "vig": true,
+  "b": "n07",
+  "w": 0
+ },
+ {
+  "scene": "alleyday",
+  "vig": true,
+  "b": "n08",
+  "w": 0
+ },
+ {
+  "scene": "bikes",
+  "vig": true,
+  "b": "n09",
+  "w": 0
+ },
+ {
+  "scene": "ancom",
+  "vig": true,
+  "b": "n10",
+  "w": 0
+ },
+ {
+  "scene": "mamcom",
+  "vig": true,
+  "b": "n11",
+  "w": 0
+ },
+ {
+  "scene": "ancom",
+  "vig": true,
+  "b": "n12",
+  "w": 0
+ },
+ {
+  "scene": "mamcom",
+  "vig": true,
+  "b": "n13",
+  "w": 0
+ },
+ {
+  "scene": "chenmac",
+  "vig": true,
+  "b": "n14",
+  "w": 0
+ },
+ {
+  "scene": "chan",
+  "vig": true,
+  "b": "n15",
+  "w": 0
+ },
+ {
+  "scene": "ancom",
+  "vig": true,
+  "b": "n16",
+  "w": 0
+ },
+ {
+  "scene": "ancom",
+  "tv": true,
+  "vig": true,
+  "b": "n17",
+  "w": 0
+ },
+ {
+  "scene": "ancom",
+  "vig": true,
+  "b": "n18",
+  "w": 0
+ },
+ {
+  "scene": "buong",
+  "vig": true,
+  "b": "n19",
+  "w": 0
+ },
+ {
+  "scene": "buong",
+  "vig": true,
+  "b": "n20",
+  "w": 0
+ },
+ {
+  "scene": "buong",
+  "expr": "calm",
+  "vig": true,
+  "b": "n21",
+  "w": 0
+ },
+ {
+  "scene": "mamcom",
+  "vig": true,
+  "b": "n22",
+  "w": 0
+ },
+ {
+  "scene": "chan",
+  "vig": true,
+  "b": "n23",
+  "w": 0
+ },
+ {
+  "scene": "buong",
+  "vig": true,
+  "b": "n24",
+  "w": 0
+ },
+ {
+  "scene": "chenmac",
+  "com": 0.5,
+  "vig": true,
+  "b": "n25",
+  "w": 0,
+  "nhin": "trong"
+ },
+ {
+  "scene": "buong",
+  "vig": true,
+  "b": "n26",
+  "w": 0
+ },
+ {
+  "scene": "buong",
+  "shake": 0.08,
+  "vig": true,
+  "b": "n27",
+  "w": 0
+ },
+ {
+  "scene": "chenmac",
+  "vig": true,
+  "b": "n28",
+  "w": 0
+ },
+ {
+  "scene": "mamcom",
+  "vig": true,
+  "b": "n29",
+  "w": 0
+ },
+ {
+  "scene": "chenmac",
+  "vig": true,
+  "b": "n30",
+  "w": 0
+ },
+ {
+  "scene": "chan",
+  "vig": true,
+  "b": "n31",
+  "w": 0
+ },
+ {
+  "scene": "chenmac",
+  "com": 1,
+  "vig": true,
+  "b": "n32",
+  "w": 0,
+  "nhin": "trong"
+ },
+ {
+  "scene": "chenmac",
+  "com": 1,
+  "mon": true,
+  "vig": true,
+  "b": "n33",
+  "w": 0,
+  "nhin": "trong"
+ },
+ {
+  "scene": "chenmac",
+  "com": 0.5,
+  "shake": 0.12,
+  "sfx": "thud",
+  "sfxVol": 0.55,
+  "vig": true,
+  "b": "n34",
+  "w": 0,
+  "nhin": "trong"
+ },
+ {
+  "scene": "chenmac",
+  "com": 0.5,
+  "vig": true,
+  "b": "n35",
+  "w": 0,
+  "nhin": "trong"
+ },
+ {
+  "scene": "chenmac",
+  "com": 0.5,
+  "vig": true,
+  "b": "n36",
+  "w": 0,
+  "nhin": "trong"
+ },
+ {
+  "scene": "ancom",
+  "tv": true,
+  "anroi": true,
+  "vig": true,
+  "b": "n37",
+  "w": 0
+ },
+ {
+  "scene": "ancom",
+  "tv": true,
+  "expr": "tired",
+  "vig": true,
+  "b": "n38",
+  "w": 0
+ },
+ {
+  "scene": "ancom",
+  "tv": true,
+  "vig": true,
+  "b": "n39",
+  "w": 0
+ },
+ {
+  "scene": "ancom",
+  "tv": true,
+  "expr": "scared",
+  "vig": true,
+  "b": "n40",
+  "w": 0
+ },
+ {
+  "scene": "ancom",
+  "tv": false,
+  "vig": true,
+  "b": "n41",
+  "w": 0
+ },
+ {
+  "scene": "ancom",
+  "tv": false,
+  "meExpr": "calm",
+  "vig": true,
+  "b": "n42",
+  "w": 0
+ },
+ {
+  "scene": "chenmac",
+  "shake": 0.14,
+  "sfx": "thud",
+  "sfxVol": 0.6,
+  "vig": true,
+  "b": "n43",
+  "w": 0
+ },
+ {
+  "scene": "gac",
+  "vig": true,
+  "b": "n44",
+  "w": 0
+ },
+ {
+  "scene": "gac",
+  "vig": true,
+  "b": "n45",
+  "w": 0
+ },
+ {
+  "scene": "hinh",
+  "vig": true,
+  "b": "n46",
+  "w": 0
+ },
+ {
+  "scene": "hinh",
+  "vig": true,
+  "b": "n47",
+  "w": 0
+ },
+ {
+  "scene": "hinh",
+  "vig": true,
+  "b": "n48",
+  "w": 0
+ },
+ {
+  "scene": "flashback",
+  "vig": true,
+  "b": "n49",
+  "w": 0
+ },
+ {
+  "scene": "gac",
+  "expr": "sad",
+  "vig": true,
+  "b": "n50",
+  "w": 0
+ },
+ {
+  "scene": "gac",
+  "vig": true,
+  "b": "n51",
+  "w": 0
+ },
+ {
+  "scene": "mamcom",
+  "vig": true,
+  "b": "n52",
+  "w": 0
+ },
+ {
+  "scene": "chan",
+  "vig": true,
+  "b": "n53",
+  "w": 0
+ },
+ {
+  "scene": "hinh",
+  "shake": 0.1,
+  "vig": true,
+  "b": "n54",
+  "w": 0
+ },
+ {
+  "scene": "buong",
+  "vig": true,
+  "b": "n55",
+  "w": 0
+ },
+ {
+  "scene": "chan",
+  "vig": true,
+  "b": "n56",
+  "w": 0
+ },
+ {
+  "scene": "mamcom",
+  "vig": true,
+  "b": "n57",
+  "w": 0
+ },
+ {
+  "scene": "baychen",
+  "shake": 0.12,
+  "sfx": "thud",
+  "sfxVol": 0.6,
+  "vig": true,
+  "b": "n58",
+  "w": 0
+ },
+ {
+  "scene": "baychen",
+  "vig": true,
+  "b": "n59",
+  "w": 0
+ },
+ {
+  "scene": "ancom",
+  "linh": false,
+  "tv": false,
+  "vig": true,
+  "b": "n60",
+  "w": 0
+ },
+ {
+  "scene": "baychen",
+  "docom": true,
+  "vig": true,
+  "b": "n61",
+  "w": 0
+ },
+ {
+  "scene": "baychen",
+  "docom": true,
+  "vig": true,
+  "b": "n62",
+  "w": 0
+ },
+ {
+  "scene": "ancom",
+  "linh": false,
+  "tv": false,
+  "vig": true,
+  "b": "n63",
+  "w": 0
+ },
+ {
+  "scene": "baychen",
+  "docom": true,
+  "vig": true,
+  "b": "n64",
+  "w": 0
+ },
+ {
+  "scene": "baychen",
+  "docom": true,
+  "shake": 0.1,
+  "vig": true,
+  "b": "n65",
+  "w": 0
+ },
+ {
+  "scene": "chenmac",
+  "com": 1,
+  "mon": true,
+  "vig": true,
+  "b": "n66",
+  "w": 0
+ },
+ {
+  "scene": "baychen",
+  "docom": true,
+  "vig": true,
+  "b": "n67",
+  "w": 0
+ }
+]

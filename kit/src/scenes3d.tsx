@@ -10,6 +10,7 @@ import {SCENES_BUS} from './scenes_bus';
 import {SCENES_NAMES} from './scenes_names';
 import {SCENES_POWER} from './scenes_power';
 import {SCENES_VE} from './scenes_ve';
+import {SCENES_COM} from './scenes_com';
 
 const cl = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as const};
 const W: React.FC<{children: React.ReactNode}> = ({children}) => <>{children}</>;
@@ -303,4 +304,4 @@ export const Buckle: React.FC<{shot: any; dur: number}> = ({shot, dur}) => {
   );
 };
 
-export const SCENES: Record<string, React.FC<any>> = {...SCENES_LIE, ...SCENES_HORROR, ...SCENES_SHOP, ...SCENES_CITY, ...SCENES_BUS, ...SCENES_NAMES, ...SCENES_POWER, ...SCENES_VE, face: Face, dash: Dash, egg: EggMacro, street: Street, top: Top, wheel: Wheel, fly: Fly, splat: Splat, reveal: Reveal, xray: XRay, building: Building, belt: Belt, buckle: Buckle};
+export const SCENES: Record<string, React.FC<any>> = {...SCENES_LIE, ...SCENES_HORROR, ...SCENES_SHOP, ...SCENES_CITY, ...SCENES_BUS, ...SCENES_NAMES, ...SCENES_POWER, ...SCENES_VE, ...SCENES_COM, face: Face, dash: Dash, egg: EggMacro, street: Street, top: Top, wheel: Wheel, fly: Fly, splat: Splat, reveal: Reveal, xray: XRay, building: Building, belt: Belt, buckle: Buckle};

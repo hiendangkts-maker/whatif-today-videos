@@ -1,0 +1,11 @@
+{
+ "title": "Nếu mâm cơm nhà năm người đêm nào cũng có sáu cái chén?",
+ "cit_voice": "2",
+ "cit_speed": "1.1",
+ "gap": 0.22,
+ "tail": 1.8,
+ "music_volume": 0.09,
+ "whoosh_volume": 0.16,
+ "gl": "swangle",
+ "browser": "/usr/bin/google-chrome"
+}

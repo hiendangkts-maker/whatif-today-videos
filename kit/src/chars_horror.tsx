@@ -3,15 +3,15 @@ import React from 'react';
 import {useCurrentFrame} from 'remotion';
 import {M} from './models';
 
-export type Who = 'nam' | 'batu' | 'linh' | 'khoa' | 'copy' | 'ha' | 'ongchu' | 'khach' | 'tung' | 'taixe' | 'baove' | 'hung';
+export type Who = 'nam' | 'batu' | 'linh' | 'khoa' | 'copy' | 'ha' | 'ongchu' | 'khach' | 'tung' | 'taixe' | 'baove' | 'hung' | 'me' | 'ba';
 export type Expr = 'calm' | 'tired' | 'scared' | 'shock' | 'smirk' | 'dead' | 'sad';
-export type Pose = 'stand' | 'sit' | 'walk' | 'point' | 'curl' | 'reach';
+export type Pose = 'stand' | 'sit' | 'bet' | 'walk' | 'point' | 'curl' | 'reach';
 
-const SKIN: Record<Who, string> = {nam: '#e0b188', batu: '#cfa988', linh: '#edc8a2', khoa: '#bda99c', copy: '#c6d2e4', ha: '#f0cda8', ongchu: '#c0ac94', khach: '#e9c39d', tung: '#d9a87f', taixe: '#9fa3a8', baove: '#c3a583', hung: '#dcb189'};
-const CLOTH: Record<Who, string> = {nam: '#36476b', batu: '#5d4a38', linh: '#a85f78', khoa: '#c6bda6', copy: '#2d3b5e', ha: '#6f8a7a', ongchu: '#8a8475', khach: '#7a5f86', tung: '#4a6b63', taixe: '#2f3a4a', baove: '#3f5a6b', hung: '#4c4336'};
-const PANTS: Record<Who, string> = {nam: '#23262f', batu: '#3b3228', linh: '#2c2535', khoa: '#4a4438', copy: '#1b2236', ha: '#2a2d3a', ongchu: '#2e2b26', khach: '#232a33', tung: '#2b2f38', taixe: '#1b2029', baove: '#272e36', hung: '#2a2d33'};
-const HAIR: Record<Who, string> = {nam: '#15111a', batu: '#c9c9d2', linh: '#0f0c14', khoa: '#1a1520', copy: '#0b0910', ha: '#120e16', ongchu: '#6b6358', khach: '#171320', tung: '#171016', taixe: '#0d1016', baove: '#8d8a85', hung: '#1b1620'};
-const SIZE: Record<Who, number> = {nam: 1, batu: 0.88, linh: 0.94, khoa: 1.05, copy: 1.02, ha: 0.93, ongchu: 1.04, khach: 0.91, tung: 1.01, taixe: 1.06, baove: 0.95, hung: 1.0};
+const SKIN: Record<Who, string> = {nam: '#e0b188', batu: '#cfa988', linh: '#edc8a2', khoa: '#bda99c', copy: '#c6d2e4', ha: '#f0cda8', ongchu: '#c0ac94', khach: '#e9c39d', tung: '#d9a87f', taixe: '#9fa3a8', baove: '#c3a583', hung: '#dcb189', me: '#d6ae86', ba: '#c9a'};
+const CLOTH: Record<Who, string> = {nam: '#36476b', batu: '#5d4a38', linh: '#a85f78', khoa: '#c6bda6', copy: '#2d3b5e', ha: '#6f8a7a', ongchu: '#8a8475', khach: '#7a5f86', tung: '#4a6b63', taixe: '#2f3a4a', baove: '#3f5a6b', hung: '#4c4336', me: '#6a5544', ba: '#8b8475'};
+const PANTS: Record<Who, string> = {nam: '#23262f', batu: '#3b3228', linh: '#2c2535', khoa: '#4a4438', copy: '#1b2236', ha: '#2a2d3a', ongchu: '#2e2b26', khach: '#232a33', tung: '#2b2f38', taixe: '#1b2029', baove: '#272e36', hung: '#2a2d33', me: '#312b26', ba: '#2d2f33'};
+const HAIR: Record<Who, string> = {nam: '#15111a', batu: '#c9c9d2', linh: '#0f0c14', khoa: '#1a1520', copy: '#0b0910', ha: '#120e16', ongchu: '#6b6358', khach: '#171320', tung: '#171016', taixe: '#0d1016', baove: '#8d8a85', hung: '#1b1620', me: '#2a2026', ba: '#7d7872'};
+const SIZE: Record<Who, number> = {nam: 1, batu: 0.88, linh: 0.94, khoa: 1.05, copy: 1.02, ha: 0.93, ongchu: 1.04, khach: 0.91, tung: 1.01, taixe: 1.06, baove: 0.95, hung: 1.0, me: 0.9, ba: 1.0};
 
 /* một chi: capsule */
 const Limb: React.FC<{p: [number, number, number]; r?: [number, number, number]; l?: number; c: string; w?: number}> =
@@ -25,10 +25,10 @@ export const Person: React.FC<{
 }> = ({who, expr = 'calm', pose = 'stand', pos = [0, 0, 0], rot = [0, 0, 0], s = 1, glow = false, breathe = true}) => {
   const f = useCurrentFrame();
   const sk = SKIN[who], cl = CLOTH[who], pa = PANTS[who], ha = HAIR[who];
-  const sit = pose === 'sit', curl = pose === 'curl';
+  const sit = pose === 'sit', curl = pose === 'curl', bet = pose === 'bet';
   const br = breathe ? Math.sin(f / 22) * 0.012 : 0;
   const sway = pose === 'walk' ? Math.sin(f / 6) * 0.35 : 0;
-  const stoop = who === 'batu' ? 0.18 : who === 'ongchu' ? 0.1 : who === 'baove' ? 0.13 : who === 'taixe' ? -0.06 : 0;   // bà Tư còng, ông chủ hơi khom
+  const stoop = who === 'batu' ? 0.18 : who === 'ongchu' ? 0.1 : who === 'baove' ? 0.13 : who === 'me' ? 0.09 : who === 'ba' ? 0.06 : who === 'taixe' ? -0.06 : 0;   // bà Tư còng, ông chủ hơi khom
   const eyeOpen = expr === 'shock' ? 1.5 : expr === 'scared' ? 1.25 : expr === 'tired' || expr === 'dead' ? 0.6 : 1;
   const brow = expr === 'scared' || expr === 'sad' ? 0.3 : expr === 'shock' ? 0.12 : expr === 'smirk' ? -0.25 : 0;
   const mouthW = expr === 'shock' ? 0.17 : expr === 'scared' ? 0.13 : expr === 'smirk' ? 0.2 : 0.14;
@@ -38,7 +38,14 @@ export const Person: React.FC<{
   return (
     <group position={pos} rotation={rot} scale={SIZE[who] * s}>
       {/* chân */}
-      {sit ? (
+      {bet ? (
+        <>
+          <Limb p={[-0.3, 0.17, 0.22]} r={[Math.PI / 2, 0, -0.5]} l={0.6} c={pa} w={0.16} />
+          <Limb p={[0.3, 0.17, 0.22]} r={[Math.PI / 2, 0, 0.5]} l={0.6} c={pa} w={0.16} />
+          <Limb p={[-0.13, 0.15, 0.5]} r={[Math.PI / 2, 0, 1.25]} l={0.52} c={pa} w={0.14} />
+          <Limb p={[0.13, 0.15, 0.56]} r={[Math.PI / 2, 0, -1.25]} l={0.52} c={pa} w={0.14} />
+        </>
+      ) : sit ? (
         <>
           <Limb p={[-0.2, 0.55, 0.45]} r={[Math.PI / 2, 0, 0]} l={0.7} c={pa} w={0.17} />
           <Limb p={[0.2, 0.55, 0.45]} r={[Math.PI / 2, 0, 0]} l={0.7} c={pa} w={0.17} />
@@ -58,15 +65,31 @@ export const Person: React.FC<{
       )}
 
       {/* thân */}
-      <group position={[0, (sit ? 0.42 : curl ? 0.25 : 0.78) + br, curl ? 0.25 : 0]} rotation={[stoop + (curl ? 0.7 : 0), 0, 0]}>
+      <group position={[0, (bet ? 0.3 : sit ? 0.42 : curl ? 0.25 : 0.78) + br, curl ? 0.25 : 0]} rotation={[stoop + (curl ? 0.7 : 0), 0, 0]}>
         <mesh position={[0, 0.42, 0]} castShadow>
-          <capsuleGeometry args={[who === 'khoa' ? 0.33 : who === 'batu' ? 0.4 : who === 'ongchu' ? 0.31 : who === 'ha' || who === 'khach' ? 0.33 : who === 'tung' ? 0.37 : who === 'taixe' ? 0.39 : 0.36, 0.78, 8, 16]} />
+          <capsuleGeometry args={[who === 'khoa' ? 0.33 : who === 'batu' ? 0.4 : who === 'ongchu' ? 0.31 : who === 'ha' || who === 'khach' ? 0.33 : who === 'tung' ? 0.37 : who === 'taixe' ? 0.39 : who === 'me' ? 0.335 : who === 'ba' ? 0.355 : 0.36, 0.78, 8, 16]} />
           <M c={cl} r={0.75} />
         </mesh>
         {/* chi tiết áo: bà Tư có tạp dề, Linh có cổ áo, Khoa có nẹp sơ mi */}
         {who === 'batu' && <mesh position={[0, 0.2, 0.33]}><boxGeometry args={[0.5, 0.8, 0.04]} /><M c="#8d7a5e" r={0.9} /></mesh>}
         {who === 'linh' && <mesh position={[0, 0.72, 0.3]}><boxGeometry args={[0.42, 0.18, 0.05]} /><M c="#e8dce2" r={0.9} /></mesh>}
         {who === 'ha' && <mesh position={[0, 0.7, 0.29]}><boxGeometry args={[0.38, 0.16, 0.05]} /><M c="#d7e2d6" r={0.9} /></mesh>}
+        {/* mẹ: áo bà ba — nẹp áo dọc giữa ngực, cổ tròn viền nhạt */}
+        {who === 'me' && (
+          <>
+            <mesh position={[0, 0.16, 0.32]}><boxGeometry args={[0.035, 0.92, 0.03]} /><M c="#4e3d31" r={0.92} /></mesh>
+            <mesh position={[0, 0.69, 0.3]}><boxGeometry args={[0.3, 0.05, 0.04]} /><M c="#8a7360" r={0.92} /></mesh>
+          </>
+        )}
+        {/* ba: sơ mi cũ — hai túi ngực, hàng cúc */}
+        {who === 'ba' && (
+          <>
+            {[-0.17, 0.17].map((x) => (
+              <mesh key={x} position={[x, 0.33, 0.33]}><boxGeometry args={[0.16, 0.17, 0.02]} /><M c="#79736a" r={0.93} /></mesh>
+            ))}
+            <mesh position={[0, 0.1, 0.34]}><boxGeometry args={[0.025, 0.8, 0.02]} /><M c="#6e685f" r={0.93} /></mesh>
+          </>
+        )}
         {who === 'khach' && <mesh position={[0, 0.68, 0.29]}><boxGeometry args={[0.34, 0.2, 0.05]} /><M c="#2a2230" r={0.9} /></mesh>}
         {who === 'ongchu' && (
           <>
@@ -180,6 +203,20 @@ export const Person: React.FC<{
             <>
               <mesh position={[0, 0.11, -0.01]} scale={[1.05, 0.88, 1.05]}><sphereGeometry args={[0.37, 20, 16]} /><M c={ha} r={0.85} /></mesh>
               <mesh position={[0, -0.02, -0.4]} rotation={[0.35, 0, 0]} scale={[0.4, 1.1, 0.4]}><capsuleGeometry args={[0.17, 0.42, 6, 12]} /><M c={ha} r={0.85} /></mesh>
+            </>
+          )}
+          {/* mẹ: tóc búi sau gáy — dấu nhận rõ nhất ở khung sau lưng */}
+          {who === 'me' && (
+            <>
+              <mesh position={[0, 0.11, -0.01]} scale={[1.05, 0.84, 1.05]}><sphereGeometry args={[0.37, 20, 16]} /><M c={ha} r={0.9} /></mesh>
+              <mesh position={[0, -0.05, -0.37]} scale={[0.95, 0.9, 0.8]}><sphereGeometry args={[0.16, 14, 12]} /><M c={ha} r={0.9} /></mesh>
+            </>
+          )}
+          {/* ba: tóc ngắn hoa râm, chải ngược */}
+          {who === 'ba' && (
+            <>
+              <mesh position={[0, 0.13, -0.02]} scale={[1.03, 0.76, 1.04]}><sphereGeometry args={[0.37, 18, 14]} /><M c={ha} r={0.92} /></mesh>
+              <mesh position={[0, 0.02, -0.32]} scale={[0.8, 0.6, 0.5]}><sphereGeometry args={[0.2, 12, 10]} /><M c={ha} r={0.92} /></mesh>
             </>
           )}
           {who === 'khach' && (
