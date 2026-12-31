@@ -13,7 +13,7 @@ const NG = 0.66;
 const Chieu: React.FC<{pos?: [number, number, number]}> = ({pos = [0, 0, 0]}) => (
   <group position={pos}>
     <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
-      <planeGeometry args={[1.8, 2.2]} /><M c="#8a7550" r={0.97} />
+      <planeGeometry args={[1.8, 2.2, 18, 22]} /><M c="#8a7550" r={0.97} />
     </mesh>
     {/* vân cói chạy dọc */}
     {Array.from({length: 88}, (_, i) => (
@@ -125,14 +125,14 @@ const Cua: React.FC<{pos: [number, number, number]; rot?: number; h?: number}> =
 );
 
 const Tuong: React.FC<{z?: number; w?: number}> = ({z = -1.6, w = 5}) => (
-  <mesh position={[0, 1.4, z]}><planeGeometry args={[w, 2.8]} /><Son /></mesh>
+  <mesh position={[0, 1.4, z]}><planeGeometry args={[w, 2.8, 20, 12]} /><Son /></mesh>
 );
 
 /* ===== 1. CẢNH MỞ: cận cái chén thứ sáu. Đọc được ngay frame 0, máy gần như đứng yên. ===== */
 const ChenMac: React.FC<{shot: any; dur: number}> = ({shot, dur}) => (
   <>
-    <Dem kieu="trong" manh={1.1} />
-    <Am pos={[0.15, 0.28, 0.24]} manh={1.5} xa={1.3} nhay={shot.nhay ?? 0} />
+    <Dem kieu="trong" manh={1.1} bong={false} />
+    <Am pos={[0.15, 0.28, 0.24]} manh={1.5} xa={1.3} nhay={shot.nhay ?? 0} bong={false} />
     {shot.nhin === 'trong'
       ? <CamRig k={1} fov={34} from={[0.02, 0.58, 0.45]} to={[0.015, 0.56, 0.43]} look={[0, 0.045, 0]} dur={dur} shake={shot.shake ?? 0} />
       : <CamRig k={1} fov={34} from={[0.02, 0.38, 0.61]} to={[0.015, 0.365, 0.58]} look={[0, 0.04, 0]} dur={dur} shake={shot.shake ?? 0} />}
@@ -152,7 +152,7 @@ const MamCom: React.FC<{shot: any; dur: number}> = ({shot, dur}) => {
       <Am pos={[0.3, 1.62, 0.25]} manh={13} xa={3.6} nhay={shot.nhay ?? 0} />
       <CamRig k={1} fov={46} from={[0.3, 1.1, 1.22]} to={[0.25, 1.06, 1.12]} look={[-0.02, 0.1, -0.38]} dur={dur} shake={shot.shake ?? 0} />
       <Tuong z={-1.52} />
-      <mesh position={[0, -0.012, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[6, 6]} /><M c="#2e2a24" r={0.95} /></mesh>
+      <mesh position={[0, -0.012, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[6, 6, 24, 24]} /><M c="#2e2a24" r={0.95} /></mesh>
       <Chieu />
       <Mam />
       {/* năm chén của năm người, xếp quanh mâm */}
@@ -176,7 +176,7 @@ const AnCom: React.FC<{shot: any; dur: number}> = ({shot, dur}) => (
     <Am pos={[0.1, 1.78, 0.1]} manh={20} xa={4.4} nhay={shot.nhay ?? 0} />
     <CamRig k={1} fov={60} from={[0.12, 3.35, 2.0]} to={[0.1, 3.28, 1.88]} look={[0, 0.1, 0.04]} dur={dur} shake={shot.shake ?? 0} />
     <Tuong z={-2.1} w={6} />
-    <mesh position={[0, -0.012, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[8, 8]} /><M c="#2e2a24" r={0.95} /></mesh>
+    <mesh position={[0, -0.012, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[8, 8, 24, 24]} /><M c="#2e2a24" r={0.95} /></mesh>
     <Chieu />
     <Mam />
     {Array.from({length: 5}, (_, i) => {
@@ -216,7 +216,7 @@ const Chan: React.FC<{shot: any; dur: number}> = ({shot, dur}) => (
     <Am pos={[-0.42, 1.34, 0.62]} manh={7} xa={3} nhay={shot.nhay ?? 0} />
     <CamRig k={1} fov={50} from={[0.26, 1.02, 1.72]} to={[0.21, 1.0, 1.62]} look={[0, 0.92, -0.12]} dur={dur} shake={shot.shake ?? 0} />
     <Tuong z={-0.46} w={3} />
-    <mesh position={[0, -0.012, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[4, 4]} /><M c="#2e2a24" r={0.95} /></mesh>
+    <mesh position={[0, -0.012, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[4, 4, 20, 20]} /><M c="#2e2a24" r={0.95} /></mesh>
     {/* khe cửa bếp: mảng lạnh, không có nó cả khung một màu nâu */}
     <mesh position={[-0.78, 0.95, -0.44]}><planeGeometry args={[0.09, 1.9]} /><M c="#0d1726" e="#1d3d63" ei={0.32} r={0.98} /></mesh>
     <pointLight position={[-0.72, 1.1, -0.18]} color="#4a6a99" intensity={1.3} distance={1.9} decay={2} />
@@ -269,7 +269,7 @@ const Buong: React.FC<{shot: any; dur: number}> = ({shot, dur}) => (
     <Am pos={[-0.85, 1.12, 0.6]} manh={7} xa={3} nhay={shot.nhay ?? 0} />
     <CamRig k={1} fov={58} from={[1.28, 1.3, 2.15]} to={[1.16, 1.26, 2.0]} look={[-0.46, 0.5, -0.22]} dur={dur} shake={shot.shake ?? 0} />
     <Tuong z={-1.3} w={5} />
-    <mesh position={[0, -0.012, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[6, 6]} /><M c="#2e2a24" r={0.95} /></mesh>
+    <mesh position={[0, -0.012, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[6, 6, 24, 24]} /><M c="#2e2a24" r={0.95} /></mesh>
     {/* giường gỗ thấp */}
     <group position={[-0.1, 0, -0.5]}>
       <mesh position={[0, 0.38, 0]} castShadow receiveShadow><boxGeometry args={[1.6, 0.1, 0.95]} /><M c="#55473a" r={0.92} /></mesh>
@@ -305,7 +305,7 @@ const Gac: React.FC<{shot: any; dur: number}> = ({shot, dur}) => (
     <Am pos={[0.18, 1.1, 0.62]} manh={11} xa={3.4} nhay={shot.nhay ?? 0.08} />
     <CamRig k={1} fov={52} from={[0.1, 1.5, 2.55]} to={[0.13, 1.45, 2.4]} look={[0.16, 0.34, -0.34]} dur={dur} shake={shot.shake ?? 0} />
     <Tuong z={-1.25} w={4.4} />
-    <mesh position={[0, -0.012, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[6, 6]} /><M c="#4a3e30" r={0.95} /></mesh>
+    <mesh position={[0, -0.012, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[6, 6, 24, 24]} /><M c="#4a3e30" r={0.95} /></mesh>
     {/* ván sàn gác */}
     {Array.from({length: 11}, (_, i) => (
       <mesh key={i} rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.002, -1.2 + i * 0.26]}>
@@ -332,10 +332,10 @@ const Hinh: React.FC<{shot: any; dur: number}> = ({shot, dur}) => {
   const f = useCurrentFrame();
   return (
     <>
-      <Dem kieu="bong" />
+      <Dem kieu="bong" bong={false} />
       <Am pos={[0.16, 0.3, 0.18]} manh={0.4} xa={1.0} nhay={shot.nhay ?? 0} />
       <CamRig k={1} fov={32} from={[0.02, 0.3, 0.3]} to={[0.015, 0.285, 0.275]} look={[0, 0.004, 0]} dur={dur} shake={shot.shake ?? 0} />
-      <mesh position={[0, -0.012, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[2, 2]} /><M c="#5c5346" r={0.97} /></mesh>
+      <mesh position={[0, -0.012, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[2, 2, 16, 16]} /><M c="#5c5346" r={0.97} /></mesh>
       {/* tấm hình đen trắng đã ố vàng, quăn mép */}
       <group position={[0, 0.003, 0]} rotation={[0, shot.xoay ?? 0.08, 0]}>
         <mesh rotation={[-Math.PI / 2, 0, 0]} castShadow><planeGeometry args={[0.092, 0.128]} /><Giay cu /></mesh>
@@ -374,7 +374,7 @@ const BayChen: React.FC<{shot: any; dur: number}> = ({shot, dur}) => (
     <Am pos={[0.3, 1.62, 0.25]} manh={12} xa={3.6} nhay={shot.nhay ?? 0.1} />
     <CamRig k={1} fov={46} from={[0.32, 1.2, 1.34]} to={[0.27, 1.15, 1.24]} look={[-0.02, 0.1, -0.4]} dur={dur} shake={shot.shake ?? 0} />
     <Tuong z={-1.52} />
-    <mesh position={[0, -0.012, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[6, 6]} /><M c="#2e2a24" r={0.95} /></mesh>
+    <mesh position={[0, -0.012, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[6, 6, 24, 24]} /><M c="#2e2a24" r={0.95} /></mesh>
     <Chieu />
     <Mam />
     {Array.from({length: 5}, (_, i) => {

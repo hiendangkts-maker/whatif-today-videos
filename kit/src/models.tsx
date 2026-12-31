@@ -23,12 +23,12 @@ export const CamRig: React.FC<{from: V3; to: V3; look: V3; lookTo?: V3; dur: num
   return null;
 };
 
-export const Lights: React.FC<{sky?: string; ground?: string; sun?: V3; intensity?: number; bg: string; fog?: [number, number]}> = ({sky = '#ffe2c6', ground = '#5a4a6a', sun = [5, 9, 6], intensity = 1.6, bg, fog}) => (
+export const Lights: React.FC<{sky?: string; ground?: string; sun?: V3; intensity?: number; bg: string; fog?: [number, number]; bong?: boolean}> = ({sky = '#ffe2c6', ground = '#5a4a6a', sun = [5, 9, 6], intensity = 1.6, bg, fog, bong = true}) => (
   <>
     <color attach="background" args={[bg]} />
     {fog && <fog attach="fog" args={[bg, fog[0], fog[1]]} />}
     <hemisphereLight args={[sky, ground, 1.1]} />
-    <directionalLight position={sun} intensity={intensity} castShadow shadow-mapSize-width={1024} shadow-mapSize-height={1024} shadow-camera-left={-12} shadow-camera-right={12} shadow-camera-top={12} shadow-camera-bottom={-12} shadow-bias={-0.0005} />
+    <directionalLight position={sun} intensity={intensity} castShadow={bong} shadow-mapSize-width={1024} shadow-mapSize-height={1024} shadow-camera-left={-12} shadow-camera-right={12} shadow-camera-top={12} shadow-camera-bottom={-12} shadow-bias={-0.0005} />
   </>
 );
 

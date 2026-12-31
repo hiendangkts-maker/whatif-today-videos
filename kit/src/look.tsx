@@ -24,7 +24,9 @@ export const MA = {
 
 // ---------- ánh sáng: bốn kiểu, không tự chế thêm ----------
 type Kieu = 'ngoai' | 'trong' | 'hanhlang' | 'bong';
-export const Dem: React.FC<{kieu?: Kieu; manh?: number; xa?: number}> = ({kieu = 'ngoai', manh = 1, xa = 1}) => {
+// bong={false}: tắt bóng của đèn định hướng. Dùng cho cảnh cận, nơi bản đồ bóng
+// 23 mm/điểm thô hơn cả vật được quay nên chỉ sinh rỗ bóng nhấp nháy.
+export const Dem: React.FC<{kieu?: Kieu; manh?: number; xa?: number; bong?: boolean}> = ({kieu = 'ngoai', manh = 1, xa = 1, bong = true}) => {
   const p = {
     // ngoài trời đêm: trời hắt xuống xanh lạnh, không có mặt trời
     ngoai: {bg: MA.dem, sky: '#243049', ground: '#0c0e14', sun: [4, 10, 6] as [number, number, number], i: 0.5, fog: [7, 34] as [number, number]},
@@ -35,7 +37,7 @@ export const Dem: React.FC<{kieu?: Kieu; manh?: number; xa?: number}> = ({kieu =
     // cảnh chỉ có bóng đèn làm nguồn: gần như không có ánh nền
     bong: {bg: '#05070b', sky: '#141a28', ground: '#05070b', sun: [0, 5, 2] as [number, number, number], i: 0.16, fog: [2, 11] as [number, number]},
   }[kieu];
-  return <Lights bg={p.bg} sky={p.sky} ground={p.ground} sun={p.sun} intensity={p.i * manh} fog={[p.fog[0] * xa, p.fog[1] * xa]} />;
+  return <Lights bg={p.bg} sky={p.sky} ground={p.ground} sun={p.sun} intensity={p.i * manh} fog={[p.fog[0] * xa, p.fog[1] * xa]} bong={bong} />;
 };
 
 // ---------- nguồn sáng ấm: dấu hiệu nhận diện của series ----------

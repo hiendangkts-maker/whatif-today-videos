@@ -42,7 +42,7 @@
  {
   "scene": "chenmac",
   "shake": 0.1,
-  "sfx": "thud",
+  "sfx": "knock",
   "sfxVol": 0.5,
   "vig": true,
   "b": "n05",
@@ -239,8 +239,8 @@
   "scene": "chenmac",
   "com": 0.5,
   "shake": 0.12,
-  "sfx": "thud",
-  "sfxVol": 0.55,
+  "sfx": "boom",
+  "sfxVol": 0.75,
   "vig": true,
   "b": "n34",
   "w": 0,
@@ -311,8 +311,8 @@
  {
   "scene": "chenmac",
   "shake": 0.14,
-  "sfx": "thud",
-  "sfxVol": 0.6,
+  "sfx": "knock",
+  "sfxVol": 0.55,
   "vig": true,
   "b": "n43",
   "w": 0
@@ -406,8 +406,8 @@
  {
   "scene": "baychen",
   "shake": 0.12,
-  "sfx": "thud",
-  "sfxVol": 0.6,
+  "sfx": "boom",
+  "sfxVol": 0.8,
   "vig": true,
   "b": "n58",
   "w": 0
