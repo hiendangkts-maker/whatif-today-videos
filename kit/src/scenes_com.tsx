@@ -337,21 +337,21 @@ const Hinh: React.FC<{shot: any; dur: number}> = ({shot, dur}) => {
       <CamRig k={1} fov={32} from={[0.02, 0.3, 0.3]} to={[0.015, 0.285, 0.275]} look={[0, 0.004, 0]} dur={dur} shake={shot.shake ?? 0} />
       <mesh position={[0, -0.012, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow><planeGeometry args={[2, 2, 16, 16]} /><M c="#5c5346" r={0.97} /></mesh>
       {/* tấm hình đen trắng đã ố vàng, quăn mép */}
-      <group position={[0, 0.003, 0]} rotation={[0, shot.xoay ?? 0.08, 0]}>
+      <group position={[0, 0.003, 0]} rotation={[0, Math.PI + (shot.xoay ?? 0.08), 0]}>{/* đứa bé vẽ đầu về phía +z (gần máy) nên phải quay 180° mới đứng xuôi */}
         <mesh rotation={[-Math.PI / 2, 0, 0]} castShadow><planeGeometry args={[0.092, 0.128]} /><Giay cu /></mesh>
         <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.0006, 0.004]}><planeGeometry args={[0.078, 0.104]} /><M c="#9a9183" r={0.93} /></mesh>
         {/* đứa con gái năm tuổi, tóc cột hai chùm — vẽ bằng khối dẹt nên không cần ảnh thật */}
         <group position={[0, 0.0011, 0.004]}>
           {/* cái lu nước sau lưng, vẽ trước để đứa bé đứng đè lên */}
           <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0.027, 0, 0.006]}><circleGeometry args={[0.013, 14]} /><M c="#6e6459" r={0.95} /></mesh>
-          {/* đầu */}
-          <mesh rotation={[-Math.PI / 2, 0, 0]} position={[-0.004, 0.0002, 0.03]}><circleGeometry args={[0.0105, 18]} /><M c="#413c34" r={0.95} /></mesh>
+          {/* mỗi lớp một cao độ: đầu, áo, chân chồng mép nhau, cùng y là tranh nhau thành vết sứt */}
+          <mesh rotation={[-Math.PI / 2, 0, 0]} position={[-0.004, 0.0008, 0.03]}><circleGeometry args={[0.0105, 18]} /><M c="#413c34" r={0.95} /></mesh>
           {/* hai chùm tóc hai bên */}
           {[-0.0155, 0.0075].map((x, i) => (
-            <mesh key={i} rotation={[-Math.PI / 2, 0, 0]} position={[x, 0.0002, 0.0335]}><circleGeometry args={[0.0055, 12]} /><M c="#35312b" r={0.95} /></mesh>
+            <mesh key={i} rotation={[-Math.PI / 2, 0, 0]} position={[x, 0.0011, 0.0335]}><circleGeometry args={[0.0055, 12]} /><M c="#35312b" r={0.95} /></mesh>
           ))}
           {/* thân: áo sáng hơn nền để tách khỏi cái lu */}
-          <mesh rotation={[-Math.PI / 2, 0, 0]} position={[-0.004, 0.0002, 0.0075]}><planeGeometry args={[0.024, 0.032]} /><M c="#cfc7b6" r={0.95} /></mesh>
+          <mesh rotation={[-Math.PI / 2, 0, 0]} position={[-0.004, 0.0005, 0.0075]}><planeGeometry args={[0.024, 0.032]} /><M c="#cfc7b6" r={0.95} /></mesh>
           {/* hai tay buông */}
           {[-0.0195, 0.0115].map((x, i) => (
             <mesh key={i} rotation={[-Math.PI / 2, 0, 0]} position={[x, 0.0002, 0.009]}><planeGeometry args={[0.006, 0.026]} /><M c="#c4bbaa" r={0.95} /></mesh>
